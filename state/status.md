@@ -1,20 +1,18 @@
-# Poslední sken: 28.11.2026 · 22:17
+# Poslední sken: 28.11.2026 · 22:22
 
-- kandidátů v rozsahu zdrojů: 121
-- prověřeno do hloubky (RugCheck): 11
-- **prošlo a odesláno: 2**
-  - $DIP `AWPsFDpCrpE6mfZgvh6aBrDLzyDFJUrcExXhziQJpump`
-  - $offer `B4RqTTJu9beiXiZHVPmHQhQ24Vk5bdsG6q8pVgUvpump`
+- kandidátů v rozsahu zdrojů: 138
+- prověřeno do hloubky (RugCheck): 12
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- starší 2 h: 56
-- MC mimo rozsah: 37
-- už posláno: 10
-- RugCheck nedostupný: 6
-- mladší 10 min: 4
-- prudce padá: 2
+- starší 2 h: 54
+- MC mimo rozsah: 44
+- už posláno: 14
+- mladší 10 min: 11
+- RugCheck nedostupný: 10
+- boti/wash: 1
 - málo obchodů: 1
+- prudce padá: 1
 - není z pump.fun: 1
-- málo holderů: 1
-- kopie většího tokenu: 1
+- nafouknutí holdeři: 1

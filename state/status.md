@@ -1,18 +1,20 @@
-# Poslední sken: 29.11.2026 · 00:09
+# Poslední sken: 29.11.2026 · 00:14
 
-- kandidátů v rozsahu zdrojů: 126
-- prověřeno do hloubky (RugCheck): 19
-- **prošlo a odesláno: 0**
+- kandidátů v rozsahu zdrojů: 139
+- prověřeno do hloubky (RugCheck): 12
+- **prošlo a odesláno: 1**
+  - $NWO `fz4TjLRCLStGixFzqNqZqwimvCYzZW2yqXxQfhRpump`
 
 Vyřazeno:
 
-- starší 2 h: 50
-- MC mimo rozsah: 34
-- už posláno: 13
-- RugCheck nedostupný: 9
-- mladší 10 min: 6
-- není z pump.fun: 5
-- kopie většího tokenu: 4
+- starší 2 h: 63
+- MC mimo rozsah: 39
+- už posláno: 14
+- mladší 10 min: 7
+- RugCheck nedostupný: 5
+- kopie většího tokenu: 3
 - prudce padá: 2
-- boti/wash: 2
+- málo obchodů: 2
+- není z pump.fun: 1
+- RugCheck danger: 1
 - top10 > 25 %: 1

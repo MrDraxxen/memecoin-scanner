@@ -1,17 +1,18 @@
-# Poslední sken: 29.11.2026 · 14:21
+# Poslední sken: 29.11.2026 · 14:29
 
-- kandidátů v rozsahu zdrojů: 153
-- prověřeno do hloubky (RugCheck): 14
-- **prošlo a odesláno: 0**
+- kandidátů v rozsahu zdrojů: 142
+- prověřeno do hloubky (RugCheck): 8
+- **prošlo a odesláno: 1**
+  - $opengoat `J7i3NcNmY43QbtaSJDMGj6eEPpPgcnyUKzX1P6ek9azX`
 
 Vyřazeno:
 
+- MC mimo rozsah: 59
 - starší 2 h: 58
-- MC mimo rozsah: 57
-- mladší 10 min: 13
-- RugCheck nedostupný: 11
-- už posláno: 6
-- boti/wash: 3
-- není z pump.fun: 3
-- prudce padá: 1
+- mladší 10 min: 9
+- už posláno: 5
+- RugCheck nedostupný: 5
+- boti/wash: 2
 - málo obchodů: 1
+- není z pump.fun: 1
+- kopie většího tokenu: 1

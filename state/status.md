@@ -1,18 +1,18 @@
-# Poslední sken: 29.11.2026 · 20:58
+# Poslední sken: 29.11.2026 · 21:03
 
-- kandidátů v rozsahu zdrojů: 142
-- prověřeno do hloubky (RugCheck): 15
-- **prošlo a odesláno: 1**
-  - $USAID `TH9s3pq2hfKQoRUn3zHYkCrE4wKo2azx5YesRz9pump`
+- kandidátů v rozsahu zdrojů: 134
+- prověřeno do hloubky (RugCheck): 16
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 54
-- starší 2 h: 53
-- mladší 10 min: 9
+- starší 2 h: 55
+- MC mimo rozsah: 46
 - RugCheck nedostupný: 9
-- už posláno: 6
+- mladší 10 min: 7
+- už posláno: 7
 - není z pump.fun: 5
 - boti/wash: 2
-- neznamé stáří: 2
-- málo obchodů: 1
+- prudce padá: 1
+- dev drží moc: 1
+- RugCheck danger: 1

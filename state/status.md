@@ -1,18 +1,18 @@
-# Poslední sken: 29.11.2026 · 01:45
+# Poslední sken: 29.11.2026 · 01:57
 
-- kandidátů v rozsahu zdrojů: 119
-- prověřeno do hloubky (RugCheck): 8
-- **prošlo a odesláno: 2**
-  - $UndoCat `6sYMs51EGegwx1W4WY3y295iTZKkG5H7YoSFCLabpump`
-  - $MEMEDEX `G9P6eJFK9FXgfEVkzJYUr5yERq13USyoqKPdp4HDpump`
+- kandidátů v rozsahu zdrojů: 141
+- prověřeno do hloubky (RugCheck): 10
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- starší 2 h: 49
-- MC mimo rozsah: 44
+- starší 2 h: 62
+- MC mimo rozsah: 46
+- už posláno: 11
 - mladší 10 min: 7
-- už posláno: 7
-- není z pump.fun: 4
-- boti/wash: 2
-- prudce padá: 2
-- RugCheck nedostupný: 2
+- RugCheck nedostupný: 7
+- prudce padá: 3
+- kopie většího tokenu: 2
+- boti/wash: 1
+- málo obchodů: 1
+- top10 > 25 %: 1

@@ -1,18 +1,18 @@
-# Poslední sken: 29.11.2026 · 19:07
+# Poslední sken: 29.11.2026 · 19:15
 
-- kandidátů v rozsahu zdrojů: 136
-- prověřeno do hloubky (RugCheck): 10
-- **prošlo a odesláno: 1**
-  - $GROKTIMUS `4uA8HhXaoi9AAPa6QWWsSX9AaAsdmssLJQBfNYEXZKXZ`
+- kandidátů v rozsahu zdrojů: 138
+- prověřeno do hloubky (RugCheck): 17
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- starší 2 h: 61
-- MC mimo rozsah: 53
-- mladší 10 min: 7
-- RugCheck nedostupný: 6
-- už posláno: 3
-- není z pump.fun: 2
-- boti/wash: 1
+- MC mimo rozsah: 54
+- starší 2 h: 53
+- RugCheck nedostupný: 10
+- mladší 10 min: 6
+- už posláno: 6
+- není z pump.fun: 3
+- RugCheck danger: 3
+- neznamé stáří: 1
 - málo obchodů: 1
-- RugCheck danger: 1
+- nafouknutí holdeři: 1

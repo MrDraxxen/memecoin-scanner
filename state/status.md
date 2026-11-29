@@ -1,18 +1,17 @@
-# Poslední sken: 29.11.2026 · 01:02
+# Poslední sken: 29.11.2026 · 01:06
 
-- kandidátů v rozsahu zdrojů: 119
-- prověřeno do hloubky (RugCheck): 5
+- kandidátů v rozsahu zdrojů: 121
+- prověřeno do hloubky (RugCheck): 4
 - **prošlo a odesláno: 1**
-  - $titter `HxXxghqMFeT1Sy9NNFjSeq9d9TvkxkQqWd5KGwDSpump`
+  - $Cooked `75Mtu4uCR6D8NaugjgUNewqJwSoVUUfg7PoiBkwopump`
 
 Vyřazeno:
 
-- starší 2 h: 46
-- MC mimo rozsah: 44
-- už posláno: 12
-- mladší 10 min: 9
-- boti/wash: 2
-- top10 > 25 %: 2
-- prudce padá: 1
-- RugCheck nedostupný: 1
+- starší 2 h: 50
+- MC mimo rozsah: 43
+- už posláno: 13
+- mladší 10 min: 5
+- boti/wash: 3
+- prudce padá: 3
+- RugCheck nedostupný: 2
 - není z pump.fun: 1

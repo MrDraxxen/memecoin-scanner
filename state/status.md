@@ -1,19 +1,17 @@
-# Poslední sken: 29.11.2026 · 01:26
+# Poslední sken: 29.11.2026 · 01:36
 
-- kandidátů v rozsahu zdrojů: 119
-- prověřeno do hloubky (RugCheck): 8
+- kandidátů v rozsahu zdrojů: 124
+- prověřeno do hloubky (RugCheck): 7
 - **prošlo a odesláno: 1**
-  - $Lesbinu `c26AfmUSSFbPPN9bmEFTsKeea47iEgi5YhorWTApump`
+  - $Emma `FdLdDcwkFYTSZTuqAZTE53nFLwGVyu4jcS1GRcNAnQyN`
 
 Vyřazeno:
 
-- MC mimo rozsah: 44
-- starší 2 h: 43
-- už posláno: 12
-- mladší 10 min: 8
-- boti/wash: 3
-- není z pump.fun: 3
-- kopie většího tokenu: 2
-- prudce padá: 1
-- RugCheck nedostupný: 1
-- top10 > 25 %: 1
+- starší 2 h: 58
+- MC mimo rozsah: 41
+- už posláno: 10
+- RugCheck nedostupný: 6
+- mladší 10 min: 3
+- boti/wash: 2
+- prudce padá: 2
+- neznamé stáří: 1

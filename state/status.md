@@ -1,18 +1,21 @@
-# Poslední sken: 30.11.2026 · 22:02
+# Poslední sken: 30.11.2026 · 22:12
 
-- kandidátů v rozsahu zdrojů: 148
-- prověřeno do hloubky (RugCheck): 22
-- **prošlo a odesláno: 0**
+- kandidátů v rozsahu zdrojů: 143
+- prověřeno do hloubky (RugCheck): 19
+- **prošlo a odesláno: 1**
+  - $geeg `FFGYqqDdULAQfjg1uUm1usfE8fJSLyKnVBpqZsPGpump`
 
 Vyřazeno:
 
-- MC mimo rozsah: 56
-- starší 2 h: 51
-- není z pump.fun: 14
-- mladší 10 min: 13
-- už posláno: 5
-- top10 > 25 %: 3
+- starší 2 h: 54
+- MC mimo rozsah: 49
+- mladší 10 min: 11
+- není z pump.fun: 11
+- už posláno: 6
+- kopie většího tokenu: 3
+- boti/wash: 2
 - RugCheck danger: 2
-- kopie většího tokenu: 2
-- boti/wash: 1
+- prudce padá: 1
+- málo obchodů: 1
+- top10 > 25 %: 1
 - insideři: 1

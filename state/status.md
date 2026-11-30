@@ -1,18 +1,18 @@
-# Poslední sken: 30.11.2026 · 21:05
+# Poslední sken: 30.11.2026 · 21:08
 
-- kandidátů v rozsahu zdrojů: 132
-- prověřeno do hloubky (RugCheck): 9
-- **prošlo a odesláno: 2**
-  - $Kiros `EJTJpRfCuSTxyfnYrxueZuWD7YaukDZga2rrCpwSpump`
-  - $ROOBET `BhSUyEaFgpgvChPXcVeDR3aiwGhbitGjU6ECjTU3c1HQ`
+- kandidátů v rozsahu zdrojů: 127
+- prověřeno do hloubky (RugCheck): 6
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- starší 2 h: 57
-- MC mimo rozsah: 49
-- mladší 10 min: 11
-- už posláno: 5
-- kopie většího tokenu: 4
-- nafouknutí holdeři: 2
-- boti/wash: 1
-- není z pump.fun: 1
+- MC mimo rozsah: 50
+- starší 2 h: 50
+- mladší 10 min: 8
+- už posláno: 7
+- boti/wash: 3
+- není z pump.fun: 3
+- kopie většího tokenu: 3
+- prudce padá: 1
+- neznamé stáří: 1
+- málo obchodů: 1

@@ -1,17 +1,20 @@
-# Poslední sken: 30.11.2026 · 12:56
+# Poslední sken: 30.11.2026 · 13:06
 
-- kandidátů v rozsahu zdrojů: 125
+- kandidátů v rozsahu zdrojů: 145
 - prověřeno do hloubky (RugCheck): 20
-- **prošlo a odesláno: 1**
-  - $Pepi `AtVXNvr1f2AUs5WNXty6TUhvTJbeYAvoqtLMbKb5pWKk`
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 44
-- starší 2 h: 39
-- není z pump.fun: 14
-- už posláno: 11
-- mladší 10 min: 11
+- starší 2 h: 55
+- MC mimo rozsah: 43
+- není z pump.fun: 15
+- už posláno: 13
+- mladší 10 min: 9
+- boti/wash: 2
 - top10 > 25 %: 2
 - kopie většího tokenu: 2
-- bundle > 10 %: 1
+- prudce padá: 1
+- málo obchodů: 1
+- neznamé stáří: 1
+- insideři: 1

@@ -1,19 +1,20 @@
-# Poslední sken: 30.11.2026 · 16:42
+# Poslední sken: 30.11.2026 · 16:52
 
-- kandidátů v rozsahu zdrojů: 113
-- prověřeno do hloubky (RugCheck): 12
-- **prošlo a odesláno: 0**
+- kandidátů v rozsahu zdrojů: 117
+- prověřeno do hloubky (RugCheck): 11
+- **prošlo a odesláno: 1**
+  - $Advent `9dgNQckE1NiJSXVogsFGYLHR96F32AawTYbtyQL4pump`
 
 Vyřazeno:
 
-- MC mimo rozsah: 44
-- starší 2 h: 37
-- mladší 10 min: 9
+- MC mimo rozsah: 43
+- starší 2 h: 42
 - už posláno: 9
-- není z pump.fun: 7
-- insideři: 2
-- boti/wash: 1
+- mladší 10 min: 8
+- není z pump.fun: 6
+- boti/wash: 3
 - prudce padá: 1
-- velryba: 1
+- nafouknutí holdeři: 1
+- insideři: 1
 - top10 > 25 %: 1
 - kopie většího tokenu: 1

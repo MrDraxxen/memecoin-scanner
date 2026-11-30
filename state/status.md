@@ -1,18 +1,19 @@
-# Poslední sken: 30.11.2026 · 13:40
+# Poslední sken: 30.11.2026 · 13:50
 
-- kandidátů v rozsahu zdrojů: 141
-- prověřeno do hloubky (RugCheck): 18
-- **prošlo a odesláno: 0**
+- kandidátů v rozsahu zdrojů: 137
+- prověřeno do hloubky (RugCheck): 17
+- **prošlo a odesláno: 1**
+  - $悟 `GSEX2Rb2zfM16GdqwDgC1Pm4rPE13otaqivxLoDgpump`
 
 Vyřazeno:
 
-- MC mimo rozsah: 49
 - starší 2 h: 47
-- mladší 10 min: 14
+- MC mimo rozsah: 47
 - není z pump.fun: 13
-- už posláno: 11
-- boti/wash: 2
-- kopie většího tokenu: 2
-- insideři: 1
+- mladší 10 min: 12
+- už posláno: 9
+- boti/wash: 4
+- neznamé stáří: 1
+- RugCheck danger: 1
 - nafouknutí holdeři: 1
 - top10 > 25 %: 1

@@ -1,21 +1,19 @@
-# Poslední sken: 30.11.2026 · 16:19
+# Poslední sken: 30.11.2026 · 16:29
 
-- kandidátů v rozsahu zdrojů: 122
-- prověřeno do hloubky (RugCheck): 12
-- **prošlo a odesláno: 1**
-  - $BRIAN `TPMfNhEmw6ydcMd6h6UsHb2Sv5gxeqDRT2zpoQ1pump`
+- kandidátů v rozsahu zdrojů: 123
+- prověřeno do hloubky (RugCheck): 13
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 50
-- starší 2 h: 42
+- MC mimo rozsah: 49
+- starší 2 h: 43
 - už posláno: 8
-- není z pump.fun: 6
-- mladší 10 min: 5
+- není z pump.fun: 8
+- mladší 10 min: 7
 - boti/wash: 2
-- prudce padá: 2
 - kopie většího tokenu: 2
-- málo obchodů: 1
+- neznamé stáří: 1
 - insideři: 1
+- nafouknutí holdeři: 1
 - top10 > 25 %: 1
-- RugCheck danger: 1

@@ -1,18 +1,18 @@
-# Poslední sken: 30.11.2026 · 20:11
+# Poslední sken: 30.11.2026 · 20:14
 
-- kandidátů v rozsahu zdrojů: 125
-- prověřeno do hloubky (RugCheck): 8
-- **prošlo a odesláno: 1**
-  - $PUMPCAT `83Sak13y3trqxSNS7FwqEvfA3FAA2QfGLLXSEf3rpump`
+- kandidátů v rozsahu zdrojů: 130
+- prověřeno do hloubky (RugCheck): 6
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- starší 2 h: 53
-- MC mimo rozsah: 49
-- mladší 10 min: 6
-- už posláno: 4
+- starší 2 h: 56
+- MC mimo rozsah: 43
+- mladší 10 min: 8
+- už posláno: 7
+- boti/wash: 6
 - není z pump.fun: 4
-- boti/wash: 3
-- málo obchodů: 2
-- kopie většího tokenu: 2
-- top10 > 25 %: 1
+- málo obchodů: 3
+- prudce padá: 1
+- nafouknutí holdeři: 1
+- kopie většího tokenu: 1

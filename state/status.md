@@ -1,19 +1,16 @@
-# Poslední sken: 30.11.2026 · 10:51
+# Poslední sken: 30.11.2026 · 11:00
 
-- kandidátů v rozsahu zdrojů: 124
-- prověřeno do hloubky (RugCheck): 19
-- **prošlo a odesláno: 2**
-  - $RIFTPAD `AzKjLTsqg2exY9BUgLwmywwT54YmbbrGmYnnC5T3pump`
-  - $hold `DsfLwv7X4SrrsDYrHnQTcJgHDWuJxwzvELeusUxEpump`
+- kandidátů v rozsahu zdrojů: 138
+- prověřeno do hloubky (RugCheck): 13
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 48
-- starší 2 h: 36
-- není z pump.fun: 15
-- už posláno: 13
-- mladší 10 min: 4
+- MC mimo rozsah: 53
+- starší 2 h: 50
+- už posláno: 14
+- není z pump.fun: 13
 - boti/wash: 3
+- mladší 10 min: 3
 - prudce padá: 1
-- top10 > 25 %: 1
-- kopie většího tokenu: 1
+- neznamé stáří: 1

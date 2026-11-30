@@ -1,18 +1,18 @@
-# Poslední sken: 30.11.2026 · 05:05
+# Poslední sken: 30.11.2026 · 05:08
 
-- kandidátů v rozsahu zdrojů: 138
-- prověřeno do hloubky (RugCheck): 17
-- **prošlo a odesláno: 0**
+- kandidátů v rozsahu zdrojů: 133
+- prověřeno do hloubky (RugCheck): 11
+- **prošlo a odesláno: 1**
+  - $HOLDMAS `BLwKNANhasAnxSSBTy5ZxGMT9vs2M8WRXvt9CEUgpump`
 
 Vyřazeno:
 
-- starší 2 h: 54
-- MC mimo rozsah: 52
-- RugCheck nedostupný: 12
-- mladší 10 min: 5
-- není z pump.fun: 5
-- už posláno: 4
-- boti/wash: 3
-- prudce padá: 1
+- MC mimo rozsah: 53
+- starší 2 h: 48
+- už posláno: 8
+- není z pump.fun: 8
+- mladší 10 min: 6
+- boti/wash: 5
+- kopie většího tokenu: 2
 - neznamé stáří: 1
-- málo obchodů: 1
+- prudce padá: 1

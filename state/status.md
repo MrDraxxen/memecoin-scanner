@@ -1,18 +1,19 @@
-# Poslední sken: 30.11.2026 · 22:32
+# Poslední sken: 30.11.2026 · 22:42
 
-- kandidátů v rozsahu zdrojů: 147
-- prověřeno do hloubky (RugCheck): 18
-- **prošlo a odesláno: 1**
-  - $YEET `5R6VeJiU1FBh8kMQBd2MdpeC2hGTaRs1JrkLR2Gjpump`
+- kandidátů v rozsahu zdrojů: 146
+- prověřeno do hloubky (RugCheck): 19
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- starší 2 h: 54
-- MC mimo rozsah: 51
-- není z pump.fun: 14
-- mladší 10 min: 12
-- už posláno: 5
-- prudce padá: 4
-- boti/wash: 3
-- RugCheck danger: 2
-- kopie většího tokenu: 1
+- MC mimo rozsah: 61
+- starší 2 h: 41
+- není z pump.fun: 15
+- mladší 10 min: 8
+- boti/wash: 7
+- už posláno: 6
+- prudce padá: 3
+- kopie většího tokenu: 2
+- málo obchodů: 1
+- top10 > 25 %: 1
+- RugCheck danger: 1

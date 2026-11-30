@@ -1,20 +1,20 @@
-# Poslední sken: 30.11.2026 · 23:06
+# Poslední sken: 30.11.2026 · 23:15
 
-- kandidátů v rozsahu zdrojů: 132
-- prověřeno do hloubky (RugCheck): 14
-- **prošlo a odesláno: 2**
-  - $SUPA `SUPAojJGEuTrdknFuad7TSujxgU1x2Bz2ch2bZqFfqF`
-  - $REEL `2toUh2CEdnb4cbF8UCN67BgMYLzgLZmEHB1BBmZGpump`
+- kandidátů v rozsahu zdrojů: 125
+- prověřeno do hloubky (RugCheck): 20
+- **prošlo a odesláno: 1**
+  - $Slopaganda `5wC7BNGHnbCti6grvUy2BFqoS1yjBEkRQ6VgQp5LKpmr`
 
 Vyřazeno:
 
-- starší 2 h: 51
-- MC mimo rozsah: 45
-- mladší 10 min: 13
-- už posláno: 6
-- není z pump.fun: 6
-- kopie většího tokenu: 3
-- boti/wash: 2
+- MC mimo rozsah: 49
+- starší 2 h: 38
+- není z pump.fun: 12
+- mladší 10 min: 9
+- už posláno: 8
 - top10 > 25 %: 2
-- prudce padá: 1
+- kopie většího tokenu: 2
+- boti/wash: 1
 - insideři: 1
+- nafouknutí holdeři: 1
+- bundle > 10 %: 1

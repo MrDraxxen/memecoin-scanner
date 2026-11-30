@@ -1,19 +1,20 @@
-# Poslední sken: 30.11.2026 · 18:15
+# Poslední sken: 30.11.2026 · 18:25
 
-- kandidátů v rozsahu zdrojů: 124
+- kandidátů v rozsahu zdrojů: 133
 - prověřeno do hloubky (RugCheck): 17
-- **prošlo a odesláno: 2**
-  - $APEFOLD `GDanufPrRa91jx1AptGFtRUAEhkNawJ1sqKNZhQvCD3W`
-  - $Castillero `MikTXRjBqcoV2qL5D8sBUBypMijU9632U9TBrDkpump`
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 45
-- starší 2 h: 43
-- není z pump.fun: 12
-- mladší 10 min: 9
-- boti/wash: 4
-- už posláno: 4
+- starší 2 h: 53
+- MC mimo rozsah: 50
+- není z pump.fun: 11
+- už posláno: 5
+- mladší 10 min: 4
+- boti/wash: 2
 - prudce padá: 2
 - kopie většího tokenu: 2
+- nafouknutí holdeři: 1
+- RugCheck danger: 1
 - insideři: 1
+- top10 > 25 %: 1

@@ -1,19 +1,19 @@
-# Poslední sken: 30.11.2026 · 23:26
+# Poslední sken: 30.11.2026 · 23:35
 
-- kandidátů v rozsahu zdrojů: 127
-- prověřeno do hloubky (RugCheck): 20
-- **prošlo a odesláno: 0**
+- kandidátů v rozsahu zdrojů: 136
+- prověřeno do hloubky (RugCheck): 16
+- **prošlo a odesláno: 1**
+  - $Tradition `iPE8xaSCibHv7NHDKweFp9ZAVxzemBGAevCNCK9pump`
 
 Vyřazeno:
 
-- MC mimo rozsah: 47
-- starší 2 h: 47
+- MC mimo rozsah: 52
+- starší 2 h: 52
 - není z pump.fun: 11
-- už posláno: 6
-- mladší 10 min: 4
-- kopie většího tokenu: 4
-- top10 > 25 %: 3
+- mladší 10 min: 8
+- už posláno: 5
 - boti/wash: 2
-- málo obchodů: 1
-- insideři: 1
+- kopie většího tokenu: 2
+- prudce padá: 1
 - bundle > 10 %: 1
+- top10 > 25 %: 1

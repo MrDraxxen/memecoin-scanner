@@ -1,16 +1,16 @@
-# Poslední sken: 30.11.2026 · 04:11
+# Poslední sken: 30.11.2026 · 04:15
 
-- kandidátů v rozsahu zdrojů: 126
-- prověřeno do hloubky (RugCheck): 8
+- kandidátů v rozsahu zdrojů: 143
+- prověřeno do hloubky (RugCheck): 13
 - **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- starší 2 h: 57
-- MC mimo rozsah: 48
-- RugCheck nedostupný: 8
-- už posláno: 4
-- mladší 10 min: 4
-- boti/wash: 3
-- prudce padá: 1
+- starší 2 h: 58
+- MC mimo rozsah: 54
+- RugCheck nedostupný: 13
+- už posláno: 6
+- mladší 10 min: 6
+- boti/wash: 4
 - neznamé stáří: 1
+- málo obchodů: 1

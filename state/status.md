@@ -1,22 +1,18 @@
-# Poslední sken: 30.11.2026 · 22:22
+# Poslední sken: 30.11.2026 · 22:32
 
-- kandidátů v rozsahu zdrojů: 137
-- prověřeno do hloubky (RugCheck): 17
+- kandidátů v rozsahu zdrojů: 147
+- prověřeno do hloubky (RugCheck): 18
 - **prošlo a odesláno: 1**
-  - $Pineapple `EnvgNkJwKFY2FGXsQmyA9RHYdUynAseJRRqnBT3Mpump`
+  - $YEET `5R6VeJiU1FBh8kMQBd2MdpeC2hGTaRs1JrkLR2Gjpump`
 
 Vyřazeno:
 
-- MC mimo rozsah: 53
-- starší 2 h: 52
-- není z pump.fun: 9
-- už posláno: 6
-- mladší 10 min: 4
-- boti/wash: 2
-- prudce padá: 2
-- top10 > 25 %: 2
-- nafouknutí holdeři: 2
-- málo obchodů: 1
-- insideři: 1
-- RugCheck danger: 1
+- starší 2 h: 54
+- MC mimo rozsah: 51
+- není z pump.fun: 14
+- mladší 10 min: 12
+- už posláno: 5
+- prudce padá: 4
+- boti/wash: 3
+- RugCheck danger: 2
 - kopie většího tokenu: 1

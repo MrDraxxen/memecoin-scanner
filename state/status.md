@@ -1,19 +1,18 @@
-# Poslední sken: 01.12.2026 · 07:34
+# Poslední sken: 01.12.2026 · 07:44
 
-- kandidátů v rozsahu zdrojů: 136
-- prověřeno do hloubky (RugCheck): 16
-- **prošlo a odesláno: 0**
+- kandidátů v rozsahu zdrojů: 148
+- prověřeno do hloubky (RugCheck): 18
+- **prošlo a odesláno: 1**
+  - $PIGOGO `H4JxFw816cH3XhRHBZPBhceaCKmphq3doDuEkahHpump`
 
 Vyřazeno:
 
-- starší 2 h: 49
-- MC mimo rozsah: 48
-- není z pump.fun: 13
-- už posláno: 11
-- mladší 10 min: 8
-- boti/wash: 2
-- prudce padá: 1
-- neznamé stáří: 1
-- top10 > 25 %: 1
-- RugCheck danger: 1
-- kopie většího tokenu: 1
+- starší 2 h: 66
+- MC mimo rozsah: 47
+- není z pump.fun: 14
+- už posláno: 7
+- mladší 10 min: 6
+- kopie většího tokenu: 3
+- prudce padá: 2
+- boti/wash: 1
+- málo obchodů: 1

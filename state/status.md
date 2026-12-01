@@ -1,16 +1,17 @@
-# Poslední sken: 01.12.2026 · 12:10
+# Poslední sken: 01.12.2026 · 12:14
 
-- kandidátů v rozsahu zdrojů: 126
-- prověřeno do hloubky (RugCheck): 9
-- **prošlo a odesláno: 0**
+- kandidátů v rozsahu zdrojů: 132
+- prověřeno do hloubky (RugCheck): 12
+- **prošlo a odesláno: 1**
+  - $GENX `DKEPoLgAJ32s8tUuEraKXHbHjzcZX28TU6mTSxuPXGEN`
 
 Vyřazeno:
 
-- starší 2 h: 57
-- MC mimo rozsah: 42
-- už posláno: 10
-- není z pump.fun: 7
-- mladší 10 min: 4
+- starší 2 h: 59
+- MC mimo rozsah: 40
+- už posláno: 12
+- není z pump.fun: 9
+- mladší 10 min: 5
 - boti/wash: 2
 - kopie většího tokenu: 2
 - prudce padá: 1

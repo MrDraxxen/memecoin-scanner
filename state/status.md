@@ -1,18 +1,18 @@
-# Poslední sken: 01.12.2026 · 17:33
+# Poslední sken: 01.12.2026 · 17:43
 
-- kandidátů v rozsahu zdrojů: 124
-- prověřeno do hloubky (RugCheck): 10
-- **prošlo a odesláno: 0**
+- kandidátů v rozsahu zdrojů: 129
+- prověřeno do hloubky (RugCheck): 9
+- **prošlo a odesláno: 1**
+  - $win `4tTERob8EoEz9EPM7M2LtVZZVJtvtBXsSbcD4FCwpump`
 
 Vyřazeno:
 
-- MC mimo rozsah: 46
-- starší 2 h: 46
-- mladší 10 min: 10
-- už posláno: 8
+- starší 2 h: 56
+- MC mimo rozsah: 45
+- už posláno: 11
 - není z pump.fun: 6
-- boti/wash: 3
-- kopie většího tokenu: 2
-- prudce padá: 1
+- mladší 10 min: 5
+- prudce padá: 2
+- boti/wash: 1
 - top10 > 25 %: 1
 - dev drží moc: 1

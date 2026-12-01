@@ -1,19 +1,20 @@
-# Poslední sken: 01.12.2026 · 20:54
+# Poslední sken: 01.12.2026 · 21:04
 
-- kandidátů v rozsahu zdrojů: 105
-- prověřeno do hloubky (RugCheck): 9
+- kandidátů v rozsahu zdrojů: 128
+- prověřeno do hloubky (RugCheck): 12
 - **prošlo a odesláno: 1**
-  - $Barney `pQ6whWZwYzUN3xiArbw7cGjBjkLBPFFY2eEc3Ggpump`
+  - $Prezzies `k3WHat2VwZ25hJS5oBHTZwsUnGXqPVNSh9yRVVwpump`
 
 Vyřazeno:
 
-- MC mimo rozsah: 41
-- starší 2 h: 38
-- už posláno: 12
-- není z pump.fun: 5
-- prudce padá: 2
-- boti/wash: 2
-- neznamé stáří: 1
-- bundle > 10 %: 1
-- top10 > 25 %: 1
+- starší 2 h: 53
+- MC mimo rozsah: 39
+- už posláno: 14
+- mladší 10 min: 7
+- není z pump.fun: 7
+- top10 > 25 %: 2
+- boti/wash: 1
+- prudce padá: 1
+- málo obchodů: 1
+- RugCheck danger: 1
 - kopie většího tokenu: 1

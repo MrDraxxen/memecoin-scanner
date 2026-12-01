@@ -1,19 +1,19 @@
-# Poslední sken: 01.12.2026 · 04:44
+# Poslední sken: 01.12.2026 · 04:54
 
-- kandidátů v rozsahu zdrojů: 134
-- prověřeno do hloubky (RugCheck): 8
-- **prošlo a odesláno: 1**
-  - $Mbio `BhUnp7r1D8b6QQjuX4viHNadYvWrwEZZToSQrUwSpump`
+- kandidátů v rozsahu zdrojů: 135
+- prověřeno do hloubky (RugCheck): 11
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- starší 2 h: 57
-- MC mimo rozsah: 49
-- už posláno: 9
+- MC mimo rozsah: 52
+- starší 2 h: 51
+- už posláno: 11
 - mladší 10 min: 7
-- není z pump.fun: 3
-- prudce padá: 2
-- bundle > 10 %: 2
+- není z pump.fun: 6
+- boti/wash: 2
 - top10 > 25 %: 2
-- boti/wash: 1
-- málo obchodů: 1
+- prudce padá: 1
+- insideři: 1
+- bundle > 10 %: 1
+- kopie většího tokenu: 1

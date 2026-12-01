@@ -1,18 +1,19 @@
-# Poslední sken: 01.12.2026 · 05:37
+# Poslední sken: 01.12.2026 · 05:47
 
-- kandidátů v rozsahu zdrojů: 132
+- kandidátů v rozsahu zdrojů: 133
 - prověřeno do hloubky (RugCheck): 9
-- **prošlo a odesláno: 0**
+- **prošlo a odesláno: 2**
+  - $MUGFOLD `DKR9X6x3vNykvYwmakEVDuMiFJQn5RqfndpmLVp6pump`
+  - $ANGI `9g9nstcLUiHhsVg6ndfNHGkq57qYHzN3YQyM4bscpump`
 
 Vyřazeno:
 
-- starší 2 h: 60
-- MC mimo rozsah: 47
-- už posláno: 8
-- mladší 10 min: 7
-- není z pump.fun: 4
+- starší 2 h: 52
+- MC mimo rozsah: 49
+- mladší 10 min: 10
+- už posláno: 10
+- není z pump.fun: 3
+- boti/wash: 2
 - insideři: 2
-- boti/wash: 1
-- bundle > 10 %: 1
-- top10 > 25 %: 1
-- kopie většího tokenu: 1
+- top10 > 25 %: 2
+- prudce padá: 1

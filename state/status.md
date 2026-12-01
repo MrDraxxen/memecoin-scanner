@@ -1,17 +1,18 @@
-# Poslední sken: 01.12.2026 · 12:54
+# Poslední sken: 01.12.2026 · 13:04
 
-- kandidátů v rozsahu zdrojů: 118
-- prověřeno do hloubky (RugCheck): 10
-- **prošlo a odesláno: 1**
-  - $Bibi `8JYYdD8XCsAg3BRP12VFAc8uyCRxSGeJvZ98mxJtpump`
+- kandidátů v rozsahu zdrojů: 125
+- prověřeno do hloubky (RugCheck): 16
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- starší 2 h: 48
-- MC mimo rozsah: 44
+- starší 2 h: 50
+- MC mimo rozsah: 46
 - už posláno: 11
-- není z pump.fun: 8
-- boti/wash: 2
-- mladší 10 min: 2
-- prudce padá: 1
-- kopie většího tokenu: 1
+- není z pump.fun: 11
+- kopie většího tokenu: 2
+- boti/wash: 1
+- mladší 10 min: 1
+- nafouknutí holdeři: 1
+- RugCheck danger: 1
+- insideři: 1

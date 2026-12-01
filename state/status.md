@@ -1,20 +1,17 @@
-# Poslední sken: 01.12.2026 · 10:58
+# Poslední sken: 01.12.2026 · 11:07
 
-- kandidátů v rozsahu zdrojů: 140
-- prověřeno do hloubky (RugCheck): 13
-- **prošlo a odesláno: 2**
-  - $BOUNCER `AAFoA9EbEW8xcX8kcnJRc6dggGadXvNBfpGEdXcgNx7H`
-  - $LB01 `Lifevsrw34jtXdyzrZjqZvCKrMJjo68XFWwzwMdxyEj`
+- kandidátů v rozsahu zdrojů: 132
+- prověřeno do hloubky (RugCheck): 6
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- starší 2 h: 65
-- MC mimo rozsah: 39
-- už posláno: 13
-- není z pump.fun: 7
-- mladší 10 min: 6
-- boti/wash: 3
-- RugCheck danger: 2
+- starší 2 h: 57
+- MC mimo rozsah: 46
+- už posláno: 12
+- mladší 10 min: 8
+- není z pump.fun: 4
+- boti/wash: 2
 - prudce padá: 1
-- insideři: 1
+- RugCheck danger: 1
 - kopie většího tokenu: 1

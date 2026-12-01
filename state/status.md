@@ -1,18 +1,17 @@
-# Poslední sken: 01.12.2026 · 01:12
+# Poslední sken: 01.12.2026 · 01:22
 
-- kandidátů v rozsahu zdrojů: 133
+- kandidátů v rozsahu zdrojů: 137
 - prověřeno do hloubky (RugCheck): 14
-- **prošlo a odesláno: 1**
-  - $SNGGLE `6HKKe3gRf7dhNxTbtfHrqp8T7JfWBXyCYYxVVkzcpump`
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 52
-- starší 2 h: 51
-- není z pump.fun: 10
-- mladší 10 min: 5
-- už posláno: 5
+- starší 2 h: 52
+- MC mimo rozsah: 51
+- není z pump.fun: 11
+- už posláno: 8
+- mladší 10 min: 6
 - boti/wash: 4
 - prudce padá: 2
-- nafouknutí holdeři: 2
-- insideři: 1
+- insideři: 2
+- kopie většího tokenu: 1

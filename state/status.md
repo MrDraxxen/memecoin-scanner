@@ -1,16 +1,20 @@
-# Poslední sken: 01.12.2026 · 07:48
+# Poslední sken: 01.12.2026 · 07:58
 
-- kandidátů v rozsahu zdrojů: 142
-- prověřeno do hloubky (RugCheck): 13
-- **prošlo a odesláno: 0**
+- kandidátů v rozsahu zdrojů: 148
+- prověřeno do hloubky (RugCheck): 22
+- **prošlo a odesláno: 1**
+  - $MUUNGKEY `9MXb2p3FwokbSNnugEZniB6E6ggqmvrQDCNdyWBBpump`
 
 Vyřazeno:
 
-- starší 2 h: 57
-- MC mimo rozsah: 48
-- není z pump.fun: 12
-- už posláno: 10
-- mladší 10 min: 9
-- boti/wash: 3
-- prudce padá: 2
+- starší 2 h: 62
+- MC mimo rozsah: 46
+- není z pump.fun: 17
+- už posláno: 7
+- mladší 10 min: 6
+- boti/wash: 4
+- prudce padá: 1
+- top10 > 25 %: 1
+- bundle > 10 %: 1
+- RugCheck danger: 1
 - kopie většího tokenu: 1

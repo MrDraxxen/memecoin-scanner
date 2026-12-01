@@ -1,19 +1,15 @@
-# Poslední sken: 01.12.2026 · 02:58
+# Poslední sken: 01.12.2026 · 03:08
 
-- kandidátů v rozsahu zdrojů: 141
-- prověřeno do hloubky (RugCheck): 11
-- **prošlo a odesláno: 3**
-  - $KG `6pXwgdQXACA12WcaTYTPMqewKeGLHE4WNS6drWBSpump`
-  - $blunt `FiMgsegLwehk6MBv2eePCdTvmyW5isTRSAKnt7Djpump`
-  - $Foid `2ch2ysLBLi2C4omSHiJxJ8XHq36AavUQcoqwaGNmpump`
+- kandidátů v rozsahu zdrojů: 128
+- prověřeno do hloubky (RugCheck): 10
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 57
-- starší 2 h: 57
-- už posláno: 7
-- není z pump.fun: 7
+- starší 2 h: 54
+- MC mimo rozsah: 47
+- už posláno: 12
+- není z pump.fun: 8
 - mladší 10 min: 5
-- boti/wash: 3
-- prudce padá: 1
 - RugCheck danger: 1
+- top10 > 25 %: 1

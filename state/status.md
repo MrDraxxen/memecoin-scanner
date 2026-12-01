@@ -1,17 +1,17 @@
-# Poslední sken: 01.12.2026 · 10:04
+# Poslední sken: 01.12.2026 · 10:14
 
-- kandidátů v rozsahu zdrojů: 130
+- kandidátů v rozsahu zdrojů: 116
 - prověřeno do hloubky (RugCheck): 12
-- **prošlo a odesláno: 2**
-  - $DVD `FHCH9MhUKn8TQy7jeNTL3TbwapsJoR9AxYwd62aYpump`
-  - $ebti `D9vgT3GsTTt8LekCzbid9SrPjbYXonysCnYgpbq4pump`
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- starší 2 h: 54
-- MC mimo rozsah: 47
+- starší 2 h: 46
+- MC mimo rozsah: 41
 - už posláno: 11
 - není z pump.fun: 10
-- boti/wash: 2
-- prudce padá: 2
-- mladší 10 min: 2
+- mladší 10 min: 4
+- prudce padá: 1
+- málo obchodů: 1
+- insideři: 1
+- kopie většího tokenu: 1

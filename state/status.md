@@ -1,17 +1,15 @@
-# Poslední sken: 01.12.2026 · 01:45
+# Poslední sken: 01.12.2026 · 01:55
 
-- kandidátů v rozsahu zdrojů: 126
-- prověřeno do hloubky (RugCheck): 4
-- **prošlo a odesláno: 1**
-  - $ELBOCA `4NgxkTkpWMa6rztKpdRLGNsRBbNyxx12kn97MvPwpump`
+- kandidátů v rozsahu zdrojů: 134
+- prověřeno do hloubky (RugCheck): 5
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- starší 2 h: 56
-- MC mimo rozsah: 53
+- starší 2 h: 58
+- MC mimo rozsah: 55
 - už posláno: 10
-- není z pump.fun: 2
-- mladší 10 min: 1
-- boti/wash: 1
-- prudce padá: 1
+- mladší 10 min: 6
+- není z pump.fun: 3
+- top10 > 25 %: 1
 - kopie většího tokenu: 1

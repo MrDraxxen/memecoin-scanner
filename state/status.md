@@ -1,17 +1,17 @@
-# Poslední sken: 01.12.2026 · 06:41
+# Poslední sken: 01.12.2026 · 06:51
 
-- kandidátů v rozsahu zdrojů: 144
-- prověřeno do hloubky (RugCheck): 21
-- **prošlo a odesláno: 0**
+- kandidátů v rozsahu zdrojů: 135
+- prověřeno do hloubky (RugCheck): 12
+- **prošlo a odesláno: 1**
+  - $frinkcoin `8obfkxTx2c8DxVCiqGaCHTMG623EV9pBzMvn6eftpump`
 
 Vyřazeno:
 
-- starší 2 h: 58
-- MC mimo rozsah: 50
-- není z pump.fun: 18
-- už posláno: 10
+- starší 2 h: 56
+- MC mimo rozsah: 49
+- není z pump.fun: 10
+- už posláno: 9
 - mladší 10 min: 4
-- boti/wash: 1
+- málo obchodů: 3
+- boti/wash: 2
 - bundle > 10 %: 1
-- top10 > 25 %: 1
-- kopie většího tokenu: 1

@@ -1,18 +1,17 @@
-# Poslední sken: 01.12.2026 · 03:31
+# Poslední sken: 01.12.2026 · 03:41
 
-- kandidátů v rozsahu zdrojů: 134
-- prověřeno do hloubky (RugCheck): 10
-- **prošlo a odesláno: 1**
-  - $CQP `B1suuh4ZfYUQiv3ZURxZduP83QoSWxMTgtgWkQ9ypump`
+- kandidátů v rozsahu zdrojů: 116
+- prověřeno do hloubky (RugCheck): 12
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- starší 2 h: 60
-- MC mimo rozsah: 49
+- MC mimo rozsah: 46
+- starší 2 h: 43
 - už posláno: 10
+- není z pump.fun: 6
 - boti/wash: 4
-- není z pump.fun: 4
+- kopie většího tokenu: 3
 - top10 > 25 %: 2
-- kopie většího tokenu: 2
-- mladší 10 min: 1
-- RugCheck danger: 1
+- prudce padá: 1
+- insideři: 1

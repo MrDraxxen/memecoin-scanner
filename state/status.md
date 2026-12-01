@@ -1,19 +1,19 @@
-# Poslední sken: 01.12.2026 · 15:03
+# Poslední sken: 01.12.2026 · 15:13
 
-- kandidátů v rozsahu zdrojů: 130
-- prověřeno do hloubky (RugCheck): 8
+- kandidátů v rozsahu zdrojů: 105
+- prověřeno do hloubky (RugCheck): 6
 - **prošlo a odesláno: 1**
-  - $SOLTRA `24HutvdQLZCHYMHtwuQqYmLXQEWJivp9KPYN1kCdpump`
+  - $BaldWiper `4yhuSxLhLM2VZxtSLdxjCWFPXcJyFkw14Hsktwjnpump`
 
 Vyřazeno:
 
-- starší 2 h: 63
-- MC mimo rozsah: 38
-- už posláno: 10
-- mladší 10 min: 8
-- není z pump.fun: 3
-- boti/wash: 2
-- kopie většího tokenu: 2
-- málo obchodů: 1
+- starší 2 h: 41
+- MC mimo rozsah: 39
+- už posláno: 9
+- prudce padá: 5
+- mladší 10 min: 4
+- není z pump.fun: 2
+- boti/wash: 1
 - insideři: 1
-- bundle > 10 %: 1
+- RugCheck danger: 1
+- kopie většího tokenu: 1

@@ -1,15 +1,17 @@
-# Poslední sken: 02.12.2026 · 06:30
+# Poslední sken: 02.12.2026 · 06:40
 
-- kandidátů v rozsahu zdrojů: 87
-- prověřeno do hloubky (RugCheck): 1
-- **prošlo a odesláno: 0**
+- kandidátů v rozsahu zdrojů: 103
+- prověřeno do hloubky (RugCheck): 3
+- **prošlo a odesláno: 1**
+  - $Appix0 `7wvvpZ25wmaYv24RmwydCW6zw8Zeju8KgEvjh3WVpump`
 
 Vyřazeno:
 
-- MC mimo rozsah: 40
-- starší 2 h: 32
-- už posláno: 7
-- boti/wash: 4
-- prudce padá: 2
-- mladší 10 min: 1
+- starší 2 h: 44
+- MC mimo rozsah: 42
+- už posláno: 8
+- boti/wash: 3
+- mladší 10 min: 2
+- prudce padá: 1
+- není z pump.fun: 1
 - top10 > 25 %: 1

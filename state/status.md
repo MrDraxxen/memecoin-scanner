@@ -1,17 +1,16 @@
-# Poslední sken: 02.12.2026 · 05:04
+# Poslední sken: 02.12.2026 · 05:07
 
-- kandidátů v rozsahu zdrojů: 106
-- prověřeno do hloubky (RugCheck): 3
-- **prošlo a odesláno: 1**
-  - $Phil `Ba1sutp3oAne2EesRNzceSBRKvTca2u2wADPSL52pump`
+- kandidátů v rozsahu zdrojů: 103
+- prověřeno do hloubky (RugCheck): 4
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- starší 2 h: 50
-- MC mimo rozsah: 39
-- už posláno: 8
-- prudce padá: 3
+- starší 2 h: 44
+- MC mimo rozsah: 36
+- už posláno: 12
+- mladší 10 min: 3
 - boti/wash: 2
-- mladší 10 min: 1
-- top10 > 25 %: 1
-- kopie většího tokenu: 1
+- prudce padá: 2
+- top10 > 25 %: 2
+- kopie většího tokenu: 2

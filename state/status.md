@@ -1,21 +1,19 @@
-# Poslední sken: 02.12.2026 · 01:21
+# Poslední sken: 02.12.2026 · 01:30
 
-- kandidátů v rozsahu zdrojů: 127
-- prověřeno do hloubky (RugCheck): 14
-- **prošlo a odesláno: 2**
-  - $OWB `Diozcz68PC8wuE7xQ3QvNBYPrgngFtphXdCCvHw2pump`
-  - $hashes `F2JgK7gXAXqPMVgzpWzvrhLSoohmqadp2my9tEbhpump`
+- kandidátů v rozsahu zdrojů: 128
+- prověřeno do hloubky (RugCheck): 10
+- **prošlo a odesláno: 1**
+  - $UNCRUSTABLES `HuCQrRhgYHAFGzRmJdf4GgqPs2mK7ucS7fkAgQQuxY6s`
 
 Vyřazeno:
 
-- MC mimo rozsah: 48
-- starší 2 h: 38
-- mladší 10 min: 12
+- starší 2 h: 59
+- MC mimo rozsah: 38
 - už posláno: 9
-- není z pump.fun: 7
-- kopie většího tokenu: 4
-- boti/wash: 3
-- prudce padá: 1
-- málo obchodů: 1
-- neznamé stáří: 1
+- mladší 10 min: 5
+- není z pump.fun: 5
+- boti/wash: 4
+- prudce padá: 3
+- kopie většího tokenu: 2
+- top10 > 25 %: 1
 - dev drží moc: 1

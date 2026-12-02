@@ -1,16 +1,12 @@
-# Poslední sken: 02.12.2026 · 10:12
+# Poslední sken: 02.12.2026 · 10:22
 
-- kandidátů v rozsahu zdrojů: 105
-- prověřeno do hloubky (RugCheck): 2
-- **prošlo a odesláno: 1**
-  - $POGE `48ArUCptTSf1jtqaLstkFazqv1wMvbxEYAuGm466pump`
+- kandidátů v rozsahu zdrojů: 63
+- prověřeno do hloubky (RugCheck): 1
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- starší 2 h: 53
-- MC mimo rozsah: 38
-- už posláno: 8
-- prudce padá: 2
-- mladší 10 min: 1
-- boti/wash: 1
+- MC mimo rozsah: 37
+- starší 2 h: 20
+- už posláno: 5
 - top10 > 25 %: 1

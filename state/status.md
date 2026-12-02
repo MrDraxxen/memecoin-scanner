@@ -1,4 +1,4 @@
-# Poslední sken: 02.12.2026 · 10:22
+# Poslední sken: 02.12.2026 · 10:24
 
 - kandidátů v rozsahu zdrojů: 63
 - prověřeno do hloubky (RugCheck): 1

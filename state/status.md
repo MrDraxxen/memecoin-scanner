@@ -1,16 +1,14 @@
-# Poslední sken: 02.12.2026 · 13:55
+# Poslední sken: 02.12.2026 · 13:58
 
-- kandidátů v rozsahu zdrojů: 70
-- prověřeno do hloubky (RugCheck): 4
-- **prošlo a odesláno: 1**
-  - $CULT `EWWtHwfywLVvgdfkAbtH3hmVupaEwsfwvDvSK8vWpump`
+- kandidátů v rozsahu zdrojů: 68
+- prověřeno do hloubky (RugCheck): 3
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 42
+- MC mimo rozsah: 40
 - starší 2 h: 16
-- už posláno: 6
+- už posláno: 8
 - není z pump.fun: 2
 - prudce padá: 1
-- mladší 10 min: 1
 - top10 > 25 %: 1

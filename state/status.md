@@ -1,13 +1,14 @@
-# Poslední sken: 02.12.2026 · 14:38
+# Poslední sken: 02.12.2026 · 14:48
 
-- kandidátů v rozsahu zdrojů: 66
-- prověřeno do hloubky (RugCheck): 1
-- **prošlo a odesláno: 1**
-  - $SIE `FiZoArfghnSgPHbzbTSFtBJnn9nWEYZc4uJAp8vmpump`
+- kandidátů v rozsahu zdrojů: 70
+- prověřeno do hloubky (RugCheck): 2
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 38
+- MC mimo rozsah: 41
 - starší 2 h: 18
-- už posláno: 7
-- prudce padá: 2
+- už posláno: 8
+- mladší 10 min: 1
+- top10 > 25 %: 1
+- není z pump.fun: 1

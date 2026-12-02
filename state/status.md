@@ -1,15 +1,14 @@
-# Poslední sken: 02.12.2026 · 13:25
+# Poslední sken: 02.12.2026 · 13:34
 
-- kandidátů v rozsahu zdrojů: 71
-- prověřeno do hloubky (RugCheck): 2
+- kandidátů v rozsahu zdrojů: 72
+- prověřeno do hloubky (RugCheck): 1
 - **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 45
-- starší 2 h: 17
+- MC mimo rozsah: 44
+- starší 2 h: 18
 - už posláno: 5
+- prudce padá: 3
 - mladší 10 min: 1
-- prudce padá: 1
-- nafouknutí holdeři: 1
-- kopie většího tokenu: 1
+- RugCheck danger: 1

@@ -1,15 +1,16 @@
-# Poslední sken: 02.12.2026 · 13:43
+# Poslední sken: 02.12.2026 · 13:55
 
-- kandidátů v rozsahu zdrojů: 71
-- prověřeno do hloubky (RugCheck): 2
+- kandidátů v rozsahu zdrojů: 70
+- prověřeno do hloubky (RugCheck): 4
 - **prošlo a odesláno: 1**
-  - $CKIT `Gqr6EdyfKTxjVKGg2wMFEuWH4n45YtoFBWs5L4qupump`
+  - $CULT `EWWtHwfywLVvgdfkAbtH3hmVupaEwsfwvDvSK8vWpump`
 
 Vyřazeno:
 
-- MC mimo rozsah: 41
-- starší 2 h: 20
-- už posláno: 5
-- mladší 10 min: 2
+- MC mimo rozsah: 42
+- starší 2 h: 16
+- už posláno: 6
+- není z pump.fun: 2
 - prudce padá: 1
-- není z pump.fun: 1
+- mladší 10 min: 1
+- top10 > 25 %: 1

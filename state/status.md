@@ -1,14 +1,12 @@
-# Poslední sken: 02.12.2026 · 15:42
+# Poslední sken: 02.12.2026 · 15:45
 
-- kandidátů v rozsahu zdrojů: 66
-- prověřeno do hloubky (RugCheck): 2
-- **prošlo a odesláno: 1**
-  - $TÈHI `BqqMCxdiV8MPSnYSnTZieooZzrd7YnG4vA7mVw3wpump`
+- kandidátů v rozsahu zdrojů: 69
+- prověřeno do hloubky (RugCheck): 1
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
 - MC mimo rozsah: 42
-- starší 2 h: 14
-- už posláno: 7
-- prudce padá: 1
+- starší 2 h: 18
+- už posláno: 8
 - kopie většího tokenu: 1

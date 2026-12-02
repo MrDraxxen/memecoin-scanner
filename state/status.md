@@ -1,6 +1,6 @@
-# Poslední sken: 03.12.2026 · 00:31
+# Poslední sken: 03.12.2026 · 00:34
 
-- kandidátů v rozsahu zdrojů: 74
+- kandidátů v rozsahu zdrojů: 76
 - prověřeno do hloubky (RugCheck): 6
 - **prošlo a odesláno: 0**
 
@@ -11,6 +11,7 @@ Vyřazeno:
 - už posláno: 4
 - není z pump.fun: 3
 - prudce padá: 2
+- mladší 10 min: 2
 - insideři: 1
 - top10 > 25 %: 1
 - RugCheck danger: 1

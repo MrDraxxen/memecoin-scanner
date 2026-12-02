@@ -1,15 +1,17 @@
-# Poslední sken: 02.12.2026 · 19:26
+# Poslední sken: 02.12.2026 · 19:36
 
-- kandidátů v rozsahu zdrojů: 69
-- prověřeno do hloubky (RugCheck): 1
-- **prošlo a odesláno: 0**
+- kandidátů v rozsahu zdrojů: 70
+- prověřeno do hloubky (RugCheck): 4
+- **prošlo a odesláno: 1**
+  - $TAILINU `CpE8YoD6XcjEDrmx8bsDW6yeVekX9JGVLvugCdq7pump`
 
 Vyřazeno:
 
-- MC mimo rozsah: 42
-- starší 2 h: 14
+- MC mimo rozsah: 41
+- starší 2 h: 16
 - už posláno: 6
-- mladší 10 min: 4
+- boti/wash: 2
 - prudce padá: 1
-- boti/wash: 1
+- bundle > 10 %: 1
 - top10 > 25 %: 1
+- RugCheck danger: 1

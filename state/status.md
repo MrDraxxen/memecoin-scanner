@@ -1,18 +1,16 @@
-# Poslední sken: 02.12.2026 · 00:51
+# Poslední sken: 02.12.2026 · 01:01
 
 - kandidátů v rozsahu zdrojů: 128
-- prověřeno do hloubky (RugCheck): 9
-- **prošlo a odesláno: 0**
+- prověřeno do hloubky (RugCheck): 14
+- **prošlo a odesláno: 1**
+  - $BUFFET `AjksovuWbHXwknSqGfqoMF3ZRHnkawJEpkB2UspWpump`
 
 Vyřazeno:
 
-- MC mimo rozsah: 51
-- starší 2 h: 47
-- už posláno: 9
-- boti/wash: 6
-- není z pump.fun: 5
-- mladší 10 min: 3
+- starší 2 h: 53
+- MC mimo rozsah: 43
+- není z pump.fun: 10
+- už posláno: 8
+- boti/wash: 5
+- mladší 10 min: 5
 - kopie většího tokenu: 3
-- prudce padá: 2
-- neznamé stáří: 1
-- insideři: 1

@@ -1,15 +1,15 @@
-# Poslední sken: 02.12.2026 · 02:58
+# Poslední sken: 02.12.2026 · 03:07
 
-- kandidátů v rozsahu zdrojů: 107
+- kandidátů v rozsahu zdrojů: 111
 - prověřeno do hloubky (RugCheck): 4
-- **prošlo a odesláno: 1**
-  - $CAN `EtzMaomH5GXYsJjpJ2wXTC1BmMkpFfk8Xu8GXBgkpump`
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- starší 2 h: 48
-- MC mimo rozsah: 42
-- už posláno: 11
-- prudce padá: 2
-- kopie většího tokenu: 2
+- starší 2 h: 54
+- MC mimo rozsah: 41
+- už posláno: 12
+- není z pump.fun: 1
 - insideři: 1
+- RugCheck danger: 1
+- kopie většího tokenu: 1

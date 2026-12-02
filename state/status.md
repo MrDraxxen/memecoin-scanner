@@ -1,16 +1,16 @@
-# Poslední sken: 02.12.2026 · 15:12
+# Poslední sken: 02.12.2026 · 15:22
 
-- kandidátů v rozsahu zdrojů: 69
-- prověřeno do hloubky (RugCheck): 8
-- **prošlo a odesláno: 0**
+- kandidátů v rozsahu zdrojů: 67
+- prověřeno do hloubky (RugCheck): 5
+- **prošlo a odesláno: 1**
+  - $DONATE `4Fm4zFnZfZrLv9VDZ3G4QLUbRpsNPnQknZWFTnrcpump`
 
 Vyřazeno:
 
 - MC mimo rozsah: 39
 - starší 2 h: 15
 - už posláno: 7
-- RugCheck danger: 2
-- insideři: 2
 - kopie většího tokenu: 2
-- top10 > 25 %: 1
-- není z pump.fun: 1
+- mladší 10 min: 1
+- insideři: 1
+- RugCheck danger: 1

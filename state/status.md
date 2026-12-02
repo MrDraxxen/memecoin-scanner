@@ -1,16 +1,14 @@
-# Poslední sken: 02.12.2026 · 09:52
+# Poslední sken: 02.12.2026 · 10:02
 
-- kandidátů v rozsahu zdrojů: 116
+- kandidátů v rozsahu zdrojů: 125
 - prověřeno do hloubky (RugCheck): 3
-- **prošlo a odesláno: 0**
+- **prošlo a odesláno: 1**
+  - $Ozosnel `6rSYawh4wree4ES4WaundHXLztj2szVwPBqeUfjSpump`
 
 Vyřazeno:
 
-- starší 2 h: 62
+- starší 2 h: 77
 - MC mimo rozsah: 37
-- už posláno: 9
-- boti/wash: 3
-- málo holderů: 2
+- už posláno: 7
+- top10 > 25 %: 2
 - mladší 10 min: 1
-- prudce padá: 1
-- RugCheck nedostupný: 1

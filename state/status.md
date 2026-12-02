@@ -1,19 +1,17 @@
-# Poslední sken: 02.12.2026 · 01:54
+# Poslední sken: 02.12.2026 · 02:04
 
-- kandidátů v rozsahu zdrojů: 124
-- prověřeno do hloubky (RugCheck): 9
-- **prošlo a odesláno: 1**
-  - $AMCF `3FEeoXNPSEGpqxqHR8ZndfnW4PefWqv9sX1mEJFhpump`
+- kandidátů v rozsahu zdrojů: 114
+- prověřeno do hloubky (RugCheck): 5
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- starší 2 h: 43
-- MC mimo rozsah: 42
-- mladší 10 min: 13
-- už posláno: 13
-- není z pump.fun: 3
+- starší 2 h: 49
+- MC mimo rozsah: 43
+- už posláno: 12
 - boti/wash: 2
 - prudce padá: 2
 - bundle > 10 %: 2
-- kopie většího tokenu: 2
-- RugCheck danger: 1
+- není z pump.fun: 2
+- mladší 10 min: 1
+- kopie většího tokenu: 1

@@ -1,15 +1,16 @@
-# Poslední sken: 03.12.2026 · 01:48
+# Poslední sken: 03.12.2026 · 01:58
 
-- kandidátů v rozsahu zdrojů: 73
-- prověřeno do hloubky (RugCheck): 3
-- **prošlo a odesláno: 1**
-  - $LIANG `h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump`
+- kandidátů v rozsahu zdrojů: 76
+- prověřeno do hloubky (RugCheck): 4
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 43
-- starší 2 h: 19
-- už posláno: 6
-- prudce padá: 2
+- MC mimo rozsah: 45
+- starší 2 h: 18
+- už posláno: 7
+- kopie většího tokenu: 2
+- mladší 10 min: 1
+- prudce padá: 1
+- bundle > 10 %: 1
 - RugCheck danger: 1
-- kopie většího tokenu: 1

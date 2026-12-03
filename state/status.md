@@ -1,17 +1,16 @@
-# Poslední sken: 03.12.2026 · 20:24
+# Poslední sken: 03.12.2026 · 20:34
 
 - kandidátů v rozsahu zdrojů: 96
-- prověřeno do hloubky (RugCheck): 16
-- **prošlo a odesláno: 1**
-  - $COOKED `G2paWeZMEVQAmYddmqMhEDmXA1Z9jVnZLV4fdaPxpump`
+- prověřeno do hloubky (RugCheck): 11
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 43
-- starší 2 h: 24
-- není z pump.fun: 13
-- mladší 10 min: 7
+- MC mimo rozsah: 42
+- starší 2 h: 25
+- mladší 10 min: 12
+- není z pump.fun: 9
 - už posláno: 5
 - boti/wash: 1
-- bundle > 10 %: 1
+- nafouknutí holdeři: 1
 - kopie většího tokenu: 1

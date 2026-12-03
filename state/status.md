@@ -1,14 +1,14 @@
-# Poslední sken: 03.12.2026 · 16:26
+# Poslední sken: 03.12.2026 · 16:29
 
-- kandidátů v rozsahu zdrojů: 67
-- prověřeno do hloubky (RugCheck): 2
-- **prošlo a odesláno: 1**
-  - $QC `3v1zS9g7Uzt32tTmt6rPcH2abumx6U1S3RdhRGcUpump`
+- kandidátů v rozsahu zdrojů: 65
+- prověřeno do hloubky (RugCheck): 1
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 41
+- MC mimo rozsah: 38
 - starší 2 h: 20
-- už posláno: 3
+- už posláno: 4
+- málo obchodů: 1
 - mladší 10 min: 1
 - kopie většího tokenu: 1

@@ -1,13 +1,11 @@
-# Poslední sken: 03.12.2026 · 06:02
+# Poslední sken: 03.12.2026 · 06:12
 
-- kandidátů v rozsahu zdrojů: 70
+- kandidátů v rozsahu zdrojů: 71
 - prověřeno do hloubky (RugCheck): 0
 - **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 43
-- starší 2 h: 22
-- prudce padá: 3
-- už posláno: 1
+- MC mimo rozsah: 46
+- starší 2 h: 24
 - mladší 10 min: 1

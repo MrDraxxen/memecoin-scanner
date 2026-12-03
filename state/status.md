@@ -1,18 +1,18 @@
-# Poslední sken: 03.12.2026 · 14:20
+# Poslední sken: 03.12.2026 · 14:30
 
-- kandidátů v rozsahu zdrojů: 85
-- prověřeno do hloubky (RugCheck): 7
-- **prošlo a odesláno: 1**
-  - $PERPES `DCH3Zye6AfeWgY2SVYVASxh12PuwGy2v1QdXXzxVpump`
+- kandidátů v rozsahu zdrojů: 89
+- prověřeno do hloubky (RugCheck): 14
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 40
-- starší 2 h: 23
-- mladší 10 min: 9
+- MC mimo rozsah: 42
+- starší 2 h: 20
+- není z pump.fun: 9
+- mladší 10 min: 5
 - už posláno: 4
-- není z pump.fun: 3
-- prudce padá: 2
-- insideři: 1
-- top10 > 25 %: 1
+- boti/wash: 3
+- insideři: 3
+- prudce padá: 1
+- nafouknutí holdeři: 1
 - kopie většího tokenu: 1

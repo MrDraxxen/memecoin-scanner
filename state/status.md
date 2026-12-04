@@ -1,19 +1,16 @@
-# Poslední sken: 04.12.2026 · 17:06
+# Poslední sken: 04.12.2026 · 17:16
 
-- kandidátů v rozsahu zdrojů: 113
-- prověřeno do hloubky (RugCheck): 13
-- **prošlo a odesláno: 1**
-  - $WINNER `6VKuGfDW869rG8Lx6qYWcktXFkkbuStRu3mz36NTpump`
+- kandidátů v rozsahu zdrojů: 101
+- prověřeno do hloubky (RugCheck): 11
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 55
-- starší 2 h: 23
-- už posláno: 11
-- není z pump.fun: 10
-- mladší 10 min: 7
-- prudce padá: 2
+- MC mimo rozsah: 53
+- starší 2 h: 17
+- už posláno: 12
+- není z pump.fun: 7
+- mladší 10 min: 4
+- top10 > 25 %: 4
+- prudce padá: 3
 - neznamé stáří: 1
-- málo obchodů: 1
-- top10 > 25 %: 1
-- kopie většího tokenu: 1

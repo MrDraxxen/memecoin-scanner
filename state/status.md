@@ -1,19 +1,17 @@
-# Poslední sken: 04.12.2026 · 17:29
+# Poslední sken: 04.12.2026 · 17:38
 
-- kandidátů v rozsahu zdrojů: 120
-- prověřeno do hloubky (RugCheck): 12
-- **prošlo a odesláno: 1**
-  - $ELUN `2rnQKm47eByqnmoZqzvyow6s9P68jqG3qg3ycnPGpump`
+- kandidátů v rozsahu zdrojů: 104
+- prověřeno do hloubky (RugCheck): 10
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 62
-- starší 2 h: 20
-- už posláno: 11
-- není z pump.fun: 10
-- mladší 10 min: 9
-- boti/wash: 2
-- málo obchodů: 2
+- MC mimo rozsah: 58
+- starší 2 h: 17
+- už posláno: 10
+- není z pump.fun: 8
+- mladší 10 min: 7
 - neznamé stáří: 1
-- prudce padá: 1
-- nafouknutí holdeři: 1
+- málo obchodů: 1
+- RugCheck danger: 1
+- kopie většího tokenu: 1

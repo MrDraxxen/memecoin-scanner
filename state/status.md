@@ -1,19 +1,17 @@
-# Poslední sken: 04.12.2026 · 06:52
+# Poslední sken: 04.12.2026 · 07:02
 
 - kandidátů v rozsahu zdrojů: 91
-- prověřeno do hloubky (RugCheck): 8
-- **prošlo a odesláno: 1**
-  - $Darla `H5LupRorZdNd2BfArtSb3K2SwQjXG1sfFeuQ8nwNpump`
+- prověřeno do hloubky (RugCheck): 7
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 44
-- starší 2 h: 19
-- už posláno: 11
+- MC mimo rozsah: 45
+- starší 2 h: 20
+- už posláno: 12
 - není z pump.fun: 5
-- boti/wash: 3
+- prudce padá: 3
 - mladší 10 min: 3
-- prudce padá: 2
-- málo obchodů: 1
+- boti/wash: 1
 - insideři: 1
 - kopie většího tokenu: 1

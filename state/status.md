@@ -1,18 +1,17 @@
-# Poslední sken: 04.12.2026 · 05:49
+# Poslední sken: 04.12.2026 · 05:59
 
-- kandidátů v rozsahu zdrojů: 104
-- prověřeno do hloubky (RugCheck): 10
-- **prošlo a odesláno: 1**
-  - $VAEL `Fa9ASfq1oTMkC9yVwXjFbHPCcdnkFZHy9aZ9DE1qpump`
+- kandidátů v rozsahu zdrojů: 93
+- prověřeno do hloubky (RugCheck): 8
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 55
-- starší 2 h: 21
-- mladší 10 min: 9
-- už posláno: 8
-- není z pump.fun: 6
-- prudce padá: 1
-- insideři: 1
+- MC mimo rozsah: 48
+- starší 2 h: 19
+- už posláno: 9
+- není z pump.fun: 7
+- mladší 10 min: 4
+- prudce padá: 3
+- boti/wash: 1
+- málo obchodů: 1
 - bundle > 10 %: 1
-- kopie většího tokenu: 1

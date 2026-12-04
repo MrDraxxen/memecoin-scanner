@@ -1,16 +1,19 @@
-# Poslední sken: 04.12.2026 · 06:29
+# Poslední sken: 04.12.2026 · 06:39
 
-- kandidátů v rozsahu zdrojů: 100
-- prověřeno do hloubky (RugCheck): 12
-- **prošlo a odesláno: 1**
-  - $KOTH `CVX7r3WuuhLqTRWuwiWgMUqS4Cfznzefxuju8Fhcpump`
+- kandidátů v rozsahu zdrojů: 105
+- prověřeno do hloubky (RugCheck): 13
+- **prošlo a odesláno: 2**
+  - $BOB `3zudEWRr98dnuPvRigEv1rcL3UeA1W5T4Ho9V3fspump`
+  - $SANTAGUY `2ysS3jF4zFcYT4vCwg45DuV9yJDXpVqJDZY32cKRpump`
 
 Vyřazeno:
 
-- MC mimo rozsah: 46
-- starší 2 h: 19
-- není z pump.fun: 11
-- mladší 10 min: 10
+- MC mimo rozsah: 47
+- starší 2 h: 18
+- mladší 10 min: 11
+- není z pump.fun: 10
 - už posláno: 9
-- prudce padá: 3
-- boti/wash: 1
+- boti/wash: 4
+- prudce padá: 2
+- málo obchodů: 1
+- insideři: 1

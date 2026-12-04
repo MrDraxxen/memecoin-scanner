@@ -1,18 +1,17 @@
-# Poslední sken: 04.12.2026 · 23:40
+# Poslední sken: 04.12.2026 · 23:50
 
-- kandidátů v rozsahu zdrojů: 110
-- prověřeno do hloubky (RugCheck): 7
-- **prošlo a odesláno: 0**
+- kandidátů v rozsahu zdrojů: 101
+- prověřeno do hloubky (RugCheck): 5
+- **prošlo a odesláno: 1**
+  - $LTCE `F9P2ZBWDrqprDdijQMWkY87FuEdLeDH1Eg2iBcFypump`
 
 Vyřazeno:
 
-- MC mimo rozsah: 64
-- starší 2 h: 22
+- MC mimo rozsah: 59
+- starší 2 h: 20
 - už posláno: 12
-- není z pump.fun: 3
-- mladší 10 min: 2
+- mladší 10 min: 4
 - nafouknutí holdeři: 2
-- kopie většího tokenu: 2
 - prudce padá: 1
-- boti/wash: 1
-- málo obchodů: 1
+- top10 > 25 %: 1
+- kopie většího tokenu: 1

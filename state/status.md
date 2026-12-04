@@ -1,19 +1,17 @@
-# Poslední sken: 04.12.2026 · 03:10
+# Poslední sken: 04.12.2026 · 03:20
 
-- kandidátů v rozsahu zdrojů: 107
-- prověřeno do hloubky (RugCheck): 15
-- **prošlo a odesláno: 1**
-  - $GIFTMAS `FDb8yi6J2kwJjj6SCwNDxLAcvhUn1VSqkMAMeXnGpump`
+- kandidátů v rozsahu zdrojů: 97
+- prověřeno do hloubky (RugCheck): 9
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 42
-- starší 2 h: 24
-- mladší 10 min: 13
-- není z pump.fun: 11
+- MC mimo rozsah: 43
+- starší 2 h: 26
 - už posláno: 7
-- prudce padá: 4
-- top10 > 25 %: 2
-- málo obchodů: 1
+- mladší 10 min: 7
+- není z pump.fun: 7
+- prudce padá: 3
+- bundle > 10 %: 2
 - boti/wash: 1
-- kopie většího tokenu: 1
+- málo obchodů: 1

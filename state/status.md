@@ -1,18 +1,19 @@
-# Poslední sken: 04.12.2026 · 12:11
+# Poslední sken: 04.12.2026 · 12:21
 
-- kandidátů v rozsahu zdrojů: 99
-- prověřeno do hloubky (RugCheck): 13
-- **prošlo a odesláno: 0**
+- kandidátů v rozsahu zdrojů: 110
+- prověřeno do hloubky (RugCheck): 15
+- **prošlo a odesláno: 1**
+  - $Pillgeon `4aUVEyvDMnvoFz7V6imCXQVaCWtdgaTKPLPt3jwypump`
 
 Vyřazeno:
 
 - MC mimo rozsah: 50
-- starší 2 h: 17
+- starší 2 h: 19
 - už posláno: 14
-- není z pump.fun: 8
-- mladší 10 min: 3
-- boti/wash: 2
+- není z pump.fun: 10
+- mladší 10 min: 8
+- boti/wash: 3
 - RugCheck danger: 2
+- prudce padá: 1
 - top10 > 25 %: 1
-- nafouknutí holdeři: 1
-- kopie většího tokenu: 1
+- insideři: 1

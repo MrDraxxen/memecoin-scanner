@@ -1,18 +1,18 @@
-# Poslední sken: 04.12.2026 · 11:08
+# Poslední sken: 04.12.2026 · 11:18
 
-- kandidátů v rozsahu zdrojů: 111
-- prověřeno do hloubky (RugCheck): 15
-- **prošlo a odesláno: 0**
+- kandidátů v rozsahu zdrojů: 109
+- prověřeno do hloubky (RugCheck): 18
+- **prošlo a odesláno: 1**
+  - $Blindbench `4vtjhBXSSVf8hgHf6H16vYBuTok3MvzB6gJRb4VBpump`
 
 Vyřazeno:
 
-- MC mimo rozsah: 49
-- starší 2 h: 26
+- MC mimo rozsah: 46
+- starší 2 h: 20
+- není z pump.fun: 15
 - už posláno: 13
-- není z pump.fun: 13
+- mladší 10 min: 8
 - boti/wash: 3
-- prudce padá: 2
-- mladší 10 min: 2
-- málo obchodů: 1
-- top10 > 25 %: 1
-- kopie většího tokenu: 1
+- prudce padá: 1
+- insideři: 1
+- RugCheck danger: 1

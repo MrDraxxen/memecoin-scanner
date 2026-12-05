@@ -1,16 +1,16 @@
-# Poslední sken: 05.12.2026 · 17:40
+# Poslední sken: 05.12.2026 · 17:50
 
-- kandidátů v rozsahu zdrojů: 90
-- prověřeno do hloubky (RugCheck): 9
-- **prošlo a odesláno: 0**
+- kandidátů v rozsahu zdrojů: 96
+- prověřeno do hloubky (RugCheck): 10
+- **prošlo a odesláno: 1**
+  - $CRUMB `TmQGWL2wn6wTpYH4F8vHhLz6LbtQWaC8LFXAWjJpump`
 
 Vyřazeno:
 
-- MC mimo rozsah: 47
-- starší 2 h: 21
-- není z pump.fun: 6
+- MC mimo rozsah: 50
+- starší 2 h: 19
+- mladší 10 min: 10
+- není z pump.fun: 8
 - už posláno: 5
-- mladší 10 min: 5
-- boti/wash: 3
-- RugCheck danger: 2
-- kopie většího tokenu: 1
+- boti/wash: 2
+- RugCheck danger: 1

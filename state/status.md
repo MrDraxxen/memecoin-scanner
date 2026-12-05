@@ -1,17 +1,16 @@
-# Poslední sken: 05.12.2026 · 08:50
+# Poslední sken: 05.12.2026 · 09:00
 
-- kandidátů v rozsahu zdrojů: 107
-- prověřeno do hloubky (RugCheck): 20
-- **prošlo a odesláno: 1**
-  - $PlanB `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
+- kandidátů v rozsahu zdrojů: 108
+- prověřeno do hloubky (RugCheck): 18
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 62
-- není z pump.fun: 17
-- starší 2 h: 12
-- mladší 10 min: 5
-- už posláno: 4
-- boti/wash: 2
-- prudce padá: 2
-- top10 > 25 %: 2
+- MC mimo rozsah: 61
+- není z pump.fun: 16
+- starší 2 h: 14
+- mladší 10 min: 9
+- už posláno: 5
+- boti/wash: 1
+- nafouknutí holdeři: 1
+- top10 > 25 %: 1

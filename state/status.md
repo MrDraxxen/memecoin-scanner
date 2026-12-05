@@ -1,19 +1,19 @@
-# Poslední sken: 05.12.2026 · 21:02
+# Poslední sken: 05.12.2026 · 21:12
 
-- kandidátů v rozsahu zdrojů: 91
-- prověřeno do hloubky (RugCheck): 13
-- **prošlo a odesláno: 1**
-  - $Entropy `bWGv3zLhwsoz7EK892gAjtkc1xXTVRp7CLAHDTzpump`
+- kandidátů v rozsahu zdrojů: 94
+- prověřeno do hloubky (RugCheck): 10
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
 - MC mimo rozsah: 54
-- starší 2 h: 17
-- není z pump.fun: 6
-- už posláno: 4
+- starší 2 h: 15
+- mladší 10 min: 5
+- už posláno: 5
+- není z pump.fun: 5
 - boti/wash: 2
+- málo obchodů: 2
 - RugCheck danger: 2
 - top10 > 25 %: 2
-- mladší 10 min: 1
-- nafouknutí holdeři: 1
+- prudce padá: 1
 - kopie většího tokenu: 1

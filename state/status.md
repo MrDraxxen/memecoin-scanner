@@ -1,17 +1,16 @@
-# Poslední sken: 05.12.2026 · 03:42
+# Poslední sken: 05.12.2026 · 03:52
 
-- kandidátů v rozsahu zdrojů: 100
-- prověřeno do hloubky (RugCheck): 10
-- **prošlo a odesláno: 1**
-  - $P=NP `56A4As1Ed5qkzHy1oTeNnd17YbrDeWFYri4aCNNqpump`
+- kandidátů v rozsahu zdrojů: 102
+- prověřeno do hloubky (RugCheck): 7
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 56
+- MC mimo rozsah: 58
 - starší 2 h: 19
-- není z pump.fun: 8
-- už posláno: 6
-- mladší 10 min: 4
-- boti/wash: 3
+- už posláno: 7
+- mladší 10 min: 7
+- není z pump.fun: 6
 - prudce padá: 2
+- boti/wash: 2
 - top10 > 25 %: 1

@@ -1,17 +1,17 @@
-# Poslední sken: 05.12.2026 · 16:27
+# Poslední sken: 05.12.2026 · 16:37
 
-- kandidátů v rozsahu zdrojů: 76
-- prověřeno do hloubky (RugCheck): 5
-- **prošlo a odesláno: 0**
+- kandidátů v rozsahu zdrojů: 77
+- prověřeno do hloubky (RugCheck): 6
+- **prošlo a odesláno: 1**
+  - $BADGER `EiRTvQfuRCRGo8vGqVqegA1VKqN4dtWk2YequmuZrTbN`
 
 Vyřazeno:
 
-- MC mimo rozsah: 47
-- starší 2 h: 15
+- MC mimo rozsah: 48
+- starší 2 h: 16
 - už posláno: 4
-- mladší 10 min: 4
-- není z pump.fun: 2
+- není z pump.fun: 3
+- mladší 10 min: 2
 - boti/wash: 1
 - nafouknutí holdeři: 1
-- top10 > 25 %: 1
 - kopie většího tokenu: 1

@@ -1,17 +1,18 @@
-# Poslední sken: 05.12.2026 · 01:46
+# Poslední sken: 05.12.2026 · 01:56
 
-- kandidátů v rozsahu zdrojů: 101
-- prověřeno do hloubky (RugCheck): 9
-- **prošlo a odesláno: 0**
+- kandidátů v rozsahu zdrojů: 107
+- prověřeno do hloubky (RugCheck): 11
+- **prošlo a odesláno: 1**
+  - $P `DACG6aXqzSb5FisWPAKbaDwDonpBhCW7q41hsQ96pump`
 
 Vyřazeno:
 
-- MC mimo rozsah: 55
-- starší 2 h: 21
+- MC mimo rozsah: 57
+- starší 2 h: 23
 - už posláno: 11
-- není z pump.fun: 5
-- mladší 10 min: 4
-- top10 > 25 %: 2
+- není z pump.fun: 7
+- prudce padá: 2
+- mladší 10 min: 2
+- bundle > 10 %: 2
 - boti/wash: 1
-- insideři: 1
-- velryba: 1
+- kopie většího tokenu: 1

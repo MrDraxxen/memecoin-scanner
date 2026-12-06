@@ -1,19 +1,17 @@
-# Poslední sken: 06.12.2026 · 12:23
+# Poslední sken: 06.12.2026 · 12:33
 
-- kandidátů v rozsahu zdrojů: 109
-- prověřeno do hloubky (RugCheck): 13
-- **prošlo a odesláno: 1**
-  - $WILBUR `EMZ5xL615DpukgANo5D1aWiJtc4iysKEQya9UFfayAuB`
+- kandidátů v rozsahu zdrojů: 111
+- prověřeno do hloubky (RugCheck): 8
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
 - MC mimo rozsah: 61
-- starší 2 h: 18
-- mladší 10 min: 10
-- není z pump.fun: 9
-- už posláno: 3
-- boti/wash: 2
+- starší 2 h: 21
+- mladší 10 min: 12
+- není z pump.fun: 6
+- už posláno: 4
+- boti/wash: 3
 - top10 > 25 %: 2
 - neznamé stáří: 1
 - málo obchodů: 1
-- RugCheck nedostupný: 1

@@ -1,17 +1,15 @@
-# Poslední sken: 06.12.2026 · 07:18
+# Poslední sken: 06.12.2026 · 07:28
 
-- kandidátů v rozsahu zdrojů: 113
+- kandidátů v rozsahu zdrojů: 106
 - prověřeno do hloubky (RugCheck): 12
-- **prošlo a odesláno: 1**
-  - $ZEPE `64gWKBd5VDyaaHpFodACNE2KWAb3W2GuF2NLmmx1pump`
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 58
-- starší 2 h: 25
-- není z pump.fun: 9
-- mladší 10 min: 7
-- už posláno: 6
-- boti/wash: 5
+- MC mimo rozsah: 56
+- starší 2 h: 23
+- není z pump.fun: 11
+- už posláno: 7
+- mladší 10 min: 6
+- boti/wash: 2
 - top10 > 25 %: 1
-- kopie většího tokenu: 1

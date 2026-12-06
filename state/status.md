@@ -1,19 +1,17 @@
-# Poslední sken: 06.12.2026 · 04:39
+# Poslední sken: 06.12.2026 · 04:49
 
-- kandidátů v rozsahu zdrojů: 107
-- prověřeno do hloubky (RugCheck): 14
-- **prošlo a odesláno: 1**
-  - $PIG-1 `FEbm5B5BbYbY5zJ7LoADDHAvSbAXuX8imgVV5CURpump`
+- kandidátů v rozsahu zdrojů: 108
+- prověřeno do hloubky (RugCheck): 9
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 55
-- starší 2 h: 21
-- není z pump.fun: 10
-- boti/wash: 6
+- MC mimo rozsah: 60
+- starší 2 h: 23
+- není z pump.fun: 7
+- boti/wash: 5
 - už posláno: 5
-- mladší 10 min: 3
-- prudce padá: 2
-- top10 > 25 %: 2
+- mladší 10 min: 5
 - neznamé stáří: 1
+- top10 > 25 %: 1
 - RugCheck danger: 1

@@ -1,16 +1,17 @@
-# Poslední sken: 06.12.2026 · 01:17
+# Poslední sken: 06.12.2026 · 01:27
 
-- kandidátů v rozsahu zdrojů: 103
-- prověřeno do hloubky (RugCheck): 11
-- **prošlo a odesláno: 0**
+- kandidátů v rozsahu zdrojů: 101
+- prověřeno do hloubky (RugCheck): 14
+- **prošlo a odesláno: 1**
+  - $staysharp `5jngRiTtDLVKCZx349y6SB8HC96YWDcx3dkTHhkUpump`
 
 Vyřazeno:
 
-- MC mimo rozsah: 58
-- starší 2 h: 22
-- není z pump.fun: 9
-- mladší 10 min: 6
-- prudce padá: 2
+- MC mimo rozsah: 62
+- starší 2 h: 20
+- není z pump.fun: 11
 - už posláno: 2
 - boti/wash: 2
-- top10 > 25 %: 2
+- mladší 10 min: 1
+- top10 > 25 %: 1
+- kopie většího tokenu: 1

@@ -1,18 +1,16 @@
-# Poslední sken: 06.12.2026 · 13:26
+# Poslední sken: 06.12.2026 · 13:29
 
-- kandidátů v rozsahu zdrojů: 102
-- prověřeno do hloubky (RugCheck): 15
-- **prošlo a odesláno: 1**
-  - $Blip `2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump`
+- kandidátů v rozsahu zdrojů: 91
+- prověřeno do hloubky (RugCheck): 9
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 54
-- starší 2 h: 21
-- není z pump.fun: 11
-- mladší 10 min: 6
-- už posláno: 4
-- boti/wash: 2
+- MC mimo rozsah: 55
+- starší 2 h: 20
+- není z pump.fun: 7
+- už posláno: 5
+- mladší 10 min: 1
+- boti/wash: 1
 - nafouknutí holdeři: 1
 - top10 > 25 %: 1
-- RugCheck danger: 1

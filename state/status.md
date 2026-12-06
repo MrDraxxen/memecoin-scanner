@@ -1,20 +1,18 @@
-# Poslední sken: 06.12.2026 · 03:43
+# Poslední sken: 06.12.2026 · 03:46
 
-- kandidátů v rozsahu zdrojů: 107
-- prověřeno do hloubky (RugCheck): 12
+- kandidátů v rozsahu zdrojů: 101
+- prověřeno do hloubky (RugCheck): 8
 - **prošlo a odesláno: 1**
-  - $HOHOHO `HXApoK3VQgXgBmWiY4nF3drCpH9zBKoPnzuXLhCPvjfz`
+  - $Haro `GQPeQW8F5vkVjaek8UZkhz5hQqzuifWCjRRfq6Z5dyAk`
 
 Vyřazeno:
 
-- MC mimo rozsah: 58
+- MC mimo rozsah: 57
 - starší 2 h: 22
-- není z pump.fun: 7
-- mladší 10 min: 5
-- už posláno: 3
-- boti/wash: 3
+- mladší 10 min: 4
+- už posláno: 4
+- není z pump.fun: 4
+- prudce padá: 3
 - top10 > 25 %: 3
-- prudce padá: 2
+- boti/wash: 2
 - neznamé stáří: 1
-- málo obchodů: 1
-- kopie většího tokenu: 1

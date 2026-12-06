@@ -1,18 +1,17 @@
-# Poslední sken: 06.12.2026 · 02:10
+# Poslední sken: 06.12.2026 · 02:20
 
-- kandidátů v rozsahu zdrojů: 108
-- prověřeno do hloubky (RugCheck): 13
-- **prošlo a odesláno: 1**
-  - $CALLING `4irjfx6Lomvz6ZBuZVxrR62ahyDB1RbyTuBBZUSTpump`
+- kandidátů v rozsahu zdrojů: 107
+- prověřeno do hloubky (RugCheck): 12
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 59
+- MC mimo rozsah: 56
 - starší 2 h: 23
 - není z pump.fun: 11
-- mladší 10 min: 5
-- boti/wash: 3
-- už posláno: 2
-- prudce padá: 2
+- mladší 10 min: 9
+- už posláno: 3
+- boti/wash: 2
 - neznamé stáří: 1
+- prudce padá: 1
 - top10 > 25 %: 1

@@ -1,18 +1,16 @@
-# Poslední sken: 06.12.2026 · 15:15
+# Poslední sken: 06.12.2026 · 15:25
 
-- kandidátů v rozsahu zdrojů: 117
-- prověřeno do hloubky (RugCheck): 13
-- **prošlo a odesláno: 1**
-  - $Orion `J1pJaqLDdwZQgauEuRMagr97B4CGK4mqczcRN93PKR7q`
+- kandidátů v rozsahu zdrojů: 105
+- prověřeno do hloubky (RugCheck): 15
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 63
-- starší 2 h: 25
-- není z pump.fun: 9
-- už posláno: 6
-- mladší 10 min: 6
+- MC mimo rozsah: 58
+- starší 2 h: 20
+- není z pump.fun: 12
+- už posláno: 5
+- mladší 10 min: 4
 - boti/wash: 3
 - kopie většího tokenu: 2
-- málo obchodů: 1
 - top10 > 25 %: 1

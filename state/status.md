@@ -1,20 +1,21 @@
-# Poslední sken: 08.12.2026 · 00:11
+# Poslední sken: 08.12.2026 · 00:20
 
-- kandidátů v rozsahu zdrojů: 88
+- kandidátů v rozsahu zdrojů: 91
 - prověřeno do hloubky (RugCheck): 15
-- **prošlo a odesláno: 2**
-  - $PJ.2.1 `H3GiNrGkdndKHBnvi25USiSTy71bCycbJG4W5UrRpump`
-  - $washington `H5Lv5o6WQ2mb1Km2hyiBYzoRQYXFqe94e1rm4Ju9pump`
+- **prošlo a odesláno: 1**
+  - $PAPERHAND `68cjoAuqGUMC7Kx8mPX9dwLVKG3oAFHzhRKenKFqpump`
 
 Vyřazeno:
 
 - MC mimo rozsah: 41
-- starší 2 h: 21
+- starší 2 h: 19
 - není z pump.fun: 9
-- už posláno: 6
+- už posláno: 8
 - boti/wash: 3
+- mladší 10 min: 3
 - top10 > 25 %: 2
 - prudce padá: 1
-- mladší 10 min: 1
+- málo obchodů: 1
+- nafouknutí holdeři: 1
 - cluster > 15 %: 1
 - kopie většího tokenu: 1

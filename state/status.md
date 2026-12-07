@@ -1,16 +1,17 @@
-# Poslední sken: 07.12.2026 · 06:17
+# Poslední sken: 07.12.2026 · 06:27
 
-- kandidátů v rozsahu zdrojů: 119
-- prověřeno do hloubky (RugCheck): 16
-- **prošlo a odesláno: 0**
+- kandidátů v rozsahu zdrojů: 103
+- prověřeno do hloubky (RugCheck): 10
+- **prošlo a odesláno: 2**
+  - $FISHBILL `9e3mYNHGRyAkY32n5zN4DEHGHnKMGeRnYWkodo9opump`
+  - $Next `8SZPzjgp9xBGwecMmwLDNzkPWfR981ysPagA5eh8pump`
 
 Vyřazeno:
 
 - MC mimo rozsah: 62
-- starší 2 h: 22
-- není z pump.fun: 16
-- mladší 10 min: 9
-- už posláno: 6
-- boti/wash: 2
-- málo obchodů: 1
-- prudce padá: 1
+- starší 2 h: 21
+- není z pump.fun: 8
+- už posláno: 5
+- prudce padá: 2
+- mladší 10 min: 2
+- boti/wash: 1

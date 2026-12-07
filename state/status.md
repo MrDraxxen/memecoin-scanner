@@ -1,17 +1,17 @@
-# Poslední sken: 07.12.2026 · 18:50
+# Poslední sken: 07.12.2026 · 19:00
 
-- kandidátů v rozsahu zdrojů: 89
-- prověřeno do hloubky (RugCheck): 16
-- **prošlo a odesláno: 1**
-  - $ELONSAN `4FExqdpiGewvSojUfmzQjB5JtTFZGqL6ERKQ8RbQpump`
+- kandidátů v rozsahu zdrojů: 90
+- prověřeno do hloubky (RugCheck): 14
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 48
-- starší 2 h: 15
-- není z pump.fun: 11
+- MC mimo rozsah: 45
+- starší 2 h: 17
+- není z pump.fun: 10
+- mladší 10 min: 6
 - už posláno: 5
-- mladší 10 min: 4
-- nafouknutí holdeři: 2
-- kopie většího tokenu: 2
-- boti/wash: 1
+- kopie většího tokenu: 3
+- prudce padá: 2
+- málo obchodů: 1
+- top10 > 25 %: 1

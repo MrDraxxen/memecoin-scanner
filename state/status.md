@@ -1,16 +1,16 @@
-# Poslední sken: 07.12.2026 · 11:22
+# Poslední sken: 07.12.2026 · 11:32
 
-- kandidátů v rozsahu zdrojů: 89
-- prověřeno do hloubky (RugCheck): 7
-- **prošlo a odesláno: 0**
+- kandidátů v rozsahu zdrojů: 87
+- prověřeno do hloubky (RugCheck): 6
+- **prošlo a odesláno: 1**
+  - $STC `Ce8HnnYGfxTG4svmGjM4fEFBE3eZZvTvf71igBLtpump`
 
 Vyřazeno:
 
-- MC mimo rozsah: 47
-- starší 2 h: 25
-- už posláno: 5
-- není z pump.fun: 5
-- mladší 10 min: 3
-- boti/wash: 2
-- nafouknutí holdeři: 1
+- MC mimo rozsah: 41
+- starší 2 h: 29
+- už posláno: 6
+- mladší 10 min: 4
+- není z pump.fun: 4
+- málo obchodů: 1
 - kopie většího tokenu: 1

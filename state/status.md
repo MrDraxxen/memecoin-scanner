@@ -1,16 +1,17 @@
-# Poslední sken: 07.12.2026 · 04:51
+# Poslední sken: 07.12.2026 · 05:01
 
-- kandidátů v rozsahu zdrojů: 100
+- kandidátů v rozsahu zdrojů: 96
 - prověřeno do hloubky (RugCheck): 7
-- **prošlo a odesláno: 1**
-  - $ALPACAS `HQxsNzxryyZTCGXeVRqc1udXXYgDRHssk19VZWQBS5pS`
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 58
+- MC mimo rozsah: 57
 - starší 2 h: 24
-- mladší 10 min: 6
 - už posláno: 5
-- není z pump.fun: 3
-- kopie většího tokenu: 2
+- není z pump.fun: 4
+- mladší 10 min: 2
+- boti/wash: 1
+- top10 > 25 %: 1
 - RugCheck danger: 1
+- kopie většího tokenu: 1

@@ -1,19 +1,19 @@
-# Poslední sken: 07.12.2026 · 16:40
+# Poslední sken: 07.12.2026 · 16:50
 
 - kandidátů v rozsahu zdrojů: 80
-- prověřeno do hloubky (RugCheck): 12
-- **prošlo a odesláno: 2**
-  - $Poppy `6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8`
-  - $POPPY `BX1VgPjXrFqSRLnQYceYqXgMn8SCg1n2iaJGrV5cpump`
+- prověřeno do hloubky (RugCheck): 11
+- **prošlo a odesláno: 1**
+  - $HERD `7jR4qmPb5NoC2rrPMn6yoNozw8b1K7GEznft8jANi3RR`
 
 Vyřazeno:
 
 - MC mimo rozsah: 40
 - starší 2 h: 17
-- už posláno: 6
-- mladší 10 min: 5
-- není z pump.fun: 5
-- kopie většího tokenu: 2
-- insideři: 1
+- už posláno: 8
+- není z pump.fun: 4
+- mladší 10 min: 3
+- insideři: 2
+- RugCheck danger: 2
+- boti/wash: 1
 - top10 > 25 %: 1
-- RugCheck danger: 1
+- kopie většího tokenu: 1

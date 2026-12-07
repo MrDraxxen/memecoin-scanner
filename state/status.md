@@ -1,16 +1,18 @@
-# Poslední sken: 07.12.2026 · 22:57
+# Poslední sken: 07.12.2026 · 23:07
 
-- kandidátů v rozsahu zdrojů: 92
-- prověřeno do hloubky (RugCheck): 11
-- **prošlo a odesláno: 0**
+- kandidátů v rozsahu zdrojů: 106
+- prověřeno do hloubky (RugCheck): 16
+- **prošlo a odesláno: 1**
+  - $SATS `DZmXWwSuzxfCw7WFVT4V2WqUYeFogYnbnYKiru7JETCH`
 
 Vyřazeno:
 
-- MC mimo rozsah: 47
-- starší 2 h: 19
-- mladší 10 min: 8
-- není z pump.fun: 8
+- MC mimo rozsah: 53
+- starší 2 h: 20
+- není z pump.fun: 13
+- mladší 10 min: 9
 - už posláno: 5
-- top10 > 25 %: 3
-- boti/wash: 1
+- boti/wash: 2
 - prudce padá: 1
+- top10 > 25 %: 1
+- kopie většího tokenu: 1

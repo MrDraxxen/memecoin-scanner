@@ -1,18 +1,17 @@
-# Poslední sken: 07.12.2026 · 17:43
+# Poslední sken: 07.12.2026 · 17:47
 
-- kandidátů v rozsahu zdrojů: 94
-- prověřeno do hloubky (RugCheck): 14
-- **prošlo a odesláno: 1**
-  - $INCARNA `7suRCkLB9X1Z6UY6EKsHp5vnobZ5zrsiUkq9xtNopump`
+- kandidátů v rozsahu zdrojů: 99
+- prověřeno do hloubky (RugCheck): 15
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 44
-- starší 2 h: 19
-- není z pump.fun: 10
-- už posláno: 6
-- mladší 10 min: 5
-- boti/wash: 4
-- prudce padá: 2
+- MC mimo rozsah: 46
+- starší 2 h: 18
+- není z pump.fun: 12
+- už posláno: 7
+- mladší 10 min: 7
+- boti/wash: 3
+- prudce padá: 3
 - top10 > 25 %: 2
 - kopie většího tokenu: 1

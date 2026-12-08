@@ -1,18 +1,18 @@
-# Poslední sken: 08.12.2026 · 19:29
+# Poslední sken: 08.12.2026 · 19:40
 
-- kandidátů v rozsahu zdrojů: 98
-- prověřeno do hloubky (RugCheck): 12
-- **prošlo a odesláno: 0**
+- kandidátů v rozsahu zdrojů: 100
+- prověřeno do hloubky (RugCheck): 15
+- **prošlo a odesláno: 1**
+  - $SHITCAT `7e4hQSM2ceiTr12MHmPfYqU5sZpAJZ9bCkufoXzXpump`
 
 Vyřazeno:
 
-- MC mimo rozsah: 50
-- starší 2 h: 15
+- MC mimo rozsah: 49
+- starší 2 h: 20
+- není z pump.fun: 10
 - mladší 10 min: 8
-- není z pump.fun: 8
 - už posláno: 7
-- boti/wash: 3
-- prudce padá: 3
 - kopie většího tokenu: 2
-- velryba: 1
+- prudce padá: 1
+- top10 > 25 %: 1
 - nafouknutí holdeři: 1

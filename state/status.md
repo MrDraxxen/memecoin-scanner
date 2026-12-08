@@ -1,18 +1,17 @@
-# Poslední sken: 08.12.2026 · 00:54
+# Poslední sken: 08.12.2026 · 01:04
 
-- kandidátů v rozsahu zdrojů: 91
-- prověřeno do hloubky (RugCheck): 11
-- **prošlo a odesláno: 1**
-  - $ARS `56733LasX2RKjoS17w9db3WKVF82PAb1DMTgV3HGkvPQ`
+- kandidátů v rozsahu zdrojů: 99
+- prověřeno do hloubky (RugCheck): 12
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 47
+- MC mimo rozsah: 48
 - starší 2 h: 16
-- už posláno: 9
-- není z pump.fun: 6
-- mladší 10 min: 5
-- boti/wash: 3
+- už posláno: 11
+- není z pump.fun: 9
+- mladší 10 min: 6
+- boti/wash: 4
+- prudce padá: 2
 - nafouknutí holdeři: 2
-- top10 > 25 %: 1
-- cluster > 15 %: 1
+- RugCheck danger: 1

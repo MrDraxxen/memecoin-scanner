@@ -1,17 +1,17 @@
-# Poslední sken: 08.12.2026 · 10:18
+# Poslední sken: 08.12.2026 · 10:28
 
-- kandidátů v rozsahu zdrojů: 97
+- kandidátů v rozsahu zdrojů: 95
 - prověřeno do hloubky (RugCheck): 14
-- **prošlo a odesláno: 0**
+- **prošlo a odesláno: 1**
+  - $NSFW `2x44qDu1NJA4C9L14e7Y6BGurUqTwy8gydafpZfQpump`
 
 Vyřazeno:
 
-- MC mimo rozsah: 52
-- starší 2 h: 18
+- MC mimo rozsah: 48
+- starší 2 h: 17
 - není z pump.fun: 12
 - mladší 10 min: 7
 - už posláno: 4
-- boti/wash: 1
-- prudce padá: 1
-- top10 > 25 %: 1
+- neznamé stáří: 3
+- málo obchodů: 2
 - kopie většího tokenu: 1

@@ -1,17 +1,17 @@
-# Poslední sken: 08.12.2026 · 03:10
+# Poslední sken: 08.12.2026 · 03:13
 
-- kandidátů v rozsahu zdrojů: 90
-- prověřeno do hloubky (RugCheck): 9
-- **prošlo a odesláno: 0**
+- kandidátů v rozsahu zdrojů: 99
+- prověřeno do hloubky (RugCheck): 13
+- **prošlo a odesláno: 1**
+  - $Jerkbot `48c1ij1ZQMYZYYza6TKLwnYrVyeab1pdwY7UG9Nupump`
 
 Vyřazeno:
 
-- MC mimo rozsah: 48
+- MC mimo rozsah: 49
 - starší 2 h: 19
+- není z pump.fun: 10
 - už posláno: 9
-- není z pump.fun: 7
-- mladší 10 min: 2
+- mladší 10 min: 7
 - boti/wash: 2
-- prudce padá: 1
-- velryba: 1
+- nafouknutí holdeři: 1
 - RugCheck danger: 1

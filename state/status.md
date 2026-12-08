@@ -1,18 +1,17 @@
-# Poslední sken: 08.12.2026 · 07:05
+# Poslední sken: 08.12.2026 · 07:15
 
-- kandidátů v rozsahu zdrojů: 89
-- prověřeno do hloubky (RugCheck): 10
-- **prošlo a odesláno: 1**
-  - $SATOIMO `12YCYHBtcSk4ZcEwnJcCo7gW3nqknUy5yjPZC5y6pump`
+- kandidátů v rozsahu zdrojů: 85
+- prověřeno do hloubky (RugCheck): 14
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 53
-- starší 2 h: 13
-- není z pump.fun: 8
-- už posláno: 4
-- mladší 10 min: 3
-- boti/wash: 3
-- málo obchodů: 2
-- prudce padá: 1
-- nafouknutí holdeři: 1
+- MC mimo rozsah: 49
+- starší 2 h: 12
+- není z pump.fun: 11
+- mladší 10 min: 5
+- už posláno: 3
+- boti/wash: 2
+- RugCheck danger: 1
+- top10 > 25 %: 1
+- kopie většího tokenu: 1

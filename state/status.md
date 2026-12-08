@@ -1,16 +1,15 @@
-# Poslední sken: 08.12.2026 · 03:53
+# Poslední sken: 08.12.2026 · 04:03
 
-- kandidátů v rozsahu zdrojů: 98
-- prověřeno do hloubky (RugCheck): 7
-- **prošlo a odesláno: 0**
+- kandidátů v rozsahu zdrojů: 92
+- prověřeno do hloubky (RugCheck): 13
+- **prošlo a odesláno: 1**
+  - $MEMELESS `e1zZUCSMtpy75Gsb7CBE3xia3xUREB1xViH4MBspump`
 
 Vyřazeno:
 
-- MC mimo rozsah: 51
-- starší 2 h: 20
-- už posláno: 10
-- mladší 10 min: 6
-- není z pump.fun: 6
-- málo obchodů: 3
-- prudce padá: 1
-- top10 > 25 %: 1
+- MC mimo rozsah: 46
+- starší 2 h: 22
+- není z pump.fun: 12
+- už posláno: 8
+- mladší 10 min: 2
+- málo obchodů: 1

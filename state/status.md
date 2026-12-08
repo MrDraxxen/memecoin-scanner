@@ -1,16 +1,15 @@
-# Poslední sken: 08.12.2026 · 10:38
+# Poslední sken: 08.12.2026 · 10:48
 
-- kandidátů v rozsahu zdrojů: 93
-- prověřeno do hloubky (RugCheck): 11
+- kandidátů v rozsahu zdrojů: 87
+- prověřeno do hloubky (RugCheck): 10
 - **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 53
-- starší 2 h: 17
-- není z pump.fun: 10
+- MC mimo rozsah: 51
+- starší 2 h: 12
+- mladší 10 min: 9
+- není z pump.fun: 8
 - už posláno: 5
-- mladší 10 min: 4
-- neznamé stáří: 2
-- boti/wash: 1
+- RugCheck danger: 1
 - kopie většího tokenu: 1

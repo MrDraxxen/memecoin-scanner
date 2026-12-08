@@ -1,18 +1,20 @@
-# Poslední sken: 08.12.2026 · 17:42
+# Poslední sken: 08.12.2026 · 17:53
 
-- kandidátů v rozsahu zdrojů: 100
-- prověřeno do hloubky (RugCheck): 25
-- **prošlo a odesláno: 0**
+- kandidátů v rozsahu zdrojů: 102
+- prověřeno do hloubky (RugCheck): 19
+- **prošlo a odesláno: 2**
+  - $AIStonk `GFdVYJLdJRaWwLYTnYhwFG3sjpsKUXPqch3esf7Zpump`
+  - $Squid `4MW94JGCYauUXX7PmrQUTBsAKK8L3gWEHsrPmsUfpump`
 
 Vyřazeno:
 
-- MC mimo rozsah: 47
-- není z pump.fun: 20
-- starší 2 h: 16
+- MC mimo rozsah: 51
+- starší 2 h: 15
+- není z pump.fun: 13
+- mladší 10 min: 7
 - už posláno: 4
-- mladší 10 min: 4
-- kopie většího tokenu: 4
-- boti/wash: 2
+- boti/wash: 3
+- kopie většího tokenu: 3
+- málo obchodů: 2
 - prudce padá: 1
-- málo obchodů: 1
 - top10 > 25 %: 1

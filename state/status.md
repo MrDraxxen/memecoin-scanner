@@ -1,17 +1,15 @@
-# Poslední sken: 08.12.2026 · 13:37
+# Poslední sken: 08.12.2026 · 13:47
 
-- kandidátů v rozsahu zdrojů: 97
-- prověřeno do hloubky (RugCheck): 20
-- **prošlo a odesláno: 1**
-  - $RFC1149 `H7tJNVa2H8AZqyuk24j2H2fECMZmFVR6XNBBmsZepump`
+- kandidátů v rozsahu zdrojů: 100
+- prověřeno do hloubky (RugCheck): 22
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
 - MC mimo rozsah: 52
-- není z pump.fun: 18
-- starší 2 h: 14
-- už posláno: 5
-- mladší 10 min: 4
+- není z pump.fun: 19
+- starší 2 h: 13
+- už posláno: 6
+- mladší 10 min: 6
+- kopie většího tokenu: 3
 - boti/wash: 1
-- prudce padá: 1
-- nafouknutí holdeři: 1

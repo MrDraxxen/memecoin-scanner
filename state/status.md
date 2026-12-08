@@ -1,15 +1,17 @@
-# Poslední sken: 08.12.2026 · 13:27
+# Poslední sken: 08.12.2026 · 13:37
 
-- kandidátů v rozsahu zdrojů: 93
-- prověřeno do hloubky (RugCheck): 15
-- **prošlo a odesláno: 0**
+- kandidátů v rozsahu zdrojů: 97
+- prověřeno do hloubky (RugCheck): 20
+- **prošlo a odesláno: 1**
+  - $RFC1149 `H7tJNVa2H8AZqyuk24j2H2fECMZmFVR6XNBBmsZepump`
 
 Vyřazeno:
 
-- MC mimo rozsah: 49
-- není z pump.fun: 15
+- MC mimo rozsah: 52
+- není z pump.fun: 18
 - starší 2 h: 14
-- mladší 10 min: 7
 - už posláno: 5
-- prudce padá: 2
+- mladší 10 min: 4
 - boti/wash: 1
+- prudce padá: 1
+- nafouknutí holdeři: 1

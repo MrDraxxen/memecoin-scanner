@@ -1,21 +1,18 @@
-# Poslední sken: 09.12.2026 · 19:20
+# Poslední sken: 09.12.2026 · 19:30
 
-- kandidátů v rozsahu zdrojů: 101
-- prověřeno do hloubky (RugCheck): 23
-- **prošlo a odesláno: 2**
-  - $UPDUCK `G9W5MTP2Lp6brzyV1QNP9qiY59SCJ78KpFc3dxoBpump`
-  - $KOTAKO `82sxdXNCc8dN7xeUNLxbbeNMnAg2NRi57oVxPEjspump`
+- kandidátů v rozsahu zdrojů: 106
+- prověřeno do hloubky (RugCheck): 19
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 38
-- starší 2 h: 17
-- není z pump.fun: 16
-- už posláno: 10
+- MC mimo rozsah: 43
+- starší 2 h: 16
+- není z pump.fun: 15
+- už posláno: 11
+- boti/wash: 8
 - mladší 10 min: 7
-- boti/wash: 5
+- insideři: 2
 - top10 > 25 %: 2
 - prudce padá: 1
-- insideři: 1
-- RugCheck danger: 1
-- kopie většího tokenu: 1
+- málo obchodů: 1

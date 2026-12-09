@@ -1,16 +1,18 @@
-# Poslední sken: 09.12.2026 · 22:21
+# Poslední sken: 09.12.2026 · 22:31
 
-- kandidátů v rozsahu zdrojů: 78
-- prověřeno do hloubky (RugCheck): 1
-- **prošlo a odesláno: 0**
+- kandidátů v rozsahu zdrojů: 103
+- prověřeno do hloubky (RugCheck): 10
+- **prošlo a odesláno: 1**
+  - $QWALLET `QWUTMPUxNaxs9Cq4Ut6YCTXjdbwEsVVz6wuFVqR19QW`
 
 Vyřazeno:
 
-- MC mimo rozsah: 45
-- starší 2 h: 14
-- už posláno: 9
-- prudce padá: 3
-- málo obchodů: 3
-- mladší 10 min: 2
-- boti/wash: 1
-- RugCheck danger: 1
+- MC mimo rozsah: 59
+- starší 2 h: 15
+- už posláno: 10
+- není z pump.fun: 7
+- mladší 10 min: 5
+- boti/wash: 2
+- top10 > 25 %: 2
+- prudce padá: 1
+- málo obchodů: 1

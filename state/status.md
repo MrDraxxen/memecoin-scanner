@@ -1,18 +1,17 @@
-# Poslední sken: 09.12.2026 · 15:47
+# Poslední sken: 09.12.2026 · 15:57
 
-- kandidátů v rozsahu zdrojů: 87
-- prověřeno do hloubky (RugCheck): 14
-- **prošlo a odesláno: 1**
-  - $Minis `5mvpZppYWMANHc36hfsR14WcE4vkj35VWwy6uJ6spump`
+- kandidátů v rozsahu zdrojů: 95
+- prověřeno do hloubky (RugCheck): 16
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 46
-- starší 2 h: 14
-- není z pump.fun: 9
-- už posláno: 7
-- mladší 10 min: 5
-- nafouknutí holdeři: 2
-- boti/wash: 1
+- MC mimo rozsah: 47
+- starší 2 h: 15
+- není z pump.fun: 14
+- už posláno: 9
+- mladší 10 min: 4
+- boti/wash: 2
+- prudce padá: 2
 - insideři: 1
-- top10 > 25 %: 1
+- kopie většího tokenu: 1

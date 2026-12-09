@@ -1,18 +1,16 @@
-# Poslední sken: 09.12.2026 · 17:00
+# Poslední sken: 09.12.2026 · 17:10
 
-- kandidátů v rozsahu zdrojů: 81
-- prověřeno do hloubky (RugCheck): 5
-- **prošlo a odesláno: 1**
-  - $KLTH `3xZSxnNt5Dmw4aRtV7VNgxWoyDnnfmgukMMMKehapump`
+- kandidátů v rozsahu zdrojů: 87
+- prověřeno do hloubky (RugCheck): 7
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 45
-- starší 2 h: 16
+- MC mimo rozsah: 44
+- starší 2 h: 18
+- mladší 10 min: 9
 - už posláno: 8
-- mladší 10 min: 5
-- není z pump.fun: 2
+- není z pump.fun: 5
 - boti/wash: 1
-- prudce padá: 1
 - top10 > 25 %: 1
 - kopie většího tokenu: 1

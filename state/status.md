@@ -1,19 +1,16 @@
-# Poslední sken: 10.12.2026 · 21:45
+# Poslední sken: 10.12.2026 · 21:55
 
-- kandidátů v rozsahu zdrojů: 106
+- kandidátů v rozsahu zdrojů: 105
 - prověřeno do hloubky (RugCheck): 10
-- **prošlo a odesláno: 1**
-  - $fartball `Acvo6Qkx22kAn6eCMkADoeodkgq4hKyTUvpxJibfpump`
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 55
-- starší 2 h: 25
-- mladší 10 min: 7
-- už posláno: 5
-- není z pump.fun: 5
-- prudce padá: 2
+- MC mimo rozsah: 51
+- starší 2 h: 29
+- už posláno: 7
+- není z pump.fun: 6
+- mladší 10 min: 5
+- prudce padá: 3
 - top10 > 25 %: 2
 - kopie většího tokenu: 2
-- boti/wash: 1
-- málo obchodů: 1

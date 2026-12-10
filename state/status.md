@@ -1,18 +1,17 @@
-# Poslední sken: 10.12.2026 · 09:32
+# Poslední sken: 10.12.2026 · 09:42
 
-- kandidátů v rozsahu zdrojů: 92
-- prověřeno do hloubky (RugCheck): 16
-- **prošlo a odesláno: 0**
+- kandidátů v rozsahu zdrojů: 83
+- prověřeno do hloubky (RugCheck): 18
+- **prošlo a odesláno: 1**
+  - $QTC `7rbEKTuKfGfJgczFWSkPbFmFLUvRYXLbUxn9uPCspump`
 
 Vyřazeno:
 
-- MC mimo rozsah: 39
-- starší 2 h: 17
-- není z pump.fun: 11
+- MC mimo rozsah: 38
+- starší 2 h: 14
+- není z pump.fun: 14
 - už posláno: 10
-- mladší 10 min: 8
 - top10 > 25 %: 3
-- boti/wash: 1
 - prudce padá: 1
-- insideři: 1
-- nafouknutí holdeři: 1
+- mladší 10 min: 1
+- boti/wash: 1

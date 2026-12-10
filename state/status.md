@@ -1,18 +1,20 @@
-# Poslední sken: 10.12.2026 · 15:54
+# Poslední sken: 10.12.2026 · 16:04
 
-- kandidátů v rozsahu zdrojů: 97
-- prověřeno do hloubky (RugCheck): 18
-- **prošlo a odesláno: 1**
-  - $STILLLEGAL `xqwTvWbquem8AsUs88eVUQjzTVM5oYFL5aRyhCspump`
+- kandidátů v rozsahu zdrojů: 102
+- prověřeno do hloubky (RugCheck): 20
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 43
-- starší 2 h: 20
-- není z pump.fun: 15
-- už posláno: 7
-- mladší 10 min: 5
-- prudce padá: 2
-- boti/wash: 2
-- top10 > 25 %: 1
+- MC mimo rozsah: 41
+- starší 2 h: 21
+- není z pump.fun: 14
+- mladší 10 min: 7
+- už posláno: 6
+- prudce padá: 4
+- boti/wash: 3
+- top10 > 25 %: 2
+- bundle > 10 %: 1
+- nafouknutí holdeři: 1
 - insideři: 1
+- kopie většího tokenu: 1

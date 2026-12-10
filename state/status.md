@@ -1,19 +1,20 @@
-# Poslední sken: 10.12.2026 · 05:27
+# Poslední sken: 10.12.2026 · 05:37
 
 - kandidátů v rozsahu zdrojů: 102
 - prověřeno do hloubky (RugCheck): 18
-- **prošlo a odesláno: 1**
-  - $SENDMAS `JD1Gpuy87zYqeUefKZADfnRaappQFv8AdqRaA5wapump`
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 49
-- starší 2 h: 13
-- není z pump.fun: 13
+- MC mimo rozsah: 48
+- starší 2 h: 12
 - už posláno: 10
-- mladší 10 min: 5
-- boti/wash: 5
-- prudce padá: 2
+- není z pump.fun: 10
+- boti/wash: 6
+- prudce padá: 5
+- mladší 10 min: 3
+- RugCheck danger: 2
 - top10 > 25 %: 2
-- RugCheck danger: 1
-- kopie většího tokenu: 1
+- kopie většího tokenu: 2
+- nafouknutí holdeři: 1
+- bundle > 10 %: 1

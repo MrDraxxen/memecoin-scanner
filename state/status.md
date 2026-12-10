@@ -1,18 +1,19 @@
-# Poslední sken: 10.12.2026 · 23:18
+# Poslední sken: 10.12.2026 · 23:28
 
-- kandidátů v rozsahu zdrojů: 105
-- prověřeno do hloubky (RugCheck): 10
-- **prošlo a odesláno: 0**
+- kandidátů v rozsahu zdrojů: 110
+- prověřeno do hloubky (RugCheck): 18
+- **prošlo a odesláno: 1**
+  - $PIXIE `GW7rmNW8sKYTAcdDGLjKKo3g5dx94VZCLmcK9wfQ3pix`
 
 Vyřazeno:
 
 - MC mimo rozsah: 57
-- starší 2 h: 24
-- není z pump.fun: 6
-- už posláno: 5
-- mladší 10 min: 4
-- boti/wash: 3
-- prudce padá: 2
+- starší 2 h: 20
+- není z pump.fun: 12
+- mladší 10 min: 6
+- už posláno: 4
+- boti/wash: 4
+- nafouknutí holdeři: 2
 - kopie většího tokenu: 2
-- nafouknutí holdeři: 1
+- prudce padá: 1
 - top10 > 25 %: 1

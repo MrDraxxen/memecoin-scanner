@@ -1,16 +1,19 @@
-# Poslední sken: 10.12.2026 · 23:31
+# Poslední sken: 10.12.2026 · 23:41
 
-- kandidátů v rozsahu zdrojů: 92
-- prověřeno do hloubky (RugCheck): 6
-- **prošlo a odesláno: 0**
+- kandidátů v rozsahu zdrojů: 86
+- prověřeno do hloubky (RugCheck): 5
+- **prošlo a odesláno: 1**
+  - $HOURBID `D3SE7eJUesxVCxqnHQtZjdY8BRQvPd6D3hHyrbHPpump`
 
 Vyřazeno:
 
-- MC mimo rozsah: 54
-- starší 2 h: 19
+- MC mimo rozsah: 52
+- starší 2 h: 15
 - už posláno: 5
 - mladší 10 min: 4
-- není z pump.fun: 4
-- prudce padá: 2
-- boti/wash: 2
-- kopie většího tokenu: 2
+- boti/wash: 3
+- není z pump.fun: 2
+- prudce padá: 1
+- málo obchodů: 1
+- top10 > 25 %: 1
+- kopie většího tokenu: 1

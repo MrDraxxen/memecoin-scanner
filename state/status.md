@@ -1,18 +1,18 @@
-# Poslední sken: 10.12.2026 · 08:39
+# Poslední sken: 10.12.2026 · 08:49
 
-- kandidátů v rozsahu zdrojů: 87
-- prověřeno do hloubky (RugCheck): 12
-- **prošlo a odesláno: 2**
-  - $INCS `CmTSegKDyRiEUWiyX9Qpm1zaSEJuXaK5yQufBVzvpump`
-  - $QUANTUMGUY `97PYYWZuPMFEiX98jjPvjZigaRvz5mouBkWQpp4zpump`
+- kandidátů v rozsahu zdrojů: 84
+- prověřeno do hloubky (RugCheck): 9
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 42
-- starší 2 h: 16
-- není z pump.fun: 9
-- už posláno: 8
-- prudce padá: 3
-- boti/wash: 3
-- mladší 10 min: 3
-- RugCheck danger: 1
+- MC mimo rozsah: 41
+- starší 2 h: 17
+- už posláno: 10
+- není z pump.fun: 7
+- boti/wash: 2
+- prudce padá: 2
+- mladší 10 min: 2
+- málo obchodů: 1
+- insideři: 1
+- top10 > 25 %: 1

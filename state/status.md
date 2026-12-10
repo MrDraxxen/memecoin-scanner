@@ -1,21 +1,18 @@
-# Poslední sken: 10.12.2026 · 04:58
+# Poslední sken: 10.12.2026 · 05:07
 
-- kandidátů v rozsahu zdrojů: 104
-- prověřeno do hloubky (RugCheck): 21
-- **prošlo a odesláno: 2**
-  - $MrComputer `31HLyzxd56UB5Zq4G25SuJ26cK1ZvLw3jFwEyA9Gpump`
-  - $Clavmas `E21TdmMEcoo2Vwsu5UhDFgr9LXJMAVxPFhuFuCwTpump`
+- kandidátů v rozsahu zdrojů: 107
+- prověřeno do hloubky (RugCheck): 17
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 52
-- starší 2 h: 14
+- MC mimo rozsah: 49
+- starší 2 h: 19
 - není z pump.fun: 12
-- už posláno: 8
-- mladší 10 min: 4
-- boti/wash: 3
-- top10 > 25 %: 3
-- prudce padá: 2
+- už posláno: 10
+- mladší 10 min: 10
+- top10 > 25 %: 2
 - kopie většího tokenu: 2
-- RugCheck nedostupný: 1
-- RugCheck danger: 1
+- prudce padá: 1
+- boti/wash: 1
+- nafouknutí holdeři: 1

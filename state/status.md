@@ -1,20 +1,18 @@
-# Poslední sken: 10.12.2026 · 20:29
+# Poslední sken: 10.12.2026 · 20:39
 
-- kandidátů v rozsahu zdrojů: 105
-- prověřeno do hloubky (RugCheck): 17
-- **prošlo a odesláno: 0**
+- kandidátů v rozsahu zdrojů: 108
+- prověřeno do hloubky (RugCheck): 20
+- **prošlo a odesláno: 1**
+  - $BASKO `61iCwJVMrPcQHQvvRV1vsmnZ4YaqoyTxgsxcJFmPpump`
 
 Vyřazeno:
 
-- MC mimo rozsah: 58
-- starší 2 h: 17
-- není z pump.fun: 11
+- MC mimo rozsah: 59
+- starší 2 h: 18
+- není z pump.fun: 13
 - už posláno: 6
-- mladší 10 min: 3
-- prudce padá: 2
-- boti/wash: 2
-- top10 > 25 %: 2
-- insideři: 1
+- top10 > 25 %: 4
+- boti/wash: 3
+- mladší 10 min: 2
 - nafouknutí holdeři: 1
-- cluster > 15 %: 1
 - kopie většího tokenu: 1

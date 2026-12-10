@@ -1,16 +1,19 @@
-# Poslední sken: 10.12.2026 · 19:06
+# Poslední sken: 10.12.2026 · 19:16
 
-- kandidátů v rozsahu zdrojů: 105
+- kandidátů v rozsahu zdrojů: 109
 - prověřeno do hloubky (RugCheck): 11
-- **prošlo a odesláno: 0**
+- **prošlo a odesláno: 1**
+  - $STNKR `CxAktBtTwGmF4LihwhE1UUEk7NUdvFnTTEyciZarpump`
 
 Vyřazeno:
 
-- MC mimo rozsah: 63
+- MC mimo rozsah: 65
 - starší 2 h: 18
-- není z pump.fun: 9
-- mladší 10 min: 8
+- mladší 10 min: 9
+- není z pump.fun: 6
 - už posláno: 3
-- prudce padá: 2
+- boti/wash: 2
+- nafouknutí holdeři: 2
+- prudce padá: 1
 - insideři: 1
-- nafouknutí holdeři: 1
+- top10 > 25 %: 1

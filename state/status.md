@@ -1,19 +1,18 @@
-# Poslední sken: 10.12.2026 · 19:16
+# Poslední sken: 10.12.2026 · 19:26
 
-- kandidátů v rozsahu zdrojů: 109
-- prověřeno do hloubky (RugCheck): 11
+- kandidátů v rozsahu zdrojů: 107
+- prověřeno do hloubky (RugCheck): 15
 - **prošlo a odesláno: 1**
-  - $STNKR `CxAktBtTwGmF4LihwhE1UUEk7NUdvFnTTEyciZarpump`
+  - $ALPHABET `C7bqUSudXLEGTqM9rvoicZinY6huvkuZ32rPJix3pump`
 
 Vyřazeno:
 
-- MC mimo rozsah: 65
-- starší 2 h: 18
-- mladší 10 min: 9
-- není z pump.fun: 6
-- už posláno: 3
+- MC mimo rozsah: 68
+- starší 2 h: 16
+- není z pump.fun: 10
+- už posláno: 4
+- mladší 10 min: 2
 - boti/wash: 2
 - nafouknutí holdeři: 2
-- prudce padá: 1
 - insideři: 1
-- top10 > 25 %: 1
+- kopie většího tokenu: 1

@@ -1,20 +1,20 @@
-# Poslední sken: 11.12.2026 · 20:55
+# Poslední sken: 11.12.2026 · 21:05
 
-- kandidátů v rozsahu zdrojů: 96
-- prověřeno do hloubky (RugCheck): 19
-- **prošlo a odesláno: 1**
-  - $clavicooler `DpfQ7ogxniCsZwhKp7jZPxaqTRpkbGdNh7qXPKFwpump`
+- kandidátů v rozsahu zdrojů: 97
+- prověřeno do hloubky (RugCheck): 8
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 45
-- starší 2 h: 25
-- není z pump.fun: 12
+- MC mimo rozsah: 49
+- starší 2 h: 24
+- mladší 10 min: 8
+- není z pump.fun: 4
 - už posláno: 3
 - prudce padá: 2
-- top10 > 25 %: 2
-- kopie většího tokenu: 2
-- mladší 10 min: 1
-- boti/wash: 1
+- boti/wash: 2
+- neznamé stáří: 1
 - insideři: 1
+- top10 > 25 %: 1
 - RugCheck danger: 1
+- nafouknutí holdeři: 1

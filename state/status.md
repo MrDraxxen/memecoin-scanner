@@ -1,17 +1,17 @@
-# Poslední sken: 11.12.2026 · 19:52
+# Poslední sken: 11.12.2026 · 20:02
 
-- kandidátů v rozsahu zdrojů: 100
-- prověřeno do hloubky (RugCheck): 15
-- **prošlo a odesláno: 0**
+- kandidátů v rozsahu zdrojů: 98
+- prověřeno do hloubky (RugCheck): 17
+- **prošlo a odesláno: 1**
+  - $ENSHRINC `8YBqYKgm5juQ3evXWsHzdr99tfGPzm6g6r3TLMaTpump`
 
 Vyřazeno:
 
-- MC mimo rozsah: 54
+- MC mimo rozsah: 53
 - starší 2 h: 21
 - není z pump.fun: 11
 - mladší 10 min: 5
-- prudce padá: 2
-- už posláno: 2
+- top10 > 25 %: 3
 - insideři: 2
-- top10 > 25 %: 2
 - boti/wash: 1
+- prudce padá: 1

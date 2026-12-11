@@ -1,17 +1,18 @@
-# Poslední sken: 11.12.2026 · 17:13
+# Poslední sken: 11.12.2026 · 17:23
 
-- kandidátů v rozsahu zdrojů: 113
-- prověřeno do hloubky (RugCheck): 13
-- **prošlo a odesláno: 0**
+- kandidátů v rozsahu zdrojů: 112
+- prověřeno do hloubky (RugCheck): 14
+- **prošlo a odesláno: 1**
+  - $FOOL `FeRhe6ffcjGpdPTrXbG1v7aumPnFbHMx4GzWhbEVETCH`
 
 Vyřazeno:
 
-- MC mimo rozsah: 56
-- starší 2 h: 24
+- MC mimo rozsah: 55
+- starší 2 h: 25
 - není z pump.fun: 10
-- mladší 10 min: 9
-- boti/wash: 6
+- boti/wash: 7
+- mladší 10 min: 5
 - už posláno: 4
-- nafouknutí holdeři: 2
-- prudce padá: 1
-- top10 > 25 %: 1
+- prudce padá: 2
+- kopie většího tokenu: 2
+- insideři: 1

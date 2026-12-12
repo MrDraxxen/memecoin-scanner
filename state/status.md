@@ -1,17 +1,18 @@
-# Poslední sken: 12.12.2026 · 22:11
+# Poslední sken: 12.12.2026 · 22:21
 
-- kandidátů v rozsahu zdrojů: 92
-- prověřeno do hloubky (RugCheck): 14
-- **prošlo a odesláno: 1**
-  - $Niggers `DiJFCKTipHBvohpGJmbvSS9YhHB2JpqhLUqrEJcypump`
+- kandidátů v rozsahu zdrojů: 90
+- prověřeno do hloubky (RugCheck): 12
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 45
-- starší 2 h: 25
-- není z pump.fun: 11
-- mladší 10 min: 6
+- MC mimo rozsah: 43
+- starší 2 h: 23
+- mladší 10 min: 10
+- není z pump.fun: 7
+- top10 > 25 %: 2
 - boti/wash: 1
 - už posláno: 1
+- RugCheck danger: 1
 - nafouknutí holdeři: 1
 - kopie většího tokenu: 1

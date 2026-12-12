@@ -1,16 +1,16 @@
-# Poslední sken: 12.12.2026 · 13:33
+# Poslední sken: 12.12.2026 · 13:43
 
-- kandidátů v rozsahu zdrojů: 78
-- prověřeno do hloubky (RugCheck): 12
-- **prošlo a odesláno: 0**
+- kandidátů v rozsahu zdrojů: 71
+- prověřeno do hloubky (RugCheck): 15
+- **prošlo a odesláno: 1**
+  - $PAUSEBIRD `MjbhuBQPVVvUAgKoscD94y7cLsKNFj9hHZXxNNopump`
 
 Vyřazeno:
 
-- MC mimo rozsah: 43
-- starší 2 h: 14
-- není z pump.fun: 10
-- mladší 10 min: 7
+- MC mimo rozsah: 37
+- není z pump.fun: 13
+- starší 2 h: 12
+- mladší 10 min: 5
 - boti/wash: 1
 - prudce padá: 1
-- nafouknutí holdeři: 1
-- top10 > 25 %: 1
+- kopie většího tokenu: 1

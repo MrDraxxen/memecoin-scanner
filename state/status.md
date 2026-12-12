@@ -1,18 +1,18 @@
-# Poslední sken: 12.12.2026 · 09:28
+# Poslední sken: 12.12.2026 · 09:38
 
-- kandidátů v rozsahu zdrojů: 89
-- prověřeno do hloubky (RugCheck): 16
-- **prošlo a odesláno: 1**
-  - $HORSEPOWER `GmKWhB7RSpmYqP8XDzXqHFJWKHyZzmLCs5x31Napump`
+- kandidátů v rozsahu zdrojů: 74
+- prověřeno do hloubky (RugCheck): 11
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 45
-- starší 2 h: 14
-- není z pump.fun: 12
-- mladší 10 min: 7
+- MC mimo rozsah: 40
+- starší 2 h: 13
+- mladší 10 min: 5
+- není z pump.fun: 4
 - prudce padá: 3
+- top10 > 25 %: 3
 - už posláno: 2
-- boti/wash: 2
-- top10 > 25 %: 2
+- bundle > 10 %: 2
+- RugCheck danger: 1
 - kopie většího tokenu: 1

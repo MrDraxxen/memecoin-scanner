@@ -1,20 +1,19 @@
-# Poslední sken: 12.12.2026 · 03:26
+# Poslední sken: 12.12.2026 · 03:36
 
 - kandidátů v rozsahu zdrojů: 96
-- prověřeno do hloubky (RugCheck): 13
-- **prošlo a odesláno: 0**
+- prověřeno do hloubky (RugCheck): 15
+- **prošlo a odesláno: 1**
+  - $TRUMPMAS `Bj2eMQrPiW4BDgmYtmppFfuJbrXYMJGVSCup8G7dpump`
 
 Vyřazeno:
 
-- MC mimo rozsah: 59
+- MC mimo rozsah: 58
 - starší 2 h: 15
-- není z pump.fun: 9
-- mladší 10 min: 5
-- málo obchodů: 1
+- není z pump.fun: 10
+- boti/wash: 3
+- mladší 10 min: 3
+- top10 > 25 %: 2
 - už posláno: 1
-- boti/wash: 1
 - prudce padá: 1
-- insideři: 1
 - nafouknutí holdeři: 1
 - RugCheck danger: 1
-- top10 > 25 %: 1

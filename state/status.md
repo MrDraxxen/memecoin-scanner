@@ -1,17 +1,19 @@
-# Poslední sken: 12.12.2026 · 20:14
+# Poslední sken: 12.12.2026 · 20:24
 
-- kandidátů v rozsahu zdrojů: 78
-- prověřeno do hloubky (RugCheck): 10
-- **prošlo a odesláno: 1**
-  - $UEI `KnJQ51d3Bw8tUrt3fvLXJH11mcBvs4ckccb9SSBpump`
+- kandidátů v rozsahu zdrojů: 83
+- prověřeno do hloubky (RugCheck): 15
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
 - MC mimo rozsah: 41
-- starší 2 h: 17
-- mladší 10 min: 8
-- není z pump.fun: 6
-- nafouknutí holdeři: 2
+- starší 2 h: 18
+- není z pump.fun: 9
+- boti/wash: 3
+- mladší 10 min: 3
+- insideři: 3
+- prudce padá: 2
 - už posláno: 1
-- boti/wash: 1
 - bundle > 10 %: 1
+- top10 > 25 %: 1
+- nafouknutí holdeři: 1

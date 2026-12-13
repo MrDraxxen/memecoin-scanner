@@ -1,16 +1,17 @@
-# Poslední sken: 13.12.2026 · 20:43
+# Poslední sken: 13.12.2026 · 20:52
 
-- kandidátů v rozsahu zdrojů: 90
-- prověřeno do hloubky (RugCheck): 12
-- **prošlo a odesláno: 1**
-  - $ASTRO `EoJycbQYommkCSDuTC8Jra9H8nxoSnNhujMrNmLpump`
+- kandidátů v rozsahu zdrojů: 92
+- prověřeno do hloubky (RugCheck): 10
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 48
+- MC mimo rozsah: 49
 - starší 2 h: 16
-- není z pump.fun: 8
 - mladší 10 min: 7
-- už posláno: 6
-- RugCheck nedostupný: 3
-- boti/wash: 1
+- už posláno: 7
+- není z pump.fun: 6
+- boti/wash: 3
+- RugCheck nedostupný: 2
+- nafouknutí holdeři: 1
+- top10 > 25 %: 1

@@ -1,18 +1,17 @@
-# Poslední sken: 13.12.2026 · 05:38
+# Poslední sken: 13.12.2026 · 05:48
 
-- kandidátů v rozsahu zdrojů: 82
-- prověřeno do hloubky (RugCheck): 16
-- **prošlo a odesláno: 1**
-  - $SACK `ExFCewAeTp6VFAiH1cY2MLw5jaCBW2h3K77zdsSLpump`
+- kandidátů v rozsahu zdrojů: 87
+- prověřeno do hloubky (RugCheck): 12
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 38
-- starší 2 h: 21
-- není z pump.fun: 13
+- MC mimo rozsah: 39
+- starší 2 h: 18
+- mladší 10 min: 9
+- není z pump.fun: 9
 - boti/wash: 4
-- mladší 10 min: 1
-- už posláno: 1
+- kopie většího tokenu: 3
+- prudce padá: 2
+- už posláno: 2
 - málo obchodů: 1
-- top10 > 25 %: 1
-- kopie většího tokenu: 1

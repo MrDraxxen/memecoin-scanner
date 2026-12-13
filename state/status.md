@@ -1,16 +1,20 @@
-# Poslední sken: 13.12.2026 · 01:23
+# Poslední sken: 13.12.2026 · 01:33
 
-- kandidátů v rozsahu zdrojů: 80
-- prověřeno do hloubky (RugCheck): 9
-- **prošlo a odesláno: 0**
+- kandidátů v rozsahu zdrojů: 83
+- prověřeno do hloubky (RugCheck): 16
+- **prošlo a odesláno: 2**
+  - $BEATMAS `8vPGjeCgMLikMuBBocdw6KkQzZkx1SVcEqYXFTDapump`
+  - $DECINTERN `GhGTbUEdgr9jt94wcXnKuZRxYxkA6mTsQptqr9wwpump`
 
 Vyřazeno:
 
-- MC mimo rozsah: 45
-- starší 2 h: 20
-- není z pump.fun: 8
-- mladší 10 min: 3
+- MC mimo rozsah: 40
+- starší 2 h: 23
+- není z pump.fun: 11
+- mladší 10 min: 1
 - boti/wash: 1
 - málo obchodů: 1
 - už posláno: 1
-- kopie většího tokenu: 1
+- nafouknutí holdeři: 1
+- insideři: 1
+- top10 > 25 %: 1

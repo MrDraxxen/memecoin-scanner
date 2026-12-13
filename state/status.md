@@ -1,17 +1,15 @@
-# Poslední sken: 13.12.2026 · 20:29
+# Poslední sken: 13.12.2026 · 20:33
 
-- kandidátů v rozsahu zdrojů: 78
-- prověřeno do hloubky (RugCheck): 7
-- **prošlo a odesláno: 1**
-  - $EVERLAST `BHwq2uNc8TyqY63MExsEgtQaM592NhGknJD5W1rpump`
+- kandidátů v rozsahu zdrojů: 94
+- prověřeno do hloubky (RugCheck): 11
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 46
-- starší 2 h: 17
-- už posláno: 5
-- není z pump.fun: 3
-- mladší 10 min: 2
-- RugCheck nedostupný: 2
-- boti/wash: 1
-- kopie většího tokenu: 1
+- MC mimo rozsah: 53
+- starší 2 h: 16
+- není z pump.fun: 8
+- už posláno: 6
+- mladší 10 min: 6
+- RugCheck nedostupný: 3
+- boti/wash: 2

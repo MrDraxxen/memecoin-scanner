@@ -1,17 +1,14 @@
-# Poslední sken: 13.12.2026 · 11:59
+# Poslední sken: 13.12.2026 · 12:09
 
-- kandidátů v rozsahu zdrojů: 77
-- prověřeno do hloubky (RugCheck): 9
-- **prošlo a odesláno: 1**
-  - $DAEMON `7VRQ65PJMXwv7AVhyjKhSxQKHZm12unTBxAU3NYAETCH`
+- kandidátů v rozsahu zdrojů: 69
+- prověřeno do hloubky (RugCheck): 6
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
 - MC mimo rozsah: 41
-- starší 2 h: 20
-- mladší 10 min: 5
-- není z pump.fun: 4
-- top10 > 25 %: 3
+- starší 2 h: 19
+- top10 > 25 %: 4
+- už posláno: 2
+- není z pump.fun: 2
 - boti/wash: 1
-- už posláno: 1
-- kopie většího tokenu: 1

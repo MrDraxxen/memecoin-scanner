@@ -1,17 +1,18 @@
-# Poslední sken: 13.12.2026 · 18:41
+# Poslední sken: 13.12.2026 · 18:47
 
-- kandidátů v rozsahu zdrojů: 85
-- prověřeno do hloubky (RugCheck): 16
+- kandidátů v rozsahu zdrojů: 94
+- prověřeno do hloubky (RugCheck): 17
 - **prošlo a odesláno: 1**
-  - $PIP `EJv79H7nRct7ESpwLzvji1xZcsEKLsS8ZwkuSSwbpump`
+  - $ETDONUT `icufpyeDSfpUV6DaMF9NGJiKezBMgBa7F1eRN11pump`
 
 Vyřazeno:
 
-- MC mimo rozsah: 41
-- starší 2 h: 16
+- MC mimo rozsah: 45
+- starší 2 h: 17
 - není z pump.fun: 10
-- mladší 10 min: 6
+- mladší 10 min: 8
+- už posláno: 4
 - RugCheck nedostupný: 4
-- už posláno: 3
 - boti/wash: 3
+- RugCheck danger: 1
 - nafouknutí holdeři: 1

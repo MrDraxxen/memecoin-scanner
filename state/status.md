@@ -1,16 +1,15 @@
-# Poslední sken: 14.12.2026 · 13:17
+# Poslední sken: 14.12.2026 · 13:20
 
-- kandidátů v rozsahu zdrojů: 85
+- kandidátů v rozsahu zdrojů: 89
 - prověřeno do hloubky (RugCheck): 11
 - **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 36
-- starší 2 h: 25
+- MC mimo rozsah: 40
+- starší 2 h: 24
 - není z pump.fun: 10
-- mladší 10 min: 6
+- mladší 10 min: 8
 - už posláno: 4
 - boti/wash: 2
-- prudce padá: 1
 - velryba: 1

@@ -1,18 +1,16 @@
-# Poslední sken: 14.12.2026 · 19:18
+# Poslední sken: 14.12.2026 · 19:28
 
-- kandidátů v rozsahu zdrojů: 91
+- kandidátů v rozsahu zdrojů: 95
 - prověřeno do hloubky (RugCheck): 12
-- **prošlo a odesláno: 1**
-  - $BITPACK `GvBHN5HGvGCircwrMAAinJddHp3JhmVo15G16pxBpump`
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 48
-- starší 2 h: 21
-- není z pump.fun: 9
-- mladší 10 min: 5
+- MC mimo rozsah: 52
+- starší 2 h: 19
+- není z pump.fun: 10
+- mladší 10 min: 8
 - už posláno: 2
-- prudce padá: 2
-- boti/wash: 1
+- boti/wash: 2
 - top10 > 25 %: 1
 - kopie většího tokenu: 1

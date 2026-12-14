@@ -1,20 +1,18 @@
-# Poslední sken: 14.12.2026 · 20:54
+# Poslední sken: 14.12.2026 · 21:04
 
-- kandidátů v rozsahu zdrojů: 103
-- prověřeno do hloubky (RugCheck): 11
-- **prošlo a odesláno: 1**
-  - $Elves `7V3jHQVbGVJjnk2cXsiz8Ri457MsDKoF6NUrd2xCpump`
+- kandidátů v rozsahu zdrojů: 82
+- prověřeno do hloubky (RugCheck): 6
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 57
-- starší 2 h: 22
-- mladší 10 min: 9
-- není z pump.fun: 6
-- nafouknutí holdeři: 2
+- MC mimo rozsah: 48
+- starší 2 h: 19
+- není z pump.fun: 4
+- prudce padá: 2
+- boti/wash: 2
+- mladší 10 min: 2
+- málo obchodů: 2
 - už posláno: 1
-- prudce padá: 1
-- boti/wash: 1
-- málo obchodů: 1
-- RugCheck danger: 1
+- nafouknutí holdeři: 1
 - kopie většího tokenu: 1

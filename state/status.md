@@ -1,16 +1,15 @@
-# Poslední sken: 14.12.2026 · 19:31
+# Poslední sken: 14.12.2026 · 19:41
 
-- kandidátů v rozsahu zdrojů: 101
-- prověřeno do hloubky (RugCheck): 9
-- **prošlo a odesláno: 1**
-  - $Hamunigiri `6Z3U9t4uKxmCEGgtdfCwq4WUMYGXC2Mc9nBZUa6jpump`
+- kandidátů v rozsahu zdrojů: 93
+- prověřeno do hloubky (RugCheck): 12
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 52
-- starší 2 h: 23
-- mladší 10 min: 13
-- není z pump.fun: 6
+- MC mimo rozsah: 49
+- starší 2 h: 21
+- není z pump.fun: 10
+- mladší 10 min: 7
 - už posláno: 2
 - boti/wash: 2
 - top10 > 25 %: 1

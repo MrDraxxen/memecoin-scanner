@@ -1,19 +1,18 @@
-# Poslední sken: 14.12.2026 · 11:21
+# Poslední sken: 14.12.2026 · 11:31
 
-- kandidátů v rozsahu zdrojů: 102
-- prověřeno do hloubky (RugCheck): 17
-- **prošlo a odesláno: 1**
-  - $CHROME `EoyU9NA2VHXwnD3f6DWipSaGWQipsjrDvZnQXJS6pump`
+- kandidátů v rozsahu zdrojů: 99
+- prověřeno do hloubky (RugCheck): 12
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 48
+- MC mimo rozsah: 47
 - starší 2 h: 20
-- není z pump.fun: 13
-- už posláno: 6
-- mladší 10 min: 6
+- není z pump.fun: 8
+- už posláno: 7
+- mladší 10 min: 7
 - boti/wash: 4
-- prudce padá: 1
+- prudce padá: 2
+- kopie většího tokenu: 2
 - top10 > 25 %: 1
-- nafouknutí holdeři: 1
 - dev drží moc: 1

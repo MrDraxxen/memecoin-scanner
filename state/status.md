@@ -1,18 +1,18 @@
-# Poslední sken: 16.12.2026 · 00:40
+# Poslední sken: 16.12.2026 · 00:50
 
-- kandidátů v rozsahu zdrojů: 97
-- prověřeno do hloubky (RugCheck): 8
-- **prošlo a odesláno: 0**
+- kandidátů v rozsahu zdrojů: 83
+- prověřeno do hloubky (RugCheck): 5
+- **prošlo a odesláno: 1**
+  - $vibecat `754uBMH5ev16Bt2n6UWrUkvUsbirXYPAfm5xGfVWpump`
 
 Vyřazeno:
 
-- MC mimo rozsah: 55
-- starší 2 h: 21
-- mladší 10 min: 7
-- není z pump.fun: 5
+- MC mimo rozsah: 48
+- starší 2 h: 18
+- mladší 10 min: 5
 - boti/wash: 3
-- RugCheck danger: 2
-- prudce padá: 1
-- málo obchodů: 1
+- prudce padá: 3
+- není z pump.fun: 2
 - už posláno: 1
 - top10 > 25 %: 1
+- kopie většího tokenu: 1

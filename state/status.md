@@ -1,18 +1,18 @@
-# Poslední sken: 15.12.2026 · 16:20
+# Poslední sken: 15.12.2026 · 16:30
 
-- kandidátů v rozsahu zdrojů: 79
-- prověřeno do hloubky (RugCheck): 10
-- **prošlo a odesláno: 0**
+- kandidátů v rozsahu zdrojů: 82
+- prověřeno do hloubky (RugCheck): 7
+- **prošlo a odesláno: 1**
+  - $Looksmaxing `8AszYSjzNAbqGywVeJDSizLuvn55zBuWbByPbxzEpump`
 
 Vyřazeno:
 
-- MC mimo rozsah: 40
+- MC mimo rozsah: 42
 - starší 2 h: 18
-- mladší 10 min: 5
+- mladší 10 min: 8
 - není z pump.fun: 4
-- už posláno: 3
-- boti/wash: 3
-- top10 > 25 %: 2
-- bundle > 10 %: 2
+- prudce padá: 3
+- už posláno: 2
+- boti/wash: 2
+- bundle > 10 %: 1
 - nafouknutí holdeři: 1
-- kopie většího tokenu: 1

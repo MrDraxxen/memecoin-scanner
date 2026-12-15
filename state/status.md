@@ -1,20 +1,18 @@
-# Poslední sken: 15.12.2026 · 23:24
+# Poslední sken: 15.12.2026 · 23:34
 
-- kandidátů v rozsahu zdrojů: 101
-- prověřeno do hloubky (RugCheck): 13
-- **prošlo a odesláno: 0**
+- kandidátů v rozsahu zdrojů: 87
+- prověřeno do hloubky (RugCheck): 9
+- **prošlo a odesláno: 1**
+  - $Doggie `BfgLPhCt7kH1i3MUsNwVQqXQ1ESrdAc8eCTiGxrjpump`
 
 Vyřazeno:
 
-- MC mimo rozsah: 58
-- starší 2 h: 18
-- není z pump.fun: 8
-- mladší 10 min: 6
-- prudce padá: 2
-- insideři: 2
-- top10 > 25 %: 2
+- MC mimo rozsah: 52
+- starší 2 h: 16
+- mladší 10 min: 7
+- top10 > 25 %: 4
+- není z pump.fun: 3
 - boti/wash: 1
-- neznamé stáří: 1
-- málo obchodů: 1
+- prudce padá: 1
 - už posláno: 1
 - bundle > 10 %: 1

@@ -1,17 +1,18 @@
-# Poslední sken: 16.12.2026 · 21:01
+# Poslední sken: 16.12.2026 · 21:11
 
-- kandidátů v rozsahu zdrojů: 102
-- prověřeno do hloubky (RugCheck): 15
+- kandidátů v rozsahu zdrojů: 100
+- prověřeno do hloubky (RugCheck): 10
 - **prošlo a odesláno: 1**
-  - $LOOT `E5zTAfCtH1LADYc8DRPADcdtEByZhka9nHCVCjXjpump`
+  - $Miipʉvʉchi `3gGahAkjPcTCbNRJpsQngHzBntPCsymvfxRwrh2Lpump`
 
 Vyřazeno:
 
 - MC mimo rozsah: 45
-- starší 2 h: 28
-- není z pump.fun: 11
+- starší 2 h: 29
 - mladší 10 min: 8
-- už posláno: 3
+- není z pump.fun: 6
+- už posláno: 4
 - boti/wash: 3
 - kopie většího tokenu: 2
+- prudce padá: 1
 - top10 > 25 %: 1

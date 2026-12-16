@@ -1,17 +1,18 @@
-# Poslední sken: 16.12.2026 · 20:05
+# Poslední sken: 16.12.2026 · 20:08
 
-- kandidátů v rozsahu zdrojů: 98
-- prověřeno do hloubky (RugCheck): 10
-- **prošlo a odesláno: 0**
+- kandidátů v rozsahu zdrojů: 89
+- prověřeno do hloubky (RugCheck): 5
+- **prošlo a odesláno: 1**
+  - $RUNEFI `DsS9kavAZrHmsNNEJWSZ65kBBJSbrRXWZMjBVBAzpump`
 
 Vyřazeno:
 
-- MC mimo rozsah: 52
-- starší 2 h: 24
-- mladší 10 min: 6
-- není z pump.fun: 6
-- boti/wash: 4
-- nafouknutí holdeři: 2
-- kopie většího tokenu: 2
+- MC mimo rozsah: 50
+- starší 2 h: 27
+- mladší 10 min: 3
+- prudce padá: 2
+- není z pump.fun: 2
 - už posláno: 1
-- prudce padá: 1
+- boti/wash: 1
+- top10 > 25 %: 1
+- kopie většího tokenu: 1

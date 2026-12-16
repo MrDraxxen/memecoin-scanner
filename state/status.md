@@ -1,18 +1,17 @@
-# Poslední sken: 17.12.2026 · 00:11
+# Poslední sken: 17.12.2026 · 00:21
 
-- kandidátů v rozsahu zdrojů: 97
+- kandidátů v rozsahu zdrojů: 99
 - prověřeno do hloubky (RugCheck): 8
-- **prošlo a odesláno: 1**
-  - $HandsOn `H5kV1L18LbAZM1PhkfGaviUS32DLYnKxchbc6dCZfHwY`
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 55
-- starší 2 h: 28
-- není z pump.fun: 3
+- MC mimo rozsah: 58
+- starší 2 h: 23
+- není z pump.fun: 6
+- mladší 10 min: 4
+- už posláno: 2
+- boti/wash: 2
 - prudce padá: 2
-- mladší 10 min: 2
-- nafouknutí holdeři: 2
-- kopie většího tokenu: 2
-- už posláno: 1
-- boti/wash: 1
+- RugCheck danger: 1
+- kopie většího tokenu: 1

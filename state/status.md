@@ -1,18 +1,17 @@
-# Poslední sken: 17.12.2026 · 05:52
+# Poslední sken: 17.12.2026 · 06:02
 
-- kandidátů v rozsahu zdrojů: 112
-- prověřeno do hloubky (RugCheck): 16
-- **prošlo a odesláno: 1**
-  - $ORDOK `38g8dcuzVFdoKNm61HVjnJp1KTb1mwewQ7sDrsfUETCH`
+- kandidátů v rozsahu zdrojů: 108
+- prověřeno do hloubky (RugCheck): 19
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 57
-- starší 2 h: 20
-- mladší 10 min: 12
-- není z pump.fun: 10
-- už posláno: 5
-- boti/wash: 2
-- RugCheck danger: 2
-- nafouknutí holdeři: 2
+- MC mimo rozsah: 55
+- starší 2 h: 22
+- není z pump.fun: 17
+- mladší 10 min: 6
+- už posláno: 4
+- boti/wash: 1
+- prudce padá: 1
 - top10 > 25 %: 1
+- kopie většího tokenu: 1

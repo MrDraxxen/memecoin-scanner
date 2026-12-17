@@ -1,20 +1,18 @@
-# Poslední sken: 17.12.2026 · 01:14
+# Poslední sken: 17.12.2026 · 01:24
 
-- kandidátů v rozsahu zdrojů: 112
-- prověřeno do hloubky (RugCheck): 15
+- kandidátů v rozsahu zdrojů: 115
+- prověřeno do hloubky (RugCheck): 13
 - **prošlo a odesláno: 1**
-  - $NOTHINGBURGER `8FEFZXS8dYVcnBJxRmTb7PjS6uNHaV8vXokZDis7pump`
+  - $bonsai `8vMy7bipmhofGqmsWK7jXeHqnbzW6ozMkchGE53Rpump`
 
 Vyřazeno:
 
-- MC mimo rozsah: 57
-- starší 2 h: 24
+- MC mimo rozsah: 65
+- starší 2 h: 20
+- mladší 10 min: 8
 - není z pump.fun: 8
-- mladší 10 min: 6
 - boti/wash: 5
-- už posláno: 4
-- nafouknutí holdeři: 2
+- už posláno: 3
+- insideři: 2
 - top10 > 25 %: 2
 - prudce padá: 1
-- velryba: 1
-- insideři: 1

@@ -1,18 +1,17 @@
-# Poslední sken: 17.12.2026 · 05:19
+# Poslední sken: 17.12.2026 · 05:28
 
-- kandidátů v rozsahu zdrojů: 96
-- prověřeno do hloubky (RugCheck): 9
-- **prošlo a odesláno: 1**
-  - $SWARMFINANCE `n8sHc6qzHGjqKLoiC7NLgQrSHFLpYdCffhkVMAkpump`
+- kandidátů v rozsahu zdrojů: 93
+- prověřeno do hloubky (RugCheck): 7
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 60
-- starší 2 h: 16
+- MC mimo rozsah: 56
+- starší 2 h: 19
 - mladší 10 min: 7
 - není z pump.fun: 4
-- top10 > 25 %: 3
 - už posláno: 2
-- prudce padá: 1
-- boti/wash: 1
+- boti/wash: 2
+- top10 > 25 %: 1
 - nafouknutí holdeři: 1
+- RugCheck danger: 1

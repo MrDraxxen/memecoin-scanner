@@ -1,19 +1,19 @@
-# Poslední sken: 18.12.2026 · 15:37
+# Poslední sken: 18.12.2026 · 15:47
 
-- kandidátů v rozsahu zdrojů: 92
-- prověřeno do hloubky (RugCheck): 14
-- **prošlo a odesláno: 1**
-  - $Cheegyu `GGfNHKvBrRGheJnCeZExQzqYpVh259MsgFes9CEDqHyS`
+- kandidátů v rozsahu zdrojů: 99
+- prověřeno do hloubky (RugCheck): 18
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 47
-- starší 2 h: 22
-- není z pump.fun: 10
+- MC mimo rozsah: 53
+- starší 2 h: 18
+- není z pump.fun: 13
+- už posláno: 4
 - mladší 10 min: 4
-- už posláno: 3
+- nafouknutí holdeři: 2
 - boti/wash: 1
-- prudce padá: 1
-- nafouknutí holdeři: 1
+- málo obchodů: 1
+- insideři: 1
+- top10 > 25 %: 1
 - RugCheck danger: 1
-- kopie většího tokenu: 1

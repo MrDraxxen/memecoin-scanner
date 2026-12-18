@@ -1,18 +1,16 @@
-# Poslední sken: 18.12.2026 · 19:20
+# Poslední sken: 18.12.2026 · 19:30
 
-- kandidátů v rozsahu zdrojů: 98
-- prověřeno do hloubky (RugCheck): 12
-- **prošlo a odesláno: 1**
-  - $Sandhill `FSCCECcTVteMvziTkdHxxoATfcXQmdnqpq4ZXx68pump`
+- kandidátů v rozsahu zdrojů: 102
+- prověřeno do hloubky (RugCheck): 11
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 55
-- starší 2 h: 23
+- MC mimo rozsah: 59
+- starší 2 h: 21
 - není z pump.fun: 9
-- mladší 10 min: 3
-- už posláno: 2
+- mladší 10 min: 6
+- už posláno: 3
 - prudce padá: 2
-- boti/wash: 1
-- RugCheck danger: 1
-- nafouknutí holdeři: 1
+- insideři: 1
+- kopie většího tokenu: 1

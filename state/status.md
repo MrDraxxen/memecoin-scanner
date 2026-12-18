@@ -1,21 +1,16 @@
-# Poslední sken: 18.12.2026 · 20:14
+# Poslední sken: 18.12.2026 · 20:25
 
-- kandidátů v rozsahu zdrojů: 95
-- prověřeno do hloubky (RugCheck): 11
-- **prošlo a odesláno: 2**
-  - $RUN `4jNAnpqzfVRodbzQw7Qv1i7tNYtQzdgT9azm4vfUpump`
-  - $vibe `5yMZyuVhepaQWV7q8qezkEPm51yBdwjYgFddyb3Ypump`
+- kandidátů v rozsahu zdrojů: 58
+- prověřeno do hloubky (RugCheck): 5
+- **prošlo a odesláno: 1**
+  - $LYX `AZBKAUGLiWRCt5obp8GEmjLkJAGyWCkdz69RYA1Qpump`
 
 Vyřazeno:
 
-- MC mimo rozsah: 46
-- starší 2 h: 26
-- není z pump.fun: 6
-- mladší 10 min: 4
+- MC mimo rozsah: 33
+- starší 2 h: 15
 - už posláno: 3
-- prudce padá: 2
-- kopie většího tokenu: 2
+- kopie většího tokenu: 3
+- prudce padá: 1
 - boti/wash: 1
-- neznamé stáří: 1
-- málo obchodů: 1
-- insideři: 1
+- nafouknutí holdeři: 1

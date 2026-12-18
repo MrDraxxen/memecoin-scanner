@@ -1,19 +1,16 @@
-# Poslední sken: 18.12.2026 · 20:44
+# Poslední sken: 18.12.2026 · 20:48
 
-- kandidátů v rozsahu zdrojů: 89
-- prověřeno do hloubky (RugCheck): 9
-- **prošlo a odesláno: 1**
-  - $ERIN `DmaD38mW6a341A8xHaukDFQVoiqNd8jht7xocL8Qpump`
+- kandidátů v rozsahu zdrojů: 90
+- prověřeno do hloubky (RugCheck): 13
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 44
-- starší 2 h: 19
-- mladší 10 min: 6
-- už posláno: 5
-- není z pump.fun: 5
-- boti/wash: 4
-- kopie většího tokenu: 2
-- neznamé stáří: 1
-- prudce padá: 1
+- MC mimo rozsah: 46
+- starší 2 h: 20
+- není z pump.fun: 9
+- už posláno: 6
+- mladší 10 min: 5
+- nafouknutí holdeři: 2
 - top10 > 25 %: 1
+- kopie většího tokenu: 1

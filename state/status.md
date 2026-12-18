@@ -1,18 +1,17 @@
-# Poslední sken: 18.12.2026 · 06:57
+# Poslední sken: 18.12.2026 · 07:07
 
-- kandidátů v rozsahu zdrojů: 92
-- prověřeno do hloubky (RugCheck): 8
+- kandidátů v rozsahu zdrojů: 90
+- prověřeno do hloubky (RugCheck): 10
 - **prošlo a odesláno: 1**
-  - $kit `BpqKHfAiqGPvXtaib6gTtxi6CzVA1xdrz8oWArvCpump`
+  - $Ah-Dai `Ck9GN2bVMaXUHYo7tXFsPYt6YqW7ceJ1XBT1E6WFpump`
 
 Vyřazeno:
 
-- MC mimo rozsah: 46
-- starší 2 h: 29
-- mladší 10 min: 5
-- není z pump.fun: 5
-- prudce padá: 2
-- už posláno: 1
-- boti/wash: 1
+- MC mimo rozsah: 47
+- starší 2 h: 26
+- není z pump.fun: 7
+- mladší 10 min: 3
+- už posláno: 2
+- boti/wash: 2
 - RugCheck danger: 1
 - top10 > 25 %: 1

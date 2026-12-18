@@ -1,19 +1,17 @@
-# Poslední sken: 18.12.2026 · 23:24
+# Poslední sken: 18.12.2026 · 23:27
 
-- kandidátů v rozsahu zdrojů: 105
-- prověřeno do hloubky (RugCheck): 11
-- **prošlo a odesláno: 1**
-  - $ATTENTION `AuTqcAXu5C2MSpA9jHSiqe13wVXADp7uyiAh8BRspump`
+- kandidátů v rozsahu zdrojů: 96
+- prověřeno do hloubky (RugCheck): 5
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 60
+- MC mimo rozsah: 61
 - starší 2 h: 19
-- mladší 10 min: 9
-- není z pump.fun: 7
-- už posláno: 3
-- nafouknutí holdeři: 2
-- neznamé stáří: 1
+- mladší 10 min: 5
+- už posláno: 4
+- není z pump.fun: 3
 - boti/wash: 1
 - prudce padá: 1
 - top10 > 25 %: 1
+- nafouknutí holdeři: 1

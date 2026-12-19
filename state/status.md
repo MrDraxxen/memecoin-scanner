@@ -1,17 +1,17 @@
-# Poslední sken: 19.12.2026 · 14:16
+# Poslední sken: 19.12.2026 · 14:26
 
-- kandidátů v rozsahu zdrojů: 105
-- prověřeno do hloubky (RugCheck): 9
-- **prošlo a odesláno: 1**
-  - $PIKACHU `JCXE5MVxvJHbw6pUFdibYEqQ6J6sp7UbkcdHx9rPpump`
+- kandidátů v rozsahu zdrojů: 97
+- prověřeno do hloubky (RugCheck): 12
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 60
-- starší 2 h: 21
-- mladší 10 min: 10
-- není z pump.fun: 7
-- už posláno: 2
+- MC mimo rozsah: 56
+- starší 2 h: 20
+- není z pump.fun: 10
+- už posláno: 3
+- mladší 10 min: 2
 - boti/wash: 2
+- kopie většího tokenu: 2
+- prudce padá: 1
 - málo obchodů: 1
-- insideři: 1

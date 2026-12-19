@@ -1,17 +1,16 @@
-# Poslední sken: 19.12.2026 · 11:47
+# Poslední sken: 19.12.2026 · 11:50
 
-- kandidátů v rozsahu zdrojů: 117
-- prověřeno do hloubky (RugCheck): 22
-- **prošlo a odesláno: 1**
-  - $WHOSRIGHT `DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump`
+- kandidátů v rozsahu zdrojů: 93
+- prověřeno do hloubky (RugCheck): 7
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 54
-- starší 2 h: 27
-- není z pump.fun: 20
-- mladší 10 min: 9
+- MC mimo rozsah: 49
+- starší 2 h: 26
+- není z pump.fun: 5
+- mladší 10 min: 4
 - boti/wash: 3
-- už posláno: 1
-- prudce padá: 1
-- kopie většího tokenu: 1
+- už posláno: 2
+- prudce padá: 2
+- kopie většího tokenu: 2

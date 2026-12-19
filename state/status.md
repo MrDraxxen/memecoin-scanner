@@ -1,16 +1,15 @@
-# Poslední sken: 19.12.2026 · 20:37
+# Poslední sken: 19.12.2026 · 20:40
 
-- kandidátů v rozsahu zdrojů: 111
-- prověřeno do hloubky (RugCheck): 13
-- **prošlo a odesláno: 1**
-  - $WEWO `2TFz3WsTiQaaHfh2Pnj2VVoBRid1tkRDVJCZfPdKpump`
+- kandidátů v rozsahu zdrojů: 94
+- prověřeno do hloubky (RugCheck): 10
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 65
-- starší 2 h: 20
-- není z pump.fun: 11
-- mladší 10 min: 9
-- už posláno: 3
+- MC mimo rozsah: 59
+- starší 2 h: 19
+- není z pump.fun: 8
+- už posláno: 4
+- RugCheck danger: 2
 - prudce padá: 1
-- RugCheck danger: 1
+- boti/wash: 1

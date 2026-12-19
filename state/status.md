@@ -1,20 +1,17 @@
-# Poslední sken: 20.12.2026 · 00:10
+# Poslední sken: 20.12.2026 · 00:13
 
-- kandidátů v rozsahu zdrojů: 115
-- prověřeno do hloubky (RugCheck): 13
-- **prošlo a odesláno: 1**
-  - $Charlie `F1Jsibk8Wu6SsgiBYTfq4U2SGaa4z1QAMBPgottCpump`
+- kandidátů v rozsahu zdrojů: 98
+- prověřeno do hloubky (RugCheck): 6
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 70
-- starší 2 h: 17
-- není z pump.fun: 7
-- boti/wash: 6
-- mladší 10 min: 4
+- MC mimo rozsah: 65
+- starší 2 h: 16
+- boti/wash: 5
+- není z pump.fun: 4
 - už posláno: 3
-- RugCheck danger: 3
-- neznamé stáří: 1
+- mladší 10 min: 2
 - prudce padá: 1
-- top10 > 25 %: 1
-- bundle > 10 %: 1
+- RugCheck danger: 1
+- kopie většího tokenu: 1

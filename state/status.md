@@ -1,17 +1,17 @@
-# Poslední sken: 20.12.2026 · 01:36
+# Poslední sken: 20.12.2026 · 01:46
 
-- kandidátů v rozsahu zdrojů: 101
-- prověřeno do hloubky (RugCheck): 11
-- **prošlo a odesláno: 1**
-  - $RATTLED `3pku6G1XDcR3wnDbRGspMPrYAXyAFdorNUaUpRATTLED`
+- kandidátů v rozsahu zdrojů: 112
+- prověřeno do hloubky (RugCheck): 13
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 61
-- starší 2 h: 15
+- MC mimo rozsah: 65
+- starší 2 h: 17
 - není z pump.fun: 9
-- mladší 10 min: 6
-- už posláno: 4
+- mladší 10 min: 7
+- už posláno: 7
 - boti/wash: 3
-- neznamé stáří: 1
+- kopie většího tokenu: 2
 - nafouknutí holdeři: 1
+- top10 > 25 %: 1

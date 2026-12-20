@@ -1,18 +1,17 @@
-# Poslední sken: 20.12.2026 · 23:13
+# Poslední sken: 20.12.2026 · 23:23
 
-- kandidátů v rozsahu zdrojů: 101
-- prověřeno do hloubky (RugCheck): 17
-- **prošlo a odesláno: 1**
-  - $Hoppy `DeSpDvi6sZBgS1mtrZBFVohxcGWN5dT14zaa2cuhpump`
+- kandidátů v rozsahu zdrojů: 97
+- prověřeno do hloubky (RugCheck): 11
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 51
+- MC mimo rozsah: 50
 - starší 2 h: 20
-- není z pump.fun: 9
-- mladší 10 min: 6
-- top10 > 25 %: 5
-- už posláno: 3
-- prudce padá: 2
+- mladší 10 min: 8
+- top10 > 25 %: 6
+- není z pump.fun: 5
+- už posláno: 4
 - boti/wash: 2
-- kopie většího tokenu: 2
+- neznamé stáří: 1
+- prudce padá: 1

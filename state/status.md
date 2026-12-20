@@ -1,15 +1,15 @@
-# Poslední sken: 20.12.2026 · 01:03
+# Poslední sken: 20.12.2026 · 01:06
 
-- kandidátů v rozsahu zdrojů: 88
-- prověřeno do hloubky (RugCheck): 2
-- **prošlo a odesláno: 1**
-  - $BOOBILLIONS `9ey1Gmz9391ptEEiBDLJCg5JAVjQZ1faAeYxusBwpump`
+- kandidátů v rozsahu zdrojů: 102
+- prověřeno do hloubky (RugCheck): 5
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 63
-- starší 2 h: 18
-- prudce padá: 2
-- už posláno: 2
-- boti/wash: 1
-- není z pump.fun: 1
+- MC mimo rozsah: 65
+- starší 2 h: 19
+- mladší 10 min: 8
+- není z pump.fun: 4
+- už posláno: 3
+- boti/wash: 2
+- RugCheck danger: 1

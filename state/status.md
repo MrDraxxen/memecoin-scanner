@@ -1,15 +1,19 @@
-# Poslední sken: 20.12.2026 · 01:06
+# Poslední sken: 20.12.2026 · 01:16
 
-- kandidátů v rozsahu zdrojů: 102
-- prověřeno do hloubky (RugCheck): 5
-- **prošlo a odesláno: 0**
+- kandidátů v rozsahu zdrojů: 109
+- prověřeno do hloubky (RugCheck): 12
+- **prošlo a odesláno: 2**
+  - $SINU `C2mJP1L1TAgnEHBo1DJMfpEou6KXyyqMc5KqwwCBpump`
+  - $ESCAPE `HYd8W1qzUohSoZSWzsNrtjDYikcjnjS75M9QHgkrpump`
 
 Vyřazeno:
 
-- MC mimo rozsah: 65
-- starší 2 h: 19
-- mladší 10 min: 8
-- není z pump.fun: 4
+- MC mimo rozsah: 64
+- starší 2 h: 17
+- není z pump.fun: 8
+- mladší 10 min: 6
+- boti/wash: 4
 - už posláno: 3
-- boti/wash: 2
-- RugCheck danger: 1
+- prudce padá: 2
+- kopie většího tokenu: 2
+- neznamé stáří: 1

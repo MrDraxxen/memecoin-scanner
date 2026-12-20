@@ -1,20 +1,18 @@
-# Poslední sken: 21.12.2026 · 00:16
+# Poslední sken: 21.12.2026 · 00:26
 
-- kandidátů v rozsahu zdrojů: 99
-- prověřeno do hloubky (RugCheck): 15
-- **prošlo a odesláno: 1**
-  - $Musk-rat `B92cdsdvvquDnZa6mZdLThd3dp8htD1rUC7U7az5pump`
+- kandidátů v rozsahu zdrojů: 98
+- prověřeno do hloubky (RugCheck): 9
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 46
-- starší 2 h: 23
-- není z pump.fun: 9
-- mladší 10 min: 6
-- už posláno: 4
+- MC mimo rozsah: 44
+- starší 2 h: 28
+- mladší 10 min: 8
+- není z pump.fun: 6
+- už posláno: 5
 - boti/wash: 3
-- prudce padá: 2
-- nafouknutí holdeři: 2
-- bundle > 10 %: 1
-- RugCheck danger: 1
+- prudce padá: 1
+- nafouknutí holdeři: 1
 - top10 > 25 %: 1
+- kopie většího tokenu: 1

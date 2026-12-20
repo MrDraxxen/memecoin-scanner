@@ -1,16 +1,15 @@
-# Poslední sken: 20.12.2026 · 20:52
+# Poslední sken: 20.12.2026 · 21:02
 
-- kandidátů v rozsahu zdrojů: 94
-- prověřeno do hloubky (RugCheck): 3
-- **prošlo a odesláno: 1**
-  - $MMGA `M7L11w7v3HRK3v5ZViENsuhrt2omPE3ZAXKHGtapump`
+- kandidátů v rozsahu zdrojů: 97
+- prověřeno do hloubky (RugCheck): 5
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 52
+- MC mimo rozsah: 57
 - starší 2 h: 26
-- už posláno: 5
-- mladší 10 min: 4
-- prudce padá: 3
-- není z pump.fun: 2
+- není z pump.fun: 5
+- už posláno: 4
+- prudce padá: 2
+- mladší 10 min: 2
 - boti/wash: 1

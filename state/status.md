@@ -1,15 +1,16 @@
-# Poslední sken: 20.12.2026 · 03:22
+# Poslední sken: 20.12.2026 · 03:32
 
-- kandidátů v rozsahu zdrojů: 94
-- prověřeno do hloubky (RugCheck): 8
-- **prošlo a odesláno: 0**
+- kandidátů v rozsahu zdrojů: 93
+- prověřeno do hloubky (RugCheck): 9
+- **prošlo a odesláno: 1**
+  - $MOIRE `4Fjafc4NZYBKufqBRMt6jmwGAiRDJq27QJGoQkx9pump`
 
 Vyřazeno:
 
-- MC mimo rozsah: 59
-- starší 2 h: 16
-- není z pump.fun: 7
-- už posláno: 6
-- boti/wash: 3
-- mladší 10 min: 2
-- nafouknutí holdeři: 1
+- MC mimo rozsah: 58
+- starší 2 h: 18
+- není z pump.fun: 6
+- boti/wash: 4
+- už posláno: 4
+- top10 > 25 %: 1
+- kopie většího tokenu: 1

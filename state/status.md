@@ -1,18 +1,17 @@
-# Poslední sken: 21.12.2026 · 12:15
+# Poslední sken: 21.12.2026 · 12:25
 
-- kandidátů v rozsahu zdrojů: 88
-- prověřeno do hloubky (RugCheck): 5
+- kandidátů v rozsahu zdrojů: 86
+- prověřeno do hloubky (RugCheck): 9
 - **prošlo a odesláno: 1**
-  - $NETCOIN `HPhBF5U3jn5DEeH7KG5dN7DprecGBjfrvSV5VrcPETCH`
+  - $ORBITAS `7eR4CH4zH8Sp8WBpqmgBhBmXetq3Ftr8HWNiYnTLn92z`
 
 Vyřazeno:
 
-- MC mimo rozsah: 51
-- starší 2 h: 21
-- už posláno: 6
-- není z pump.fun: 3
+- MC mimo rozsah: 47
+- starší 2 h: 19
+- už posláno: 7
+- není z pump.fun: 6
 - neznamé stáří: 2
-- prudce padá: 1
-- boti/wash: 1
+- kopie většího tokenu: 2
 - mladší 10 min: 1
-- kopie většího tokenu: 1
+- prudce padá: 1

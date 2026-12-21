@@ -1,19 +1,16 @@
-# Poslední sken: 22.12.2026 · 00:39
+# Poslední sken: 22.12.2026 · 00:49
 
-- kandidátů v rozsahu zdrojů: 104
-- prověřeno do hloubky (RugCheck): 13
-- **prošlo a odesláno: 1**
-  - $MEMEC `6AjnXvt2GVSTkv22PixGBf9omKPt6AjaxGX6LwQppump`
+- kandidátů v rozsahu zdrojů: 109
+- prověřeno do hloubky (RugCheck): 12
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 50
-- starší 2 h: 26
-- není z pump.fun: 9
+- MC mimo rozsah: 58
+- starší 2 h: 25
+- není z pump.fun: 10
 - mladší 10 min: 6
 - už posláno: 5
-- boti/wash: 2
+- prudce padá: 2
 - top10 > 25 %: 2
 - neznamé stáří: 1
-- prudce padá: 1
-- RugCheck danger: 1

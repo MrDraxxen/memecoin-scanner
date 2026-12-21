@@ -1,19 +1,19 @@
-# Poslední sken: 21.12.2026 · 22:33
+# Poslední sken: 21.12.2026 · 22:43
 
-- kandidátů v rozsahu zdrojů: 104
-- prověřeno do hloubky (RugCheck): 13
+- kandidátů v rozsahu zdrojů: 95
+- prověřeno do hloubky (RugCheck): 7
 - **prošlo a odesláno: 1**
-  - $SOLCPAD `BFns8ai1wxohWY37UpaAeogu5XM1uMw7CYJkMJJ7MLH`
+  - $CATEMAS `FZL3AouZkYyf8NpaiCSx8YzxXvVEzCv6KD8zkUXPpump`
 
 Vyřazeno:
 
-- MC mimo rozsah: 53
-- starší 2 h: 23
-- není z pump.fun: 9
+- MC mimo rozsah: 48
+- starší 2 h: 22
+- boti/wash: 6
 - už posláno: 6
-- mladší 10 min: 4
-- boti/wash: 3
-- nafouknutí holdeři: 2
+- mladší 10 min: 3
+- není z pump.fun: 3
+- prudce padá: 2
+- top10 > 25 %: 2
 - málo obchodů: 1
-- prudce padá: 1
 - RugCheck danger: 1

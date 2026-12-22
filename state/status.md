@@ -1,19 +1,21 @@
-# Poslední sken: 22.12.2026 · 19:58
+# Poslední sken: 22.12.2026 · 20:08
 
-- kandidátů v rozsahu zdrojů: 108
-- prověřeno do hloubky (RugCheck): 13
-- **prošlo a odesláno: 0**
+- kandidátů v rozsahu zdrojů: 100
+- prověřeno do hloubky (RugCheck): 12
+- **prošlo a odesláno: 1**
+  - $CACHE `8xQ4ZwGLdcwjdaZx2AMWY9mPBzA9NDXfJZLmsGLfpump`
 
 Vyřazeno:
 
-- MC mimo rozsah: 51
-- starší 2 h: 26
-- mladší 10 min: 9
-- není z pump.fun: 8
-- prudce padá: 4
-- boti/wash: 3
+- MC mimo rozsah: 48
+- starší 2 h: 25
+- mladší 10 min: 7
+- není z pump.fun: 4
+- prudce padá: 3
+- boti/wash: 2
 - už posláno: 2
+- insideři: 2
+- RugCheck danger: 2
 - kopie většího tokenu: 2
-- insideři: 1
-- RugCheck danger: 1
-- top10 > 25 %: 1
+- neznamé stáří: 1
+- nafouknutí holdeři: 1

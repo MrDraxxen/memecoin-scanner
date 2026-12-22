@@ -1,22 +1,20 @@
-# Poslední sken: 22.12.2026 · 17:19
+# Poslední sken: 22.12.2026 · 17:29
 
-- kandidátů v rozsahu zdrojů: 106
-- prověřeno do hloubky (RugCheck): 14
+- kandidátů v rozsahu zdrojů: 103
+- prověřeno do hloubky (RugCheck): 10
 - **prošlo a odesláno: 1**
-  - $WICK `7n6ZLMw5reZoFkhsjxVd5pjEw3d23EYpsZ7DTxCApump`
+  - $TOP10 `9sYjVwpBof5PVxwDrRo4GEuNWs22bRDxTAqo4GbRpump`
 
 Vyřazeno:
 
-- MC mimo rozsah: 51
-- starší 2 h: 25
-- není z pump.fun: 8
+- MC mimo rozsah: 48
+- starší 2 h: 26
 - mladší 10 min: 7
-- už posláno: 5
-- top10 > 25 %: 2
+- není z pump.fun: 7
+- už posláno: 6
+- málo obchodů: 3
 - boti/wash: 1
 - neznamé stáří: 1
 - prudce padá: 1
-- málo obchodů: 1
-- insideři: 1
-- nafouknutí holdeři: 1
+- top10 > 25 %: 1
 - kopie většího tokenu: 1

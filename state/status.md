@@ -1,18 +1,18 @@
-# Poslední sken: 22.12.2026 · 18:12
+# Poslední sken: 22.12.2026 · 18:22
 
-- kandidátů v rozsahu zdrojů: 103
-- prověřeno do hloubky (RugCheck): 10
-- **prošlo a odesláno: 1**
-  - $XMASTORT `6DbfsvtxesnhhbjwQn2a638N8CrH1dUEuET7my2Vpump`
+- kandidátů v rozsahu zdrojů: 99
+- prověřeno do hloubky (RugCheck): 8
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 45
-- starší 2 h: 32
-- už posláno: 7
+- MC mimo rozsah: 44
+- starší 2 h: 33
+- už posláno: 6
 - mladší 10 min: 5
-- není z pump.fun: 5
-- boti/wash: 3
-- top10 > 25 %: 2
-- kopie většího tokenu: 2
-- prudce padá: 1
+- není z pump.fun: 4
+- boti/wash: 2
+- RugCheck danger: 2
+- málo obchodů: 1
+- top10 > 25 %: 1
+- kopie většího tokenu: 1

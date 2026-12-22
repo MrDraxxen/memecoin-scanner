@@ -1,19 +1,19 @@
-# Poslední sken: 22.12.2026 · 04:45
+# Poslední sken: 22.12.2026 · 04:55
 
-- kandidátů v rozsahu zdrojů: 112
-- prověřeno do hloubky (RugCheck): 11
-- **prošlo a odesláno: 0**
+- kandidátů v rozsahu zdrojů: 116
+- prověřeno do hloubky (RugCheck): 20
+- **prošlo a odesláno: 1**
+  - $Ligma `5CTF7xd88DUjr3CTeUUjYSFTsM9zzCK6JD3B4Rdspump`
 
 Vyřazeno:
 
-- MC mimo rozsah: 60
+- MC mimo rozsah: 56
 - starší 2 h: 23
-- mladší 10 min: 10
-- není z pump.fun: 7
+- není z pump.fun: 12
+- mladší 10 min: 9
 - už posláno: 6
-- boti/wash: 1
+- top10 > 25 %: 3
+- insideři: 2
+- RugCheck danger: 2
 - neznamé stáří: 1
-- top10 > 25 %: 1
-- insideři: 1
-- RugCheck danger: 1
-- kopie většího tokenu: 1
+- prudce padá: 1

@@ -1,16 +1,18 @@
-# Poslední sken: 23.12.2026 · 00:42
+# Poslední sken: 23.12.2026 · 00:46
 
-- kandidátů v rozsahu zdrojů: 91
-- prověřeno do hloubky (RugCheck): 9
-- **prošlo a odesláno: 0**
+- kandidátů v rozsahu zdrojů: 94
+- prověřeno do hloubky (RugCheck): 12
+- **prošlo a odesláno: 1**
+  - $Yuanmiao `4qfhvTWuuZ3NvYJfByjUC3ggBHB7nczxpgWhjk22pump`
 
 Vyřazeno:
 
-- MC mimo rozsah: 50
-- starší 2 h: 18
-- mladší 10 min: 9
+- MC mimo rozsah: 57
+- starší 2 h: 17
+- není z pump.fun: 5
 - boti/wash: 3
-- není z pump.fun: 3
+- mladší 10 min: 3
 - RugCheck danger: 3
-- top10 > 25 %: 3
 - už posláno: 2
+- top10 > 25 %: 2
+- insideři: 1

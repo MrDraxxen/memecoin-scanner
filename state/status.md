@@ -1,22 +1,20 @@
-# Poslední sken: 23.12.2026 · 20:23
+# Poslední sken: 23.12.2026 · 20:33
 
 - kandidátů v rozsahu zdrojů: 96
-- prověřeno do hloubky (RugCheck): 16
+- prověřeno do hloubky (RugCheck): 12
 - **prošlo a odesláno: 1**
-  - $7 `GRFSGURDRHW2zZQnKzk826emZR7ddP7KupqdVvwxpump`
+  - $boids `8sQjjLypLu3QxThrztoxKcm49khcVj36ZXFXHWVCpump`
 
 Vyřazeno:
 
 - MC mimo rozsah: 42
-- starší 2 h: 19
+- starší 2 h: 20
+- mladší 10 min: 10
 - už posláno: 9
-- není z pump.fun: 6
-- mladší 10 min: 4
-- top10 > 25 %: 4
+- není z pump.fun: 5
 - nafouknutí holdeři: 3
-- prudce padá: 2
-- boti/wash: 2
-- málo obchodů: 1
+- top10 > 25 %: 2
+- prudce padá: 1
+- boti/wash: 1
 - neznamé stáří: 1
-- insideři: 1
-- bundle > 10 %: 1
+- RugCheck danger: 1

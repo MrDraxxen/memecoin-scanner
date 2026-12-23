@@ -1,17 +1,18 @@
-# Poslední sken: 24.12.2026 · 00:38
+# Poslední sken: 24.12.2026 · 00:48
 
-- kandidátů v rozsahu zdrojů: 98
-- prověřeno do hloubky (RugCheck): 9
+- kandidátů v rozsahu zdrojů: 105
+- prověřeno do hloubky (RugCheck): 10
 - **prošlo a odesláno: 1**
-  - $Ula `AFJJr4YBA6rBHUWW5Xnp9MCYfvPG17XNHL3Wy5Ghpump`
+  - $Denton `Cpa3vJjrMi2iMtNqYUBnnDEyaNGwjRyt9TtrkYb2pump`
 
 Vyřazeno:
 
-- MC mimo rozsah: 50
-- starší 2 h: 24
+- MC mimo rozsah: 55
+- starší 2 h: 20
+- mladší 10 min: 9
+- už posláno: 7
 - není z pump.fun: 7
-- mladší 10 min: 6
-- už posláno: 6
+- prudce padá: 2
 - boti/wash: 2
-- prudce padá: 1
-- RugCheck danger: 1
+- nafouknutí holdeři: 1
+- kopie většího tokenu: 1

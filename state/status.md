@@ -1,20 +1,18 @@
-# Poslední sken: 23.12.2026 · 18:57
+# Poslední sken: 23.12.2026 · 19:06
 
-- kandidátů v rozsahu zdrojů: 104
-- prověřeno do hloubky (RugCheck): 12
+- kandidátů v rozsahu zdrojů: 89
+- prověřeno do hloubky (RugCheck): 5
 - **prošlo a odesláno: 1**
-  - $CLAVIS `Af5awS91GUgpnhaGxm9p6V79cotsWtyLYsn3dquDpump`
+  - $CYBERRAZER `43vHnS5RqL43gfxHfUYhmuwoxhreVabtkmJztw8Jpump`
 
 Vyřazeno:
 
 - MC mimo rozsah: 50
-- starší 2 h: 22
-- mladší 10 min: 9
-- není z pump.fun: 7
+- starší 2 h: 21
 - už posláno: 5
-- boti/wash: 4
-- RugCheck danger: 2
-- málo obchodů: 1
+- mladší 10 min: 5
+- boti/wash: 2
+- není z pump.fun: 2
 - neznamé stáří: 1
-- nafouknutí holdeři: 1
+- RugCheck danger: 1
 - top10 > 25 %: 1

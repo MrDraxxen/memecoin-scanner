@@ -1,18 +1,18 @@
-# Poslední sken: 23.12.2026 · 19:06
+# Poslední sken: 23.12.2026 · 19:16
 
-- kandidátů v rozsahu zdrojů: 89
-- prověřeno do hloubky (RugCheck): 5
-- **prošlo a odesláno: 1**
-  - $CYBERRAZER `43vHnS5RqL43gfxHfUYhmuwoxhreVabtkmJztw8Jpump`
+- kandidátů v rozsahu zdrojů: 102
+- prověřeno do hloubky (RugCheck): 7
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 50
-- starší 2 h: 21
-- už posláno: 5
-- mladší 10 min: 5
-- boti/wash: 2
-- není z pump.fun: 2
+- MC mimo rozsah: 54
+- starší 2 h: 23
+- mladší 10 min: 9
+- už posláno: 6
+- není z pump.fun: 4
+- top10 > 25 %: 2
+- prudce padá: 1
+- boti/wash: 1
 - neznamé stáří: 1
-- RugCheck danger: 1
-- top10 > 25 %: 1
+- nafouknutí holdeři: 1

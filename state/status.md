@@ -1,19 +1,19 @@
-# Poslední sken: 23.12.2026 · 21:36
+# Poslední sken: 23.12.2026 · 21:46
 
-- kandidátů v rozsahu zdrojů: 101
-- prověřeno do hloubky (RugCheck): 9
-- **prošlo a odesláno: 1**
-  - $ELONIUS `BEALaZLetsf2z2ug4vg3D11udy8ey8PPrRMP2taepump`
+- kandidátů v rozsahu zdrojů: 95
+- prověřeno do hloubky (RugCheck): 10
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 52
-- starší 2 h: 22
-- mladší 10 min: 8
+- MC mimo rozsah: 51
+- starší 2 h: 20
+- mladší 10 min: 6
 - už posláno: 5
-- boti/wash: 4
 - není z pump.fun: 4
+- boti/wash: 2
+- insideři: 2
 - top10 > 25 %: 2
 - neznamé stáří: 1
-- bundle > 10 %: 1
+- RugCheck danger: 1
 - kopie většího tokenu: 1

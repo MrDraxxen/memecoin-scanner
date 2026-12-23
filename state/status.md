@@ -1,19 +1,19 @@
-# Poslední sken: 23.12.2026 · 19:40
+# Poslední sken: 23.12.2026 · 19:50
 
 - kandidátů v rozsahu zdrojů: 100
-- prověřeno do hloubky (RugCheck): 8
-- **prošlo a odesláno: 1**
-  - $TOM `CEP3wT3ymK7nyWu7bVCSph2CL8Ezk2NRpGNf3M5Hpump`
+- prověřeno do hloubky (RugCheck): 11
+- **prošlo a odesláno: 2**
+  - $ZNTRA `6drt3ytabRoAwVzkLYpb7czmdA6cqX5pSCswuFUvpump`
+  - $PUMBA `FoZeKd2fxzGtT8o8bgAyLqXou9J1pbdncd1Zgayvpump`
 
 Vyřazeno:
 
-- MC mimo rozsah: 52
-- starší 2 h: 23
-- mladší 10 min: 8
-- už posláno: 6
-- není z pump.fun: 4
-- boti/wash: 2
+- MC mimo rozsah: 50
+- starší 2 h: 22
+- už posláno: 7
+- není z pump.fun: 7
+- mladší 10 min: 5
+- boti/wash: 3
+- top10 > 25 %: 2
+- málo obchodů: 1
 - neznamé stáří: 1
-- RugCheck danger: 1
-- nafouknutí holdeři: 1
-- top10 > 25 %: 1

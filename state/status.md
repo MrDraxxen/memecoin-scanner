@@ -1,18 +1,22 @@
-# Poslední sken: 23.12.2026 · 20:13
+# Poslední sken: 23.12.2026 · 20:23
 
-- kandidátů v rozsahu zdrojů: 98
-- prověřeno do hloubky (RugCheck): 10
+- kandidátů v rozsahu zdrojů: 96
+- prověřeno do hloubky (RugCheck): 16
 - **prošlo a odesláno: 1**
-  - $ORIGIO `3eUaeJcUx7uZaStgyRNvdJqB8DvN8AusBVdTdUjmpump`
+  - $7 `GRFSGURDRHW2zZQnKzk826emZR7ddP7KupqdVvwxpump`
 
 Vyřazeno:
 
-- MC mimo rozsah: 47
-- starší 2 h: 18
-- mladší 10 min: 11
-- už posláno: 8
+- MC mimo rozsah: 42
+- starší 2 h: 19
+- už posláno: 9
 - není z pump.fun: 6
-- boti/wash: 3
-- top10 > 25 %: 2
+- mladší 10 min: 4
+- top10 > 25 %: 4
+- nafouknutí holdeři: 3
+- prudce padá: 2
+- boti/wash: 2
+- málo obchodů: 1
 - neznamé stáří: 1
-- nafouknutí holdeři: 1
+- insideři: 1
+- bundle > 10 %: 1

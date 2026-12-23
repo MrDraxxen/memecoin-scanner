@@ -1,16 +1,16 @@
-# Poslední sken: 23.12.2026 · 02:42
+# Poslední sken: 23.12.2026 · 02:52
 
-- kandidátů v rozsahu zdrojů: 86
-- prověřeno do hloubky (RugCheck): 6
-- **prošlo a odesláno: 1**
-  - $SIPPAABBDF `Fx9d55Xk1wAsCxxhLKFkTrQThAnt3rg7fkRqSXHgpump`
+- kandidátů v rozsahu zdrojů: 93
+- prověřeno do hloubky (RugCheck): 4
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 57
+- MC mimo rozsah: 60
 - starší 2 h: 18
-- není z pump.fun: 4
-- prudce padá: 2
-- už posláno: 2
-- boti/wash: 1
+- mladší 10 min: 6
+- už posláno: 3
+- boti/wash: 2
+- top10 > 25 %: 2
+- není z pump.fun: 1
 - kopie většího tokenu: 1

@@ -1,15 +1,19 @@
-# Poslední sken: 24.12.2026 · 12:49
+# Poslední sken: 24.12.2026 · 12:59
 
-- kandidátů v rozsahu zdrojů: 79
-- prověřeno do hloubky (RugCheck): 8
-- **prošlo a odesláno: 0**
+- kandidátů v rozsahu zdrojů: 82
+- prověřeno do hloubky (RugCheck): 6
+- **prošlo a odesláno: 1**
+  - $GIANTH `FirAcpq5HqCY9YQd4PnrWwi3TH4qHZHjC2HfoWV7pump`
 
 Vyřazeno:
 
-- MC mimo rozsah: 44
-- starší 2 h: 21
-- už posláno: 5
-- není z pump.fun: 4
-- RugCheck danger: 2
+- MC mimo rozsah: 41
+- starší 2 h: 22
+- mladší 10 min: 7
+- už posláno: 4
 - top10 > 25 %: 2
 - neznamé stáří: 1
+- boti/wash: 1
+- není z pump.fun: 1
+- RugCheck danger: 1
+- kopie většího tokenu: 1

@@ -1,17 +1,15 @@
-# Poslední sken: 25.12.2026 · 00:43
+# Poslední sken: 25.12.2026 · 00:53
 
-- kandidátů v rozsahu zdrojů: 91
-- prověřeno do hloubky (RugCheck): 7
-- **prošlo a odesláno: 1**
-  - $HOE `AVEvRLhPZPh9o8npoKGbtPrpBsW8EA4cogh6TCuppump`
+- kandidátů v rozsahu zdrojů: 90
+- prověřeno do hloubky (RugCheck): 3
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 56
-- starší 2 h: 19
-- už posláno: 4
-- není z pump.fun: 4
+- MC mimo rozsah: 53
+- starší 2 h: 17
+- mladší 10 min: 7
+- už posláno: 5
 - boti/wash: 3
-- mladší 10 min: 2
-- nafouknutí holdeři: 1
-- RugCheck danger: 1
+- není z pump.fun: 3
+- prudce padá: 2

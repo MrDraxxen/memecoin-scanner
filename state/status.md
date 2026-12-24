@@ -1,18 +1,15 @@
-# Poslední sken: 24.12.2026 · 17:38
+# Poslední sken: 24.12.2026 · 17:48
 
-- kandidátů v rozsahu zdrojů: 79
+- kandidátů v rozsahu zdrojů: 86
 - prověřeno do hloubky (RugCheck): 9
-- **prošlo a odesláno: 2**
-  - $DENIS `9waxLsdN1aZAxHPdkY2cw25KPNR3qWWSvdsw4G16pump`
-  - $VTC `6vwVz5KAsyj4Ce5veKbzQ6Y5gEgULZb2VV7TNNPRETCH`
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 37
-- starší 2 h: 19
-- už posláno: 6
-- není z pump.fun: 6
+- MC mimo rozsah: 44
+- starší 2 h: 18
+- už posláno: 8
+- není z pump.fun: 8
 - mladší 10 min: 5
 - boti/wash: 2
-- málo obchodů: 1
 - top10 > 25 %: 1

@@ -1,17 +1,17 @@
-# Poslední sken: 24.12.2026 · 13:12
+# Poslední sken: 24.12.2026 · 13:22
 
-- kandidátů v rozsahu zdrojů: 76
-- prověřeno do hloubky (RugCheck): 8
-- **prošlo a odesláno: 1**
-  - $CEPE `HfEnoL77umMzTEJkJCCCtmzHWSP6Dg49bRrv7Mx7pump`
+- kandidátů v rozsahu zdrojů: 70
+- prověřeno do hloubky (RugCheck): 6
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
 - MC mimo rozsah: 39
-- starší 2 h: 17
+- starší 2 h: 15
 - už posláno: 6
-- mladší 10 min: 6
-- není z pump.fun: 3
+- boti/wash: 2
+- mladší 10 min: 2
+- není z pump.fun: 2
 - top10 > 25 %: 2
 - RugCheck danger: 1
 - kopie většího tokenu: 1

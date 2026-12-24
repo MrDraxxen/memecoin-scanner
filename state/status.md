@@ -1,20 +1,20 @@
-# Poslední sken: 24.12.2026 · 18:51
+# Poslední sken: 24.12.2026 · 19:01
 
-- kandidátů v rozsahu zdrojů: 88
-- prověřeno do hloubky (RugCheck): 8
-- **prošlo a odesláno: 2**
-  - $RIFFLE `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
-  - $SWARM `BRz468AQqLgmK8q6XcgUWG9cfh8xTb3zfS6DcyRspump`
+- kandidátů v rozsahu zdrojů: 96
+- prověřeno do hloubky (RugCheck): 10
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 42
-- starší 2 h: 21
+- MC mimo rozsah: 50
+- starší 2 h: 18
+- už posláno: 7
 - mladší 10 min: 7
-- už posláno: 5
 - není z pump.fun: 4
-- boti/wash: 3
+- boti/wash: 2
+- nafouknutí holdeři: 2
+- top10 > 25 %: 2
 - prudce padá: 1
 - málo obchodů: 1
-- nafouknutí holdeři: 1
 - insideři: 1
+- kopie většího tokenu: 1

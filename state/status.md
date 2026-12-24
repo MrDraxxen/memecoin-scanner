@@ -1,19 +1,17 @@
-# Poslední sken: 24.12.2026 · 22:13
+# Poslední sken: 24.12.2026 · 22:23
 
-- kandidátů v rozsahu zdrojů: 101
-- prověřeno do hloubky (RugCheck): 10
-- **prošlo a odesláno: 1**
-  - $if `HJXYwHKmxE3yVMVUwRTpKj8bSAewPRd6TR5a9Leopump`
+- kandidátů v rozsahu zdrojů: 100
+- prověřeno do hloubky (RugCheck): 11
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
 - MC mimo rozsah: 56
-- starší 2 h: 20
-- není z pump.fun: 7
+- starší 2 h: 23
+- není z pump.fun: 9
 - už posláno: 4
-- mladší 10 min: 4
-- boti/wash: 4
-- kopie většího tokenu: 2
-- neznamé stáří: 1
-- málo obchodů: 1
-- prudce padá: 1
+- mladší 10 min: 3
+- málo obchodů: 2
+- boti/wash: 1
+- nafouknutí holdeři: 1
+- kopie většího tokenu: 1

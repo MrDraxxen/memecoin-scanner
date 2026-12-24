@@ -1,17 +1,18 @@
-# Poslední sken: 24.12.2026 · 19:34
+# Poslední sken: 24.12.2026 · 19:44
 
-- kandidátů v rozsahu zdrojů: 81
+- kandidátů v rozsahu zdrojů: 85
 - prověřeno do hloubky (RugCheck): 9
-- **prošlo a odesláno: 1**
-  - $SJESUS `EQsQVzKkveVSk261sQfMiq5LuV6Y76RRPW1KFrhgpump`
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 42
-- starší 2 h: 18
-- už posláno: 7
-- není z pump.fun: 5
-- mladší 10 min: 4
-- top10 > 25 %: 2
-- prudce padá: 1
+- MC mimo rozsah: 44
+- starší 2 h: 15
+- už posláno: 8
+- mladší 10 min: 6
+- není z pump.fun: 6
+- prudce padá: 2
+- boti/wash: 1
+- nafouknutí holdeři: 1
+- RugCheck danger: 1
 - kopie většího tokenu: 1

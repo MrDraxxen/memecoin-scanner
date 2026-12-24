@@ -1,18 +1,17 @@
-# Poslední sken: 24.12.2026 · 08:32
+# Poslední sken: 24.12.2026 · 08:35
 
-- kandidátů v rozsahu zdrojů: 96
-- prověřeno do hloubky (RugCheck): 15
-- **prošlo a odesláno: 0**
+- kandidátů v rozsahu zdrojů: 94
+- prověřeno do hloubky (RugCheck): 13
+- **prošlo a odesláno: 1**
+  - $KEKIUS `3NB4NWyVC3zDyQzGmDeBWnwY4hZ9vLH6eUwcy3urpump`
 
 Vyřazeno:
 
-- MC mimo rozsah: 43
+- MC mimo rozsah: 46
 - starší 2 h: 23
 - není z pump.fun: 11
-- mladší 10 min: 6
 - už posláno: 5
-- boti/wash: 2
-- nafouknutí holdeři: 2
-- top10 > 25 %: 2
-- málo obchodů: 1
+- mladší 10 min: 5
+- boti/wash: 1
 - prudce padá: 1
+- top10 > 25 %: 1

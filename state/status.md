@@ -1,16 +1,15 @@
-# Poslední sken: 25.12.2026 · 13:16
+# Poslední sken: 25.12.2026 · 13:26
 
-- kandidátů v rozsahu zdrojů: 82
-- prověřeno do hloubky (RugCheck): 11
-- **prošlo a odesláno: 1**
-  - $ZECFUN `79aL4AUbvM11CQiiwQVChZu4ZMitw1zZ8ndVe1NNpump`
+- kandidátů v rozsahu zdrojů: 79
+- prověřeno do hloubky (RugCheck): 7
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 44
-- starší 2 h: 21
-- není z pump.fun: 8
-- už posláno: 5
-- mladší 10 min: 1
-- RugCheck danger: 1
+- MC mimo rozsah: 41
+- starší 2 h: 23
+- už posláno: 6
+- není z pump.fun: 5
+- mladší 10 min: 2
 - top10 > 25 %: 1
+- RugCheck danger: 1

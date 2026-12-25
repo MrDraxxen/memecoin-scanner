@@ -1,17 +1,18 @@
-# Poslední sken: 25.12.2026 · 05:52
+# Poslední sken: 25.12.2026 · 06:02
 
-- kandidátů v rozsahu zdrojů: 97
-- prověřeno do hloubky (RugCheck): 13
-- **prošlo a odesláno: 0**
+- kandidátů v rozsahu zdrojů: 98
+- prověřeno do hloubky (RugCheck): 14
+- **prošlo a odesláno: 1**
+  - $watercoin `4HJAMVWDxTi7TzJ7ELgpiFoHTk4mNYzsrx9356ippump`
 
 Vyřazeno:
 
-- MC mimo rozsah: 54
-- starší 2 h: 20
+- MC mimo rozsah: 55
+- starší 2 h: 19
 - není z pump.fun: 10
-- mladší 10 min: 5
 - už posláno: 4
-- boti/wash: 1
-- dev drží moc: 1
-- nafouknutí holdeři: 1
-- top10 > 25 %: 1
+- top10 > 25 %: 3
+- boti/wash: 2
+- mladší 10 min: 2
+- prudce padá: 1
+- málo obchodů: 1

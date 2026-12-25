@@ -1,19 +1,17 @@
-# Poslední sken: 25.12.2026 · 22:17
+# Poslední sken: 25.12.2026 · 22:27
 
-- kandidátů v rozsahu zdrojů: 96
-- prověřeno do hloubky (RugCheck): 18
-- **prošlo a odesláno: 1**
-  - $CHIITAN `J7tcVUxi4zEyv2LieJGf95M4redQDbGygkynNsTppump`
+- kandidátů v rozsahu zdrojů: 99
+- prověřeno do hloubky (RugCheck): 9
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 43
-- starší 2 h: 21
-- není z pump.fun: 10
-- mladší 10 min: 8
+- MC mimo rozsah: 54
+- starší 2 h: 19
+- mladší 10 min: 11
 - už posláno: 4
-- RugCheck danger: 4
-- nafouknutí holdeři: 2
-- boti/wash: 1
-- prudce padá: 1
-- insideři: 1
+- není z pump.fun: 4
+- RugCheck danger: 3
+- boti/wash: 2
+- nafouknutí holdeři: 1
+- kopie většího tokenu: 1

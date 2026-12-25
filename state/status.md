@@ -1,17 +1,18 @@
-# Poslední sken: 25.12.2026 · 22:50
+# Poslední sken: 25.12.2026 · 23:00
 
-- kandidátů v rozsahu zdrojů: 90
-- prověřeno do hloubky (RugCheck): 8
-- **prošlo a odesláno: 1**
-  - $ZPAID `5jmqSP5SUfNwGa3yNQ8H8w5zpKdA3TysjNTGJW9pump`
+- kandidátů v rozsahu zdrojů: 83
+- prověřeno do hloubky (RugCheck): 11
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 47
+- MC mimo rozsah: 42
 - starší 2 h: 17
-- mladší 10 min: 11
-- není z pump.fun: 6
-- už posláno: 5
-- málo obchodů: 1
+- není z pump.fun: 8
+- už posláno: 6
+- mladší 10 min: 4
+- boti/wash: 2
 - prudce padá: 1
+- top10 > 25 %: 1
+- RugCheck danger: 1
 - kopie většího tokenu: 1

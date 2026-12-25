@@ -1,19 +1,17 @@
-# Poslední sken: 25.12.2026 · 02:07
+# Poslední sken: 25.12.2026 · 02:17
 
-- kandidátů v rozsahu zdrojů: 96
-- prověřeno do hloubky (RugCheck): 7
-- **prošlo a odesláno: 1**
-  - $birds `8V4hJGgc2Zu4NBGeiM53bv74xL6cP3suM7N2UNHUpump`
+- kandidátů v rozsahu zdrojů: 97
+- prověřeno do hloubky (RugCheck): 13
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 49
-- starší 2 h: 23
-- mladší 10 min: 9
+- MC mimo rozsah: 47
+- starší 2 h: 19
+- není z pump.fun: 11
+- mladší 10 min: 7
+- boti/wash: 5
 - už posláno: 4
-- není z pump.fun: 4
-- neznamé stáří: 2
-- boti/wash: 1
-- prudce padá: 1
+- prudce padá: 2
+- RugCheck danger: 1
 - bundle > 10 %: 1
-- kopie většího tokenu: 1

@@ -1,20 +1,17 @@
-# Poslední sken: 25.12.2026 · 12:23
+# Poslední sken: 25.12.2026 · 12:33
 
-- kandidátů v rozsahu zdrojů: 80
-- prověřeno do hloubky (RugCheck): 13
-- **prošlo a odesláno: 1**
-  - $ZBOND `AeUtyij6nnZm3yRd2FZaWWkhYJ48Br1aZfKDKDxwpump`
+- kandidátů v rozsahu zdrojů: 82
+- prověřeno do hloubky (RugCheck): 10
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 40
-- starší 2 h: 20
-- není z pump.fun: 7
-- už posláno: 4
-- RugCheck danger: 2
-- boti/wash: 1
-- mladší 10 min: 1
-- prudce padá: 1
+- MC mimo rozsah: 41
+- starší 2 h: 22
+- už posláno: 5
+- mladší 10 min: 4
+- není z pump.fun: 4
+- top10 > 25 %: 3
 - insideři: 1
-- top10 > 25 %: 1
+- RugCheck danger: 1
 - kopie většího tokenu: 1

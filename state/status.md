@@ -1,18 +1,17 @@
-# Poslední sken: 26.12.2026 · 19:34
+# Poslední sken: 26.12.2026 · 19:44
 
-- kandidátů v rozsahu zdrojů: 84
-- prověřeno do hloubky (RugCheck): 14
-- **prošlo a odesláno: 0**
+- kandidátů v rozsahu zdrojů: 89
+- prověřeno do hloubky (RugCheck): 13
+- **prošlo a odesláno: 1**
+  - $FERUS `E8QzsxUeVsECNSMes6nMJDvJhq45utHD6xvSCw8gpump`
 
 Vyřazeno:
 
-- MC mimo rozsah: 40
-- starší 2 h: 23
+- MC mimo rozsah: 43
+- starší 2 h: 24
+- mladší 10 min: 6
 - není z pump.fun: 5
-- už posláno: 4
-- mladší 10 min: 3
-- insideři: 3
+- už posláno: 3
 - RugCheck danger: 3
-- top10 > 25 %: 1
-- nafouknutí holdeři: 1
-- kopie většího tokenu: 1
+- nafouknutí holdeři: 2
+- top10 > 25 %: 2

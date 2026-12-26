@@ -1,22 +1,17 @@
-# Poslední sken: 26.12.2026 · 23:27
+# Poslední sken: 26.12.2026 · 23:30
 
-- kandidátů v rozsahu zdrojů: 97
-- prověřeno do hloubky (RugCheck): 8
-- **prošlo a odesláno: 1**
-  - $sugarinu `2Rh5t6j53iHTxvfJqLBBuSqbGYqJHobtRXztYcDrpump`
+- kandidátů v rozsahu zdrojů: 86
+- prověřeno do hloubky (RugCheck): 4
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 38
-- starší 2 h: 35
-- mladší 10 min: 7
-- už posláno: 6
+- MC mimo rozsah: 42
+- starší 2 h: 27
+- už posláno: 7
+- prudce padá: 3
+- mladší 10 min: 2
 - není z pump.fun: 2
-- prudce padá: 1
-- boti/wash: 1
 - málo obchodů: 1
-- nafouknutí holdeři: 1
-- bundle > 10 %: 1
 - top10 > 25 %: 1
-- insideři: 1
 - kopie většího tokenu: 1

@@ -1,19 +1,21 @@
-# Poslední sken: 26.12.2026 · 23:40
+# Poslední sken: 26.12.2026 · 23:50
 
-- kandidátů v rozsahu zdrojů: 99
-- prověřeno do hloubky (RugCheck): 8
-- **prošlo a odesláno: 1**
-  - $BURNONE `ApVvHtNS3vCJzKH87a1uGuKPaQ5nyqtvK3SysTZepump`
+- kandidátů v rozsahu zdrojů: 93
+- prověřeno do hloubky (RugCheck): 12
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 42
-- starší 2 h: 36
-- už posláno: 5
-- mladší 10 min: 5
-- není z pump.fun: 5
+- MC mimo rozsah: 38
+- starší 2 h: 29
+- už posláno: 7
+- není z pump.fun: 6
+- boti/wash: 2
+- mladší 10 min: 2
+- top10 > 25 %: 2
+- kopie většího tokenu: 2
 - prudce padá: 1
-- boti/wash: 1
+- neznamé stáří: 1
 - málo obchodů: 1
 - insideři: 1
-- kopie většího tokenu: 1
+- nafouknutí holdeři: 1

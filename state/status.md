@@ -1,21 +1,19 @@
-# Poslední sken: 26.12.2026 · 16:55
+# Poslední sken: 26.12.2026 · 17:05
 
-- kandidátů v rozsahu zdrojů: 103
-- prověřeno do hloubky (RugCheck): 20
-- **prošlo a odesláno: 2**
-  - $MAGICCAT `ALnb7Xmg9LkiGTwAciS2zA5BNkJ8GrJop1tffgTApump`
-  - $SEX `4eDi7sD9dP4bpfihdM8zf8BcW6r3cFaruZaJwDfKpump`
+- kandidátů v rozsahu zdrojů: 89
+- prověřeno do hloubky (RugCheck): 11
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 43
-- starší 2 h: 18
-- mladší 10 min: 13
-- není z pump.fun: 13
-- už posláno: 4
-- boti/wash: 3
-- top10 > 25 %: 3
+- MC mimo rozsah: 41
+- starší 2 h: 19
+- mladší 10 min: 11
+- není z pump.fun: 6
+- už posláno: 3
+- boti/wash: 2
+- nafouknutí holdeři: 2
+- kopie většího tokenu: 2
 - prudce padá: 1
 - málo obchodů: 1
-- nafouknutí holdeři: 1
-- kopie většího tokenu: 1
+- top10 > 25 %: 1

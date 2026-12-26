@@ -1,20 +1,17 @@
-# Poslední sken: 26.12.2026 · 01:19
+# Poslední sken: 26.12.2026 · 01:29
 
-- kandidátů v rozsahu zdrojů: 92
-- prověřeno do hloubky (RugCheck): 11
-- **prošlo a odesláno: 0**
+- kandidátů v rozsahu zdrojů: 90
+- prověřeno do hloubky (RugCheck): 7
+- **prošlo a odesláno: 1**
+  - $PEPE++ `G8GPqV87VZBTTSueNFujM9BKcHUPr1zPJbjpTuUhpump`
 
 Vyřazeno:
 
-- MC mimo rozsah: 43
+- MC mimo rozsah: 48
 - starší 2 h: 24
-- mladší 10 min: 5
-- už posláno: 5
-- není z pump.fun: 4
-- boti/wash: 2
-- málo obchodů: 2
-- nafouknutí holdeři: 2
-- kopie většího tokenu: 2
-- insideři: 1
-- RugCheck danger: 1
-- bundle > 10 %: 1
+- není z pump.fun: 5
+- už posláno: 4
+- boti/wash: 4
+- prudce padá: 2
+- málo obchodů: 1
+- kopie většího tokenu: 1

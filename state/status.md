@@ -1,17 +1,18 @@
-# Poslední sken: 26.12.2026 · 22:03
+# Poslední sken: 26.12.2026 · 22:13
 
-- kandidátů v rozsahu zdrojů: 107
-- prověřeno do hloubky (RugCheck): 3
-- **prošlo a odesláno: 1**
-  - $Happyfeet `HhAzD3aDCJMjmtHmfFrtjxkj3dT2JBYDjNwnfyz8pump`
+- kandidátů v rozsahu zdrojů: 102
+- prověřeno do hloubky (RugCheck): 6
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 60
-- starší 2 h: 27
-- mladší 10 min: 8
-- boti/wash: 4
-- už posláno: 3
-- není z pump.fun: 2
+- MC mimo rozsah: 54
+- starší 2 h: 31
+- už posláno: 4
+- není z pump.fun: 4
+- boti/wash: 3
+- mladší 10 min: 2
 - málo obchodů: 1
 - prudce padá: 1
+- insideři: 1
+- RugCheck danger: 1

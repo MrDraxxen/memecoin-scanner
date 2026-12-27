@@ -1,17 +1,15 @@
-# Poslední sken: 27.12.2026 · 22:50
+# Poslední sken: 27.12.2026 · 23:00
 
-- kandidátů v rozsahu zdrojů: 85
-- prověřeno do hloubky (RugCheck): 9
-- **prošlo a odesláno: 1**
-  - $FABU `GqvanALKQwGUZQ5CFvsSaf7ny4q65bFNZ7r8qRM1pump`
+- kandidátů v rozsahu zdrojů: 94
+- prověřeno do hloubky (RugCheck): 8
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 51
-- starší 2 h: 20
-- není z pump.fun: 6
-- boti/wash: 2
-- mladší 10 min: 2
-- už posláno: 1
-- nafouknutí holdeři: 1
-- top10 > 25 %: 1
+- MC mimo rozsah: 53
+- starší 2 h: 21
+- mladší 10 min: 8
+- není z pump.fun: 8
+- už posláno: 2
+- boti/wash: 1
+- málo obchodů: 1

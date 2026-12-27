@@ -1,18 +1,17 @@
-# Poslední sken: 27.12.2026 · 21:57
+# Poslední sken: 27.12.2026 · 22:07
 
 - kandidátů v rozsahu zdrojů: 106
-- prověřeno do hloubky (RugCheck): 16
-- **prošlo a odesláno: 1**
-  - $NUKE `A2LXTyRDX8moyT8MmDondp7gpSLSFpUw9bUNSCE8QF9r`
+- prověřeno do hloubky (RugCheck): 15
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 52
-- starší 2 h: 22
-- není z pump.fun: 14
-- mladší 10 min: 8
-- boti/wash: 3
+- MC mimo rozsah: 59
+- starší 2 h: 20
+- není z pump.fun: 10
+- mladší 10 min: 6
+- boti/wash: 4
 - už posláno: 2
-- prudce padá: 2
-- málo obchodů: 1
-- top10 > 25 %: 1
+- nafouknutí holdeři: 2
+- kopie většího tokenu: 2
+- RugCheck danger: 1

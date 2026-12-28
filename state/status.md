@@ -1,19 +1,18 @@
-# Poslední sken: 28.12.2026 · 16:11
+# Poslední sken: 28.12.2026 · 16:21
 
-- kandidátů v rozsahu zdrojů: 93
-- prověřeno do hloubky (RugCheck): 13
-- **prošlo a odesláno: 1**
-  - $HOPE `CbDBSxjzxeXBLAD7y4j8pz2HdQZkrmpKKAKow7Chpump`
+- kandidátů v rozsahu zdrojů: 91
+- prověřeno do hloubky (RugCheck): 9
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 51
-- starší 2 h: 15
-- mladší 10 min: 9
-- není z pump.fun: 8
-- už posláno: 3
-- nafouknutí holdeři: 2
-- neznamé stáří: 1
-- málo obchodů: 1
+- MC mimo rozsah: 50
+- starší 2 h: 18
+- mladší 10 min: 7
+- není z pump.fun: 6
+- už posláno: 4
+- boti/wash: 2
+- prudce padá: 1
 - insideři: 1
 - top10 > 25 %: 1
+- kopie většího tokenu: 1

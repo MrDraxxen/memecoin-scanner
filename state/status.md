@@ -1,20 +1,16 @@
-# Poslední sken: 29.12.2026 · 14:58
+# Poslední sken: 29.12.2026 · 15:08
 
-- kandidátů v rozsahu zdrojů: 89
-- prověřeno do hloubky (RugCheck): 15
-- **prošlo a odesláno: 1**
-  - $RIVALS `Djj3jKvb6aGMPLGrgtN6t3cnuiXhFXBSnWDRBZ1qrD93`
+- kandidátů v rozsahu zdrojů: 81
+- prověřeno do hloubky (RugCheck): 12
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 32
+- MC mimo rozsah: 35
 - starší 2 h: 25
 - není z pump.fun: 10
-- mladší 10 min: 7
-- už posláno: 4
-- neznamé stáří: 3
-- boti/wash: 2
-- RugCheck danger: 2
-- prudce padá: 1
+- už posláno: 5
+- mladší 10 min: 3
+- boti/wash: 1
 - insideři: 1
-- bundle > 10 %: 1
+- nafouknutí holdeři: 1

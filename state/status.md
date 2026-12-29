@@ -1,19 +1,18 @@
-# Poslední sken: 29.12.2026 · 01:12
+# Poslední sken: 29.12.2026 · 01:22
 
-- kandidátů v rozsahu zdrojů: 97
+- kandidátů v rozsahu zdrojů: 95
 - prověřeno do hloubky (RugCheck): 9
-- **prošlo a odesláno: 1**
-  - $MMTerminal `9nu476w6Dt6fnxqMUpAT3kPE41QcKSR5gZiie77Zpump`
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 55
-- starší 2 h: 19
+- MC mimo rozsah: 52
+- starší 2 h: 18
 - už posláno: 6
+- mladší 10 min: 5
 - není z pump.fun: 5
-- mladší 10 min: 4
-- boti/wash: 2
+- boti/wash: 3
+- nafouknutí holdeři: 2
 - kopie většího tokenu: 2
 - prudce padá: 1
 - neznamé stáří: 1
-- top10 > 25 %: 1

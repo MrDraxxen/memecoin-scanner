@@ -1,18 +1,19 @@
-# Poslední sken: 29.12.2026 · 14:18
+# Poslední sken: 29.12.2026 · 14:28
 
-- kandidátů v rozsahu zdrojů: 85
-- prověřeno do hloubky (RugCheck): 16
-- **prošlo a odesláno: 1**
-  - $Minedex `GCVRHNt7Hj8EPTfC8aQ9cRXLnbmgnHodNRT6gQn5pump`
+- kandidátů v rozsahu zdrojů: 82
+- prověřeno do hloubky (RugCheck): 10
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 35
-- starší 2 h: 21
-- není z pump.fun: 12
-- mladší 10 min: 7
+- MC mimo rozsah: 33
+- starší 2 h: 28
+- není z pump.fun: 7
 - už posláno: 4
-- boti/wash: 2
-- nafouknutí holdeři: 1
+- mladší 10 min: 4
+- boti/wash: 1
+- prudce padá: 1
+- málo obchodů: 1
 - bundle > 10 %: 1
-- RugCheck danger: 1
+- insideři: 1
+- kopie většího tokenu: 1

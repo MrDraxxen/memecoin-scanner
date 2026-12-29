@@ -1,19 +1,16 @@
-# Poslední sken: 29.12.2026 · 02:15
+# Poslední sken: 29.12.2026 · 02:25
 
-- kandidátů v rozsahu zdrojů: 97
-- prověřeno do hloubky (RugCheck): 11
-- **prošlo a odesláno: 1**
-  - $Consol `B8JAJWuRMwjuFRiVY4EL517ZgiDwH2kXaiGoagFPpump`
+- kandidátů v rozsahu zdrojů: 95
+- prověřeno do hloubky (RugCheck): 9
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 57
+- MC mimo rozsah: 56
 - starší 2 h: 18
 - není z pump.fun: 7
-- už posláno: 5
-- mladší 10 min: 4
-- boti/wash: 1
+- už posláno: 6
+- mladší 10 min: 5
 - neznamé stáří: 1
-- insideři: 1
 - bundle > 10 %: 1
-- nafouknutí holdeři: 1
+- kopie většího tokenu: 1

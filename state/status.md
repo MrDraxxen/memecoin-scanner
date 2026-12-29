@@ -1,19 +1,16 @@
-# Poslední sken: 29.12.2026 · 22:55
+# Poslední sken: 29.12.2026 · 23:05
 
-- kandidátů v rozsahu zdrojů: 87
-- prověřeno do hloubky (RugCheck): 8
-- **prošlo a odesláno: 1**
-  - $LuckyCoin `AV3JeMtJmcXozkdiRqEo4QSdrnXAY3LqKRqzfxr2pump`
+- kandidátů v rozsahu zdrojů: 85
+- prověřeno do hloubky (RugCheck): 4
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 51
-- starší 2 h: 17
-- mladší 10 min: 6
-- není z pump.fun: 4
-- už posláno: 3
+- MC mimo rozsah: 50
+- starší 2 h: 15
+- mladší 10 min: 10
+- už posláno: 4
+- není z pump.fun: 3
 - boti/wash: 1
 - prudce padá: 1
 - insideři: 1
-- RugCheck danger: 1
-- kopie většího tokenu: 1

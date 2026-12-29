@@ -1,17 +1,19 @@
-# Poslední sken: 29.12.2026 · 14:38
+# Poslední sken: 29.12.2026 · 14:48
 
-- kandidátů v rozsahu zdrojů: 74
+- kandidátů v rozsahu zdrojů: 76
 - prověřeno do hloubky (RugCheck): 9
 - **prošlo a odesláno: 0**
 
 Vyřazeno:
 
 - MC mimo rozsah: 33
-- starší 2 h: 23
+- starší 2 h: 24
 - není z pump.fun: 7
 - už posláno: 4
-- mladší 10 min: 3
+- boti/wash: 2
 - prudce padá: 1
-- boti/wash: 1
-- nafouknutí holdeři: 1
+- mladší 10 min: 1
+- málo obchodů: 1
+- neznamé stáří: 1
 - insideři: 1
+- RugCheck danger: 1

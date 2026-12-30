@@ -1,21 +1,17 @@
-# Poslední sken: 30.12.2026 · 03:31
+# Poslední sken: 30.12.2026 · 03:35
 
-- kandidátů v rozsahu zdrojů: 98
-- prověřeno do hloubky (RugCheck): 13
+- kandidátů v rozsahu zdrojů: 89
+- prověřeno do hloubky (RugCheck): 14
 - **prošlo a odesláno: 1**
-  - $SLOPLESS `G6PTsJo7EjJysfRkUgwBRpixLRUCSa4QSosPhZ2Apump`
+  - $Thaw `FiR2sj3Y7Bee5Yej5TkDKD5FfYn6kDUBM5sxJy5upump`
 
 Vyřazeno:
 
-- MC mimo rozsah: 51
-- starší 2 h: 20
-- mladší 10 min: 8
-- není z pump.fun: 5
+- MC mimo rozsah: 47
+- starší 2 h: 21
+- není z pump.fun: 9
+- už posláno: 3
 - boti/wash: 3
-- už posláno: 2
 - top10 > 25 %: 2
 - kopie většího tokenu: 2
-- prudce padá: 1
-- nafouknutí holdeři: 1
-- RugCheck danger: 1
-- bundle > 10 %: 1
+- mladší 10 min: 1

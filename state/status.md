@@ -1,15 +1,15 @@
-# Poslední sken: 30.12.2026 · 16:18
+# Poslední sken: 30.12.2026 · 16:28
 
-- kandidátů v rozsahu zdrojů: 104
-- prověřeno do hloubky (RugCheck): 6
-- **prošlo a odesláno: 1**
-  - $IQE `DLQhStV95umDfWV9byJw4wAzQPzR8VD4fbq7MhDLpump`
+- kandidátů v rozsahu zdrojů: 112
+- prověřeno do hloubky (RugCheck): 12
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 60
-- starší 2 h: 32
-- není z pump.fun: 5
-- mladší 10 min: 3
+- MC mimo rozsah: 63
+- starší 2 h: 31
+- není z pump.fun: 10
+- mladší 10 min: 4
 - už posláno: 2
-- prudce padá: 1
+- nafouknutí holdeři: 1
+- top10 > 25 %: 1

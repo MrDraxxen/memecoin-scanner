@@ -1,17 +1,16 @@
-# Poslední sken: 30.12.2026 · 07:27
+# Poslední sken: 30.12.2026 · 07:37
 
-- kandidátů v rozsahu zdrojů: 97
-- prověřeno do hloubky (RugCheck): 11
-- **prošlo a odesláno: 1**
-  - $POOLS `9bQ8c3PftgMfFoRZLzoN12j3jm7HpxVpShLn55dtpump`
+- kandidátů v rozsahu zdrojů: 89
+- prověřeno do hloubky (RugCheck): 7
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
 - MC mimo rozsah: 52
-- starší 2 h: 23
-- není z pump.fun: 7
-- mladší 10 min: 5
-- už posláno: 3
-- RugCheck danger: 3
-- prudce padá: 2
+- starší 2 h: 22
+- není z pump.fun: 6
+- už posláno: 4
+- mladší 10 min: 2
 - boti/wash: 1
+- málo obchodů: 1
+- RugCheck danger: 1

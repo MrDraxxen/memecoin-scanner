@@ -1,17 +1,17 @@
-# Poslední sken: 31.12.2026 · 02:33
+# Poslední sken: 31.12.2026 · 02:44
 
-- kandidátů v rozsahu zdrojů: 84
+- kandidátů v rozsahu zdrojů: 85
 - prověřeno do hloubky (RugCheck): 7
-- **prošlo a odesláno: 0**
+- **prošlo a odesláno: 1**
+  - $FREEAI `E52gm4R5ysCQWLwCHcCgK9EMb2WxdgSKMkqvvfg2pump`
 
 Vyřazeno:
 
-- MC mimo rozsah: 42
-- starší 2 h: 23
-- mladší 10 min: 9
-- top10 > 25 %: 4
+- MC mimo rozsah: 46
+- starší 2 h: 27
+- mladší 10 min: 3
+- není z pump.fun: 3
 - už posláno: 2
-- prudce padá: 1
 - insideři: 1
-- není z pump.fun: 1
+- top10 > 25 %: 1
 - nafouknutí holdeři: 1

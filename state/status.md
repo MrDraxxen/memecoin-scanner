@@ -1,16 +1,17 @@
-# Poslední sken: 31.12.2026 · 14:00
+# Poslední sken: 31.12.2026 · 14:03
 
-- kandidátů v rozsahu zdrojů: 90
-- prověřeno do hloubky (RugCheck): 3
-- **prošlo a odesláno: 0**
+- kandidátů v rozsahu zdrojů: 94
+- prověřeno do hloubky (RugCheck): 7
+- **prošlo a odesláno: 1**
+  - $Outbreak `Db3pBw3NMjVfFp6AvohyUsdj9RHv1vqy5BAVTARbpump`
 
 Vyřazeno:
 
-- MC mimo rozsah: 41
-- starší 2 h: 37
-- mladší 10 min: 3
-- neznamé stáří: 3
+- MC mimo rozsah: 46
+- starší 2 h: 34
+- není z pump.fun: 5
 - už posláno: 3
-- není z pump.fun: 1
-- top10 > 25 %: 1
+- mladší 10 min: 2
+- neznamé stáří: 1
+- boti/wash: 1
 - kopie většího tokenu: 1

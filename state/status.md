@@ -1,17 +1,18 @@
-# Poslední sken: 31.12.2026 · 14:53
+# Poslední sken: 31.12.2026 · 14:57
 
-- kandidátů v rozsahu zdrojů: 112
-- prověřeno do hloubky (RugCheck): 19
+- kandidátů v rozsahu zdrojů: 106
+- prověřeno do hloubky (RugCheck): 18
 - **prošlo a odesláno: 1**
-  - $SOLTUBE `54fi1369ADjygAFZ8isizfSqYGNQxts4mEh6Tm3wpump`
+  - $AIRTIME `B4KRVyNGnQbnLqphChwqh9KUhuVEGz71VHWRGwWHpump`
 
 Vyřazeno:
 
-- MC mimo rozsah: 47
-- starší 2 h: 37
-- není z pump.fun: 14
-- mladší 10 min: 7
-- už posláno: 2
+- MC mimo rozsah: 46
+- starší 2 h: 30
+- není z pump.fun: 13
+- mladší 10 min: 8
+- už posláno: 3
 - nafouknutí holdeři: 2
+- málo obchodů: 1
 - top10 > 25 %: 1
 - kopie většího tokenu: 1

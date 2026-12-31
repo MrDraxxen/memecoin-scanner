@@ -1,17 +1,17 @@
-# Poslední sken: 31.12.2026 · 10:28
+# Poslední sken: 31.12.2026 · 10:30
 
-- kandidátů v rozsahu zdrojů: 93
-- prověřeno do hloubky (RugCheck): 7
-- **prošlo a odesláno: 0**
+- kandidátů v rozsahu zdrojů: 81
+- prověřeno do hloubky (RugCheck): 4
+- **prošlo a odesláno: 1**
+  - $ETC `GHDjYDamm41Y82rfb9yzsrVCWLm3Yo8AprnRQvGWpump`
 
 Vyřazeno:
 
-- MC mimo rozsah: 51
+- MC mimo rozsah: 46
 - starší 2 h: 23
-- mladší 10 min: 5
-- není z pump.fun: 5
-- prudce padá: 3
 - už posláno: 3
-- boti/wash: 1
-- top10 > 25 %: 1
+- prudce padá: 2
+- mladší 10 min: 2
+- top10 > 25 %: 2
+- neznamé stáří: 1
 - nafouknutí holdeři: 1

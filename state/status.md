@@ -1,19 +1,18 @@
-# Poslední sken: 31.12.2026 · 15:07
+# Poslední sken: 31.12.2026 · 15:17
 
-- kandidátů v rozsahu zdrojů: 94
-- prověřeno do hloubky (RugCheck): 16
+- kandidátů v rozsahu zdrojů: 99
+- prověřeno do hloubky (RugCheck): 15
 - **prošlo a odesláno: 1**
-  - $5 `Gowohmcwkj6NxeNvabWfT49eN7iPRtsbz6i8JvNBpump`
+  - $Lumos `4fapQcJfinGf5ScBYpL12CPR7znPZ4ZpAQVF5Bbvpump`
 
 Vyřazeno:
 
-- MC mimo rozsah: 42
-- starší 2 h: 25
+- MC mimo rozsah: 44
+- starší 2 h: 28
 - není z pump.fun: 10
-- mladší 10 min: 6
+- mladší 10 min: 8
 - už posláno: 3
-- boti/wash: 2
-- nafouknutí holdeři: 2
+- kopie většího tokenu: 2
+- prudce padá: 1
 - insideři: 1
-- top10 > 25 %: 1
-- kopie většího tokenu: 1
+- nafouknutí holdeři: 1

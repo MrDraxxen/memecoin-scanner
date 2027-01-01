@@ -1,16 +1,17 @@
-# Poslední sken: 01.01.2027 · 23:25
+# Poslední sken: 01.01.2027 · 23:35
 
 - kandidátů v rozsahu zdrojů: 88
-- prověřeno do hloubky (RugCheck): 4
-- **prošlo a odesláno: 0**
+- prověřeno do hloubky (RugCheck): 7
+- **prošlo a odesláno: 1**
+  - $CLAUDETERM `2a3h56nrvmazsszXV94mooazRw8kkcDpAuxwMFzSpump`
 
 Vyřazeno:
 
-- MC mimo rozsah: 53
+- MC mimo rozsah: 50
 - starší 2 h: 24
 - už posláno: 5
-- top10 > 25 %: 2
-- mladší 10 min: 1
+- top10 > 25 %: 3
+- nafouknutí holdeři: 2
 - neznamé stáří: 1
-- insideři: 1
-- nafouknutí holdeři: 1
+- mladší 10 min: 1
+- RugCheck danger: 1

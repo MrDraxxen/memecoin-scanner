@@ -1,16 +1,19 @@
-# Poslední sken: 01.01.2027 · 23:58
+# Poslední sken: 02.01.2027 · 00:08
 
-- kandidátů v rozsahu zdrojů: 93
+- kandidátů v rozsahu zdrojů: 97
 - prověřeno do hloubky (RugCheck): 5
-- **prošlo a odesláno: 1**
-  - $WALL `EMcyXmcmSSgp1W5dCtSQbHxRinA6Sr4govbmKWYFpump`
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 52
-- starší 2 h: 26
-- už posláno: 6
-- mladší 10 min: 3
-- nafouknutí holdeři: 3
+- MC mimo rozsah: 54
+- starší 2 h: 25
+- už posláno: 7
+- mladší 10 min: 4
+- prudce padá: 1
 - neznamé stáří: 1
+- insideři: 1
+- není z pump.fun: 1
+- nafouknutí holdeři: 1
 - top10 > 25 %: 1
+- kopie většího tokenu: 1

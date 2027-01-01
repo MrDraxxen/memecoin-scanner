@@ -1,19 +1,18 @@
-# Poslední sken: 01.01.2027 · 13:53
+# Poslední sken: 01.01.2027 · 13:56
 
-- kandidátů v rozsahu zdrojů: 105
-- prověřeno do hloubky (RugCheck): 13
-- **prošlo a odesláno: 0**
+- kandidátů v rozsahu zdrojů: 106
+- prověřeno do hloubky (RugCheck): 17
+- **prošlo a odesláno: 1**
+  - $xQc `57MQ1E3GQNiLVkCxbws6ziQESrnhozpCf7JzpPBHpump`
 
 Vyřazeno:
 
-- MC mimo rozsah: 59
-- starší 2 h: 20
-- není z pump.fun: 8
+- MC mimo rozsah: 56
+- starší 2 h: 22
+- není z pump.fun: 10
+- mladší 10 min: 6
 - už posláno: 5
-- mladší 10 min: 5
-- málo obchodů: 2
 - nafouknutí holdeři: 2
-- prudce padá: 1
+- kopie většího tokenu: 2
 - RugCheck danger: 1
 - top10 > 25 %: 1
-- kopie většího tokenu: 1

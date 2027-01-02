@@ -1,17 +1,19 @@
-# Poslední sken: 02.01.2027 · 17:38
+# Poslední sken: 02.01.2027 · 17:48
 
-- kandidátů v rozsahu zdrojů: 83
-- prověřeno do hloubky (RugCheck): 7
-- **prošlo a odesláno: 1**
-  - $XArcade `5PbGgDZcv9ym5haEc84XL94t2UwqsXtaqzfJXFtvpump`
+- kandidátů v rozsahu zdrojů: 102
+- prověřeno do hloubky (RugCheck): 12
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 38
-- starší 2 h: 29
-- už posláno: 4
-- není z pump.fun: 4
+- MC mimo rozsah: 45
+- starší 2 h: 28
+- není z pump.fun: 7
+- už posláno: 6
+- mladší 10 min: 5
 - boti/wash: 3
-- mladší 10 min: 2
-- top10 > 25 %: 1
+- neznamé stáří: 3
+- top10 > 25 %: 2
+- insideři: 1
 - nafouknutí holdeři: 1
+- kopie většího tokenu: 1

@@ -1,20 +1,16 @@
-# Poslední sken: 02.01.2027 · 08:05
+# Poslední sken: 02.01.2027 · 08:15
 
-- kandidátů v rozsahu zdrojů: 104
-- prověřeno do hloubky (RugCheck): 16
-- **prošlo a odesláno: 1**
-  - $OUTCOME `4nBB12D5sy9p4ATwHtCu5hb4bkWcArv7RcAbafP8pump`
+- kandidátů v rozsahu zdrojů: 102
+- prověřeno do hloubky (RugCheck): 9
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 47
-- starší 2 h: 28
-- není z pump.fun: 12
-- už posláno: 5
-- mladší 10 min: 4
-- boti/wash: 2
-- málo obchodů: 1
-- neznamé stáří: 1
-- RugCheck danger: 1
+- MC mimo rozsah: 52
+- starší 2 h: 26
+- není z pump.fun: 7
+- už posláno: 6
+- mladší 10 min: 6
+- boti/wash: 3
 - top10 > 25 %: 1
-- kopie většího tokenu: 1
+- RugCheck danger: 1

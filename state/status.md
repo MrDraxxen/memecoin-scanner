@@ -1,18 +1,17 @@
-# Poslední sken: 02.01.2027 · 14:06
+# Poslední sken: 02.01.2027 · 14:16
 
-- kandidátů v rozsahu zdrojů: 97
-- prověřeno do hloubky (RugCheck): 8
-- **prošlo a odesláno: 1**
-  - $AGENTEXE `8aVqsvd5aV7WAtpZLZ5mcLJpa97PfvWFHmA1JWSpEXMZ`
+- kandidátů v rozsahu zdrojů: 95
+- prověřeno do hloubky (RugCheck): 6
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 43
-- starší 2 h: 31
+- MC mimo rozsah: 45
+- starší 2 h: 28
+- mladší 10 min: 7
 - už posláno: 5
-- mladší 10 min: 5
-- není z pump.fun: 5
-- boti/wash: 4
+- není z pump.fun: 4
+- boti/wash: 2
+- top10 > 25 %: 2
+- málo obchodů: 1
 - neznamé stáří: 1
-- nafouknutí holdeři: 1
-- top10 > 25 %: 1

@@ -1,21 +1,16 @@
-# Poslední sken: 02.01.2027 · 02:37
+# Poslední sken: 02.01.2027 · 02:47
 
-- kandidátů v rozsahu zdrojů: 100
-- prověřeno do hloubky (RugCheck): 9
-- **prošlo a odesláno: 1**
-  - $CLUSTER `EqGYqn3i7xS1QhaTx5fXWf1cePMW8xu2ZnJgMfEDpump`
+- kandidátů v rozsahu zdrojů: 99
+- prověřeno do hloubky (RugCheck): 11
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 54
-- starší 2 h: 23
+- MC mimo rozsah: 53
+- starší 2 h: 25
+- není z pump.fun: 8
 - už posláno: 5
-- mladší 10 min: 5
-- není z pump.fun: 5
-- málo obchodů: 1
-- neznamé stáří: 1
+- mladší 10 min: 4
+- nafouknutí holdeři: 2
 - prudce padá: 1
-- boti/wash: 1
-- insideři: 1
-- nafouknutí holdeři: 1
 - RugCheck danger: 1

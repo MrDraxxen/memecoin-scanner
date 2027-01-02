@@ -1,16 +1,16 @@
-# Poslední sken: 02.01.2027 · 05:36
+# Poslední sken: 02.01.2027 · 05:46
 
-- kandidátů v rozsahu zdrojů: 98
-- prověřeno do hloubky (RugCheck): 11
+- kandidátů v rozsahu zdrojů: 108
+- prověřeno do hloubky (RugCheck): 17
 - **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 52
+- MC mimo rozsah: 53
 - starší 2 h: 26
-- není z pump.fun: 9
+- není z pump.fun: 13
+- mladší 10 min: 7
 - už posláno: 4
-- mladší 10 min: 4
+- RugCheck danger: 2
+- nafouknutí holdeři: 2
 - prudce padá: 1
-- nafouknutí holdeři: 1
-- RugCheck danger: 1

@@ -1,19 +1,20 @@
-# Poslední sken: 02.01.2027 · 11:07
+# Poslední sken: 02.01.2027 · 11:17
 
-- kandidátů v rozsahu zdrojů: 93
-- prověřeno do hloubky (RugCheck): 7
+- kandidátů v rozsahu zdrojů: 87
+- prověřeno do hloubky (RugCheck): 8
 - **prošlo a odesláno: 1**
-  - $SliTaz `2JgM3ZW2S5RBWHviek5HmUjWJXepE7BgPdaEVPxdpump`
+  - $MONSTEAD `4hGFGaZoyJ9od88yvFg8UDSMYimbiVKqNnoSfR7zpump`
 
 Vyřazeno:
 
-- MC mimo rozsah: 42
-- starší 2 h: 28
-- už posláno: 5
-- mladší 10 min: 5
-- není z pump.fun: 4
-- boti/wash: 3
-- neznamé stáří: 2
+- MC mimo rozsah: 39
+- starší 2 h: 24
+- už posláno: 6
+- není z pump.fun: 5
+- mladší 10 min: 4
+- neznamé stáří: 3
 - prudce padá: 1
+- boti/wash: 1
+- málo obchodů: 1
 - top10 > 25 %: 1
-- bundle > 10 %: 1
+- nafouknutí holdeři: 1

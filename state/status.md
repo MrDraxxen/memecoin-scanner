@@ -1,15 +1,16 @@
-# Poslední sken: 02.01.2027 · 05:59
+# Poslední sken: 02.01.2027 · 06:09
 
-- kandidátů v rozsahu zdrojů: 102
-- prověřeno do hloubky (RugCheck): 12
-- **prošlo a odesláno: 1**
-  - $BOOKIE `Cdhp1sSpGbEkniLL5NHteXPxppSMj6VK8MS8rKZMbook`
+- kandidátů v rozsahu zdrojů: 101
+- prověřeno do hloubky (RugCheck): 11
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 51
-- starší 2 h: 27
-- není z pump.fun: 8
-- mladší 10 min: 7
-- už posláno: 5
-- nafouknutí holdeři: 3
+- MC mimo rozsah: 48
+- starší 2 h: 31
+- není z pump.fun: 7
+- už posláno: 6
+- mladší 10 min: 4
+- nafouknutí holdeři: 2
+- top10 > 25 %: 2
+- prudce padá: 1

@@ -1,17 +1,17 @@
-# Poslední sken: 02.01.2027 · 14:26
+# Poslední sken: 02.01.2027 · 14:36
 
-- kandidátů v rozsahu zdrojů: 96
-- prověřeno do hloubky (RugCheck): 9
-- **prošlo a odesláno: 1**
-  - $Grokime `CPgzZ479jJHmrmpxW1NxWmPE5iDRMa3SBhq85vN8pump`
+- kandidátů v rozsahu zdrojů: 99
+- prověřeno do hloubky (RugCheck): 12
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 48
-- starší 2 h: 28
+- MC mimo rozsah: 45
+- starší 2 h: 30
+- není z pump.fun: 9
 - už posláno: 5
-- není z pump.fun: 5
-- mladší 10 min: 4
-- boti/wash: 2
-- top10 > 25 %: 2
-- nafouknutí holdeři: 1
+- mladší 10 min: 3
+- neznamé stáří: 3
+- nafouknutí holdeři: 2
+- boti/wash: 1
+- kopie většího tokenu: 1

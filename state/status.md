@@ -1,16 +1,17 @@
-# Poslední sken: 02.01.2027 · 03:29
+# Poslední sken: 02.01.2027 · 03:40
 
-- kandidátů v rozsahu zdrojů: 96
-- prověřeno do hloubky (RugCheck): 8
-- **prošlo a odesláno: 0**
+- kandidátů v rozsahu zdrojů: 93
+- prověřeno do hloubky (RugCheck): 11
+- **prošlo a odesláno: 1**
+  - $TAR `spKkSboogiKfA9Ci82JGjpv37mZVEHxwnufWWQJpump`
 
 Vyřazeno:
 
-- MC mimo rozsah: 57
-- starší 2 h: 23
-- není z pump.fun: 5
-- už posláno: 4
-- mladší 10 min: 3
+- MC mimo rozsah: 53
+- starší 2 h: 24
+- není z pump.fun: 6
+- už posláno: 3
 - insideři: 2
+- kopie většího tokenu: 2
+- mladší 10 min: 1
 - boti/wash: 1
-- velryba: 1

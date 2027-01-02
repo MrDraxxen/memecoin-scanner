@@ -1,14 +1,14 @@
-# Poslední sken: 02.01.2027 · 13:02
+# Poslední sken: 02.01.2027 · 13:12
 
-- kandidátů v rozsahu zdrojů: 82
+- kandidátů v rozsahu zdrojů: 89
 - prověřeno do hloubky (RugCheck): 7
 - **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 37
-- starší 2 h: 28
+- MC mimo rozsah: 41
+- starší 2 h: 27
+- mladší 10 min: 7
 - není z pump.fun: 7
 - už posláno: 6
-- mladší 10 min: 3
 - neznamé stáří: 1

@@ -1,20 +1,17 @@
-# Poslední sken: 02.01.2027 · 11:17
+# Poslední sken: 02.01.2027 · 11:27
 
-- kandidátů v rozsahu zdrojů: 87
-- prověřeno do hloubky (RugCheck): 8
-- **prošlo a odesláno: 1**
-  - $MONSTEAD `4hGFGaZoyJ9od88yvFg8UDSMYimbiVKqNnoSfR7zpump`
+- kandidátů v rozsahu zdrojů: 96
+- prověřeno do hloubky (RugCheck): 16
+- **prošlo a odesláno: 0**
 
 Vyřazeno:
 
-- MC mimo rozsah: 39
-- starší 2 h: 24
+- MC mimo rozsah: 38
+- starší 2 h: 25
+- není z pump.fun: 14
+- mladší 10 min: 8
 - už posláno: 6
-- není z pump.fun: 5
-- mladší 10 min: 4
-- neznamé stáří: 3
-- prudce padá: 1
+- neznamé stáří: 2
 - boti/wash: 1
-- málo obchodů: 1
 - top10 > 25 %: 1
-- nafouknutí holdeři: 1
+- kopie většího tokenu: 1
